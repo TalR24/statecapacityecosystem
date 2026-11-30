@@ -57,10 +57,19 @@ def strip_comments_keep_lines(text):
     return COMMENT_RE.sub(repl, text)
 
 
+# Rehosted multi-page apps, served as-is (README rule 12). Only each app's entry
+# page carries the SEO head, credit and sitemap entry; its own sub-pages (built by
+# the app's pipeline, with JS-assembled links) are not checked.
+REHOSTED_APPS = ["events/hackathons/public-engagement/budget-requests"]
+
+
 def find_html_files():
     out = []
     for dirpath, dirnames, filenames in os.walk(ROOT):
         if ".git" in dirpath.split(os.sep):
+            continue
+        rel_dir = os.path.relpath(dirpath, ROOT).replace(os.sep, "/")
+        if any(rel_dir.startswith(app + "/") for app in REHOSTED_APPS):
             continue
         for f in filenames:
             if f.endswith(".html"):

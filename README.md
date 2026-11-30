@@ -18,7 +18,7 @@ Every page is a hand-authored static HTML file. The shared header (brand mark, E
 | Section | Path | What it holds |
 |---|---|---|
 | Home | `/` (`index.html`) | Narrative bands: hero, problem, mission and vision, who is in the room, three-pillar loop, why it works, record stats, partners, latest, build with us |
-| Events | `/events/` | Events hub; `hackathons/` (with `civic-tech-build-night/` and the rehosted `tideline/`; `public-engagement/`, the Sept 30 2026 recap, and the rehosted `hearts-and-minds/` under it), `sponsors-checklist/`, `demo-nights/` and `salons/` (both Coming soon, kept out of the nav until scheduled) |
+| Events | `/events/` | Events hub; `hackathons/` (with `civic-tech-build-night/` and the rehosted `tideline/`; `public-engagement/`, the Sept 30 2026 recap, and the rehosted `hearts-and-minds/` and `budget-requests/` under it), `sponsors-checklist/`, `demo-nights/` and `salons/` (both Coming soon, kept out of the nav until scheduled) |
 | Ecosystem | `/ecosystem/` | Landing with the search entry and change feed; `search/`, `organizations/` (Organization Directory), `connect/`, `affinity-map/`, `methodology/` |
 | Community | `/community/` | Landing; `slack/`, `substack/` (post hub, `mamdani-ai-priorities/` and the grocery prototype, hosted as-is), `playbooks/` (docx and pptx downloads), `proof-points/` |
 | About | `/about/` | Mission, what we run, the team, interest form |
@@ -123,6 +123,7 @@ Outside this repo:
 - **Refresh Connect data:** replace `data/connect_submissions.csv`, run `python3 data/build_people.py`.
 - **Add an event:** copy `events/hackathons/civic-tech-build-night/` and follow the HTML-comment checklist at the top of the file, add a card to the events hub and the hackathons hub, regenerate the sitemap. When an event is scheduled, paste a `div.evt-banner` block where each page's EVENT BANNER comment sits (styles are in `assets/sce.css`).
 - **Add a Proof Points tool:** add an entry to `data/proof_points.json` with an `image` (640x360 JPG in `assets/proof-points/`), then run `build_static_snapshots.py`.
+- **Refresh the rehosted Budget Requests:** pull `github.com/michaelzoorob/nyc-cb-budget-requests` next to this repo, run `python3 data/rehost_budget_requests.py ../nyc-cb-budget-requests`. It copies the pages, prefixes the app's root links with the rehost path, adds the SEO head and credit line to its map page, and fails if any root link is left.
 - **Add a Substack companion prototype:** host it as-is at `community/substack/<post>/` (no chrome injected), add a card to `community/substack/index.html`. Collaborator prototypes arrive through the private work repo's `substack_projects/` folder; confirm the permission line and credits first.
 - **Change the header or footer:** edit the strings in `data/sync_chrome.py`, run `python3 data/sync_chrome.py`, then `site_health.py`.
 - **Check before pushing:** `python3 data/site_health.py`, and syntax-check inline scripts after JS edits (a `const` that shadows a parameter blanks the whole page, silently):
@@ -168,12 +169,12 @@ Segment colors encode data and are not rethemed. The map lives in `SEGMENT_COLOR
 4. **No filters** for Funding Model or Named Funder on the directory (inconsistent source data, clutter). Funder text is still searchable.
 5. **No links to Claude conversations** anywhere on the public site.
 6. **Do not invent URLs** (Slack, Community, event pages). Use `.pending` styling for a placeholder card until the real URL exists.
-7. **Rehosted projects** (TIDELINE, Hearts & Minds) only with the builders' written permission, credited on the rehosted page and the event card, linked back to the source repo.
+7. **Rehosted projects** (TIDELINE, Hearts & Minds, Budget Requests) only with the builders' written permission, credited on the rehosted page and the event card, linked back to the source repo.
 8. **No Support or Buy Me a Coffee button** in subpage headers.
 9. **Substack target** is always the SCE publication, never NYCuriosity.
 10. **Terminology:** the page is "Organization Directory"; the feature keeps the proper noun "Connect" ("Add Yourself to Connect"). Connect uses neutral words ("entry", "Name"), never "person" or "practitioners".
 11. **Links as buttons:** standalone links use `class="sce-btn"` (or `.btn-primary` / `.btn-outline` on new markup); a card with exactly one link becomes clickable as a whole through the `:has` rule in `assets/sce.css` (add a new card class there).
-12. **Hosted prototypes** (tideline, hearts-and-minds, grocery, the Mamdani prototypes) are served as-is with no chrome injected.
+12. **Hosted prototypes** (tideline, hearts-and-minds, budget-requests, grocery, the Mamdani prototypes) are served as-is with no chrome injected.
 13. **Hardcoded "300+ organizations"** copy (homepage, Ecosystem dropdown) changes only when the organization count crosses a hundred; `site_health.py` flags it.
 14. **Dated backup CSVs** in `data/` are local working files; the tracked source is `directory.csv`.
 15. **Design system and chrome (decision #30, Oct 15 2026):** follow `assets/sce.css` and the homepage. Never paste page-level fonts, colors, header or footer markup; extend `sce.css`. The header and footer come only from `data/sync_chrome.py` (edit its strings, run it, then `site_health.py` checks parity). Mission and vision match the homepage word for word: mission "Connect the people working to improve government. Help them build tools government can use."; vision "A government with the technology and talent to deliver for the people it serves."
