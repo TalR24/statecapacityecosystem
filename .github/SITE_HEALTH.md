@@ -9,7 +9,7 @@ Three parts keep the site's copy, data and pages from drifting: a deterministic 
 What it checks:
 - internal links and redirect stubs;
 - the SEO head contract and the sitemap;
-- ribbon and footer identical across chrome pages;
+- header and footer identical across chrome pages;
 - stat strings on the Methodology page, the README and the homepage against `data/affinity.json`, `data/proof_points.json` and `data/substack_posts.json` (the README must keep the lines `- N orgs, N kept edges` and `- Funder coverage: N/N orgs`);
 - event dates still framed as upcoming after they passed ("Coming soon" text is ignored), and Coming soon pages older than 120 days;
 - Substack posts newer than the homepage Latest band;

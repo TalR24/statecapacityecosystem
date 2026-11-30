@@ -4,7 +4,7 @@
   ===========================================================================
   EVENT PAGE TEMPLATE — State Capacity Ecosystem · Events
   ===========================================================================
-  To add a NEW event, copy this folder (events/<event-slug>/index.html), then:
+  To add a NEW hackathon, copy this folder to events/hackathons/<event-slug>/, then:
     1. Update <title>, <meta> tags, breadcrumb, and the hero block.
     2. Edit the FACTS list (date / format / location / organizers).
     3. Edit the OVERVIEW + GOAL prose.
@@ -14,8 +14,12 @@
     6. Edit the WRITEUPS section (one .post-row per Substack post).
          - Drop each post's real URL into the marked href="#" slots.
     7. Update the LUMA archive link.
-    8. Add a matching .card to ../index.html (the Events hub) linking here.
-  Style note: NYCuriosity prose uses no em dashes. Use periods, colons,
+    8. Add a matching .card to ../index.html (the Hackathons hub) and to
+       ../../index.html (the Events hub), and a row to the homepage Latest list.
+    9. Regenerate the sitemap from the data site repo:
+       python3 seo/build_sitemap.py --site sce
+   10. Run python3 data/site_health.py from the repo root before committing.
+  Style note: SCE prose uses no em dashes (the sce-voice rules). Use periods, colons,
   commas, parentheses, or the "·" middot separator instead.
   ===========================================================================
 -->
