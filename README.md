@@ -1,6 +1,6 @@
 # State Capacity Ecosystem (statecapacityecosystem.com)
 
-Last refreshed: Oct 3 2026. This file describes the site as it is now. Read it before changing anything; several collaborators edit this repo.
+Last refreshed: Nov 30 2026. This file describes the site as it is now. Read it before changing anything; several collaborators edit this repo.
 
 ## What this repo is
 
@@ -9,20 +9,21 @@ The public site for the State Capacity Ecosystem (SCE), a network of people and 
 - **Live site:** https://statecapacityecosystem.com/ (GitHub Pages from `TalR24/statecapacityecosystem`, `main` branch, repo root; `CNAME` pins the domain).
 - **Substack:** https://substack.statecapacityecosystem.com/
 - **Maintainers:** Tal Roded builds the site and its visualization layer. The SCE team (Henry Grunzweig curates the organization sheet) owns the underlying database.
-- **Related repos:** `TalR24/state-capacity-ecosystem` is the private work repo (CRM and archives) and never deploys. `TalR24/nycur-data-website` serves path-preserving redirect stubs at the old data.nycuriosity.com URLs, runs the monthly SCE email (`sce_monthly.yml`) and generates this site's `llms.txt`, JSON-LD and `sitemap.xml` from its `seo/` scripts.
+- **Related repos:** `TalR24/state-capacity-ecosystem` is the private work repo (CRM and archives) and never deploys. `TalR24/nycur-data-premium` holds the `sce-connect` Cloudflare Worker (`sce_connect_worker/`, deployed by `deploy_sce_connect.yml`) that every form on this site posts to. `TalR24/nycur-data-website` serves path-preserving redirect stubs at the old data.nycuriosity.com URLs, runs the monthly SCE email (`sce_monthly.yml`) and generates this site's `llms.txt`, JSON-LD and `sitemap.xml` from its `seo/` scripts.
 
 ## Site map
 
-Every page is a hand-authored static HTML file. The shared header (brand mark, Ecosystem, Events, Community and About with dropdowns, and a Join the Slack button) and the footer are generated into every chrome page by `data/sync_chrome.py`; the look comes from `assets/sce.css` (see Design tokens).
+Every page is a hand-authored static HTML file. The shared header (brand mark, Ecosystem, Events, Community and About with dropdowns, and a Join the Slack button that links to `/community/slack/`) and the footer are generated into every chrome page by `data/sync_chrome.py`; the look comes from `assets/sce.css` (see Design tokens).
 
 | Section | Path | What it holds |
 |---|---|---|
 | Home | `/` (`index.html`) | Narrative bands: hero, problem, mission and vision, who is in the room, three-pillar loop, why it works, record stats, partners, latest, build with us |
-| Events | `/events/` | Events hub; `hackathons/` (with `civic-tech-build-night/` and the rehosted `tideline/`; `public-engagement/`, the Sept 30 2026 recap, and the rehosted `hearts-and-minds/` and `budget-requests/` under it), `sponsors-checklist/`, `demo-nights/` and `salons/` (both Coming soon, kept out of the nav until scheduled) |
+| Events | `/events/` | Events hub; `hackathons/` (with `civic-tech-build-night/` and the rehosted `tideline/`; `public-engagement/`, the Sept 30 2026 recap, and the rehosted `hearts-and-minds/` and `budget-requests/` under it), `sponsors-checklist/`, `demo-nights/` (hub, plus `december-2026/` for the Dec 10 2026 State Capacity Demo Night) and `salons/` (Coming soon). All are in the Events menu |
 | Ecosystem | `/ecosystem/` | Landing with the search entry and change feed; `search/`, `organizations/` (Organization Directory), `connect/`, `affinity-map/`, `methodology/` |
-| Community | `/community/` | Landing; `slack/`, `substack/` (post hub, `mamdani-ai-priorities/` and the grocery prototype, hosted as-is), `playbooks/` (docx and pptx downloads), `proof-points/` |
-| About | `/about/` | Mission, what we run, the team, interest form |
-| Redirects | `databases/`, vacated paths | Meta-refresh stubs that keep query and hash; never delete one |
+| Community | `/community/` | Landing; `slack/` (the Slack page, which holds the Get involved form), `substack/` (post hub, `mamdani-ai-priorities/` and the grocery prototype, hosted as-is), `playbooks/` (docx and pptx downloads), `proof-points/` |
+| About | `/about/` | Mission, what we run, the team, a Get in touch link to the Get involved form |
+| Redirects | `databases/` (index plus four subfolders), vacated paths | Meta-refresh stubs that keep query and hash; never delete one |
+| Old roadmap | `/roadmap/` | The Oct 2026 roadmap page fed by `data/roadmap.csv`. `noindex`, not in the sitemap or any menu, replaced by `/internal/tracker/`. Its removal is on the `internal-tracker` branch, waiting for Henry's confirmation |
 | Meta | `404.html`, `robots.txt`, `sitemap.xml`, `llms.txt`, `CNAME`, `.nojekyll` | Generated or fixed files (see SEO below) |
 
 Other folders:
@@ -56,12 +57,12 @@ Scripts (run from the repo root; `data/requirements-build.txt` lists numpy and s
 | `data/build_changes.py` | the JSON above | `changes.json` (per-org hashes plus the last 12 refresh diffs) |
 | `data/build_substack.py` | Substack archive API | `substack_posts.json` |
 | `data/update_stats.py` | `affinity.json` | patches stat strings in `ecosystem/methodology/index.html` and this README |
-| `data/build_static_snapshots.py` | the JSON files | pre-rendered copies of JS-built content on 7 pages (see below) |
+| `data/build_static_snapshots.py` | the JSON files | pre-rendered copies of JS-built content on 8 pages (see below) |
 | `data/notify_new_connect.py` | old and new `connect.json` | emails new Connect entries that carry a contact address |
 | `data/site_health.py` | the whole repo | monthly drift report (see `.github/SITE_HEALTH.md`) |
 | `data/candidates/build_civictech_guide_candidates.py` | Civic Tech Field Guide export | the review CSV for Henry (see `data/candidates/README.md`) |
 
-`data/proof_points.json` is hand-maintained (13 tools). Every other `data/*.json` is generated; never hand-edit it. The builds are deterministic: the same CSV gives the same JSON.
+`data/proof_points.json` is hand-maintained (14 tools). Every other `data/*.json` is generated; never hand-edit it. The builds are deterministic: the same CSV gives the same JSON.
 
 ### Affinity score
 
@@ -88,7 +89,7 @@ Current dataset stats (refreshed by `data/update_stats.py`; do not reword these 
 - Funder coverage: 77/335 orgs
 - Max edge: 0.97, median: 0.74 (kept edges; the map opens at the 25th percentile)
 
-Other facts from `affinity.json`: 7 Problem Areas, 36 Problem Topics, 11 segments, 630 mutual edges, 2 sunset organizations.
+Other facts from `affinity.json`: 7 Problem Areas, 36 Problem Topics, 11 segments, 628 mutual edges, 2 sunset organizations.
 
 ### Search
 
@@ -98,7 +99,7 @@ Keep the tokenizer (minimum 3 letters except `ai ml ux hr dc ev`, same stopword 
 
 ### Static snapshots
 
-Crawlers that do not run JavaScript read pre-rendered copies of JS-built blocks. `data/build_static_snapshots.py` writes them between `<!-- static:<id>:start/end -->` markers inside the element the page JS fills (the JS replaces them on load), mirroring `seo/static_snapshot.py` in the data site (this repo cannot import it). Pages: `community/index.html`, `community/proof-points/`, `ecosystem/` (change feed), `ecosystem/organizations/`, `ecosystem/connect/`, `ecosystem/methodology/`, `ecosystem/affinity-map/`. The script raises if a marker is missing, so keep the markers when editing those pages.
+Crawlers that do not run JavaScript read pre-rendered copies of JS-built blocks. `data/build_static_snapshots.py` writes them between `<!-- static:<id>:start/end -->` markers inside the element the page JS fills (the JS replaces them on load), mirroring `seo/static_snapshot.py` in the data site (this repo cannot import it). Pages: `index.html` (segment chips and the tool band), `community/index.html`, `community/proof-points/`, `ecosystem/` (change feed), `ecosystem/organizations/`, `ecosystem/connect/`, `ecosystem/methodology/`, `ecosystem/affinity-map/`. The script raises if a marker is missing, so keep the markers when editing those pages.
 
 ## Automation
 
@@ -115,13 +116,13 @@ Outside this repo:
 
 ### SEO files
 
-`sitemap.xml` (25 URLs), `llms.txt` and the JSON-LD blocks are generated from the data site: run `python3 seo/build_sitemap.py --site sce` there after adding or renaming a page. Never hand-edit `sitemap.xml` or `llms.txt`. Every page needs the head contract (title, description, canonical, og tags); `data/site_health.py` checks it.
+`sitemap.xml` (26 URLs), `llms.txt` and the JSON-LD blocks are generated from the data site: run `python3 seo/build_sitemap.py --site sce` there after adding or renaming a page. Never hand-edit `sitemap.xml` or `llms.txt`. Every page needs the head contract (title, description, canonical, og tags); `data/site_health.py` checks it.
 
 ## Common tasks
 
 - **Refresh organization data:** replace `data/directory.csv`, run `python3 data/build_affinity.py`, `python3 data/build_changes.py`, `python3 data/update_stats.py`, `python3 data/build_static_snapshots.py`, commit the results. The daily workflow does the same when the CSV is newer than `affinity.json`.
 - **Refresh Connect data:** replace `data/connect_submissions.csv`, run `python3 data/build_people.py`.
-- **Add an event:** copy `events/hackathons/civic-tech-build-night/` and follow the HTML-comment checklist at the top of the file, add a card to the events hub and the hackathons hub, regenerate the sitemap. When an event is scheduled, paste a `div.evt-banner` block where each page's EVENT BANNER comment sits (styles are in `assets/sce.css`).
+- **Add an event:** for a hackathon, copy `events/hackathons/civic-tech-build-night/` and follow the HTML-comment checklist at the top of the file; for a demo night, copy `events/demo-nights/december-2026/`. Add a card or panel to the Events hub and the section hub, a row to the homepage Latest list, and regenerate the sitemap. The homepage carries one `div.evt-banner` above the header (styles in `assets/sce.css`) for the next event or the newest piece of news: on Nov 26 2026 it was pointed at the Dec 10 2026 State Capacity Demo Night's Luma page. After an event, remove or replace the banner and turn the event's page, hub panel, Events card and Latest row into past tense.
 - **Add a Proof Points tool:** add an entry to `data/proof_points.json` with an `image` (640x360 JPG in `assets/proof-points/`), then run `build_static_snapshots.py`.
 - **Refresh the rehosted Budget Requests:** pull `github.com/michaelzoorob/nyc-cb-budget-requests` next to this repo, run `python3 data/rehost_budget_requests.py ../nyc-cb-budget-requests`. It copies the pages, prefixes the app's root links with the rehost path, adds the SEO head and credit line to its map page, and fails if any root link is left.
 - **Add a Substack companion prototype:** host it as-is at `community/substack/<post>/` (no chrome injected), add a card to `community/substack/index.html`. Collaborator prototypes arrive through the private work repo's `substack_projects/` folder; confirm the permission line and credits first.
@@ -139,8 +140,8 @@ const fs=require('fs');const html=fs.readFileSync('PATH/index.html','utf8');
 
 ## Page behavior worth knowing
 
-- **Organization Directory:** columns are Organization, Segment, Secondary Segments, Description (180 characters), Problem Area, Problem Topic; everything else is in the row detail (closest peers, Connect people, Suggest an edit, "See in network"). Filters: segment, geography, area, topic, Hide sunset organizations. URL state: `q, seg, geo, area, topic, hidesunset, page, org, add`. Suggest-an-organization posts to a Google Form.
-- **Connect:** a separate dataset from the organizations. The form never holds an Airtable token (one sat in the page until Nov 26 2026 and was removed; anything in page source is public). All three site forms (Connect, the Get involved form on `community/slack/`, and the Directory's Suggest an organization form) post to the `sce-connect` Cloudflare Worker at `https://connect-api.statecapacityecosystem.com` (source in the premium repo, `sce_connect_worker/`), which writes to the CRM's intake tables; the site links to no Airtable form or Google Form. `CONNECT_SUBMIT_URL` in `ecosystem/connect/index.html` points at that Worker, which validates the fields and writes one row to the CRM's Connect Submissions table (Status = New) for Henry to review; while that constant is empty the form opens an email to the SCE inbox with the responses filled in. Approved entries reach the site only through `data/connect_submissions.csv`, which Henry uploads. A blank Contact cell means Facilitated: the row shows a "Request intro" link (mailto plus clipboard). Contact cells must be a bare email or URL. URL state: `q, role, area, topic, offering, page, entry, add`.
+- **Organization Directory:** columns are Organization, Segment, Secondary Segments, Description (180 characters), Problem Area, Problem Topic; everything else is in the row detail (closest peers, Connect people, Suggest an edit, "See in network"). Filters: segment, geography, area, topic, Hide sunset organizations. URL state: `q, seg, geo, area, topic, hidesunset, page, org, add`. Suggest an organization and Suggest an edit post to the `sce-connect` Worker (`/directory`) and ask for the submitter's email; the suggestion lands in the CRM's Directory Submissions table for review. The Download CSV button serves `data/directory.csv`.
+- **Connect:** a separate dataset from the organizations. The form never holds an Airtable token (one sat in the page until Nov 26 2026 and was removed; anything in page source is public). All three site forms (Connect, the Get involved form on `community/slack/`, and the Directory's Suggest an organization form) post to the `sce-connect` Cloudflare Worker at `https://connect-api.statecapacityecosystem.com` (source in the premium repo, `sce_connect_worker/`), which writes to the CRM's intake tables; the site links to no Airtable form or Google Form. Every Join the Slack link is `/community/slack/` and every Get in touch link is `/community/slack/?contact=1`, which opens the same Get involved form with the Slack box unchecked (`SLACK` and `CONTACT` in `data/sync_chrome.py`); that form posts to `/get-involved`. The Worker matches each submission to a contact in the CRM or creates one, and its field lists must stay in step with the forms' options. `CONNECT_SUBMIT_URL` in `ecosystem/connect/index.html` points at that Worker, which validates the fields and writes one row to the CRM's Connect Submissions table (Status = New) for Henry to review; while that constant is empty the form opens an email to the SCE inbox with the responses filled in. Approved entries reach the site only through `data/connect_submissions.csv`, which Henry uploads. A blank Contact cell means Facilitated: the row shows a "Request intro" link (mailto plus clipboard). Contact cells must be a bare email or URL. URL state: `q, role, area, topic, offering, page, entry, add`.
 - **Affinity Map:** D3 force graph. Mutual edges solid, one-way edges at 45% opacity, sunset nodes hollow. Controls: search, weight slider (default 25th percentile), segment chips, geography, area, topic, cross-segment only, hide sunset, Organizations or Funders view, path finder, neighborhood and 2-hop views. Clicking an edge explains the four component scores. URL state: `q, w, seg, geo, area, topic, cross, hidesunset, view, ego, hops, sel`.
 - **Methodology:** describes only the current method. Any change to the score, weights, edge selection or map goes into this page in the same commit. `update_stats.py` patches two sentences here ("Approximately N of M organizations ..." and "N nodes and M edges, with a maximum edge score of X and a median of Y"); keep their shape. No links to Claude conversations.
 - **Proof Points:** gallery from `data/proof_points.json`, filters via `?source=` and `?area=`.
@@ -183,14 +184,13 @@ Segment colors encode data and are not rethemed. The map lives in `SEGMENT_COLOR
 ## Ideas not built
 
 - A documented-relationships layer (explicit partnerships) over the inferred affinity edges.
-- A curated Funders column in Henry's sheet to replace regex extraction (77 of 334 organizations have a detected funder).
+- A curated Funders column in Henry's sheet to replace regex extraction (77 of 335 organizations have a detected funder).
 - Query-side embeddings for search (a transformers.js model of about 23 MB loaded on the first search).
 - Tap-to-select with a slide-up panel for the map on phones.
 
 ## External pointers
 
 - Source Airtable (Henry's curation): https://airtable.com/appo3EaOAi7JjI2VZ/shrAswoPpY3sbZIY7/tblcsGZwPK5O5TXjb/viwQZffbnIJ8f4zjT
-- Suggest-an-organization form: https://forms.gle/GSNh2ZqUfFG4EAzF6
 - Site repo: https://github.com/TalR24/statecapacityecosystem
 - Monthly health process: `.github/SITE_HEALTH.md`
 

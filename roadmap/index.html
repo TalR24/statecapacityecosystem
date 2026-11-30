@@ -352,7 +352,7 @@ const RM_LANE_COLORS = { 'Ecosystem': '#2F6690', 'Incubator': '#2E7D4F', 'Events
 const rmLaneColor = l => RM_LANE_COLORS[l] || '#5A554C';
 const rmState = { items: [], months: [], hidden: new Set(), owner: '', view: 'timeline', page: 'milestones' };
 const RM_KIND = { 'Events': 'Event', 'Thought leadership': 'Publication' };
-const RM_JOIN = 'https://airtable.com/app4aVWTmY27Uxcd2/pagKzB4dnNljmrliZ/form';
+const RM_JOIN = '/community/slack/?contact=1';
 
 function rmEsc(s) { return String(s == null ? '' : s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); }
 
@@ -519,7 +519,7 @@ function rmOpen(id) {
   if (it.deps.length) meta.push(['Depends on', it.deps.join(', ')]);
   document.getElementById('rm-d-meta').innerHTML = meta.map(m => `<dt>${m[0]}</dt><dd>${rmEsc(m[1])}</dd>`).join('');
   const note = document.getElementById('rm-d-note'); note.textContent = it.note; note.hidden = !it.note;
-  document.getElementById('rm-d-brief').innerHTML = (it.ms ? `<a class="sce-btn rm-join" href="${RM_JOIN}" target="_blank" rel="noopener">Get involved ↗</a>` : '') + (it.brief
+  document.getElementById('rm-d-brief').innerHTML = (it.ms ? `<a class="sce-btn rm-join" href="${RM_JOIN}">Get involved →</a>` : '') + (it.brief
     ? `<a class="sce-btn" href="${rmEsc(it.brief)}" target="_blank" rel="noopener">Open the brief ↗</a>`
     : `<span class="rm-nobrief">Brief coming</span>`);
   box.hidden = false;
