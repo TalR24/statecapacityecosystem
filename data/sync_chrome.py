@@ -24,10 +24,9 @@ SLACK = "/community/slack/"  # the Get involved form on the Slack page (posts to
 CONTACT = "/community/slack/?contact=1"
 SUBSTACK = "https://substack.statecapacityecosystem.com/"
 
-LOGO = ('<svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true" fill="none" stroke="#1A1918" stroke-width="1.6">'
-        '<circle cx="6" cy="8" r="3"></circle><circle cx="22" cy="6" r="3"></circle>'
-        '<circle cx="14" cy="21" r="3.5" fill="#D4A853" stroke="#1A1918"></circle>'
-        '<path d="M8.5 9.5l3.6 8.6M19.6 8.2l-4 9.6M9 7.6l10-1.2"></path></svg>')
+# Same mark as the favicon (assets/sce_logo.png), drawn in its 600x600 coordinates
+# and cropped to the mark. The SVG lives in assets/sce_logo.svg; edit it there.
+LOGO = '<img src="/assets/sce_logo.svg" width="28" height="28" alt="">'
 
 SECTIONS = [
     ("ecosystem", "Ecosystem", "/ecosystem/", [
