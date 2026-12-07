@@ -24,10 +24,15 @@ SLACK = "/community/slack/"  # the Get involved form on the Slack page (posts to
 CONTACT = "/community/slack/?contact=1"
 SUBSTACK = "https://substack.statecapacityecosystem.com/"
 
-LOGO = ('<svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true" fill="none" stroke="#1A1918" stroke-width="1.6">'
-        '<circle cx="6" cy="8" r="3"></circle><circle cx="22" cy="6" r="3"></circle>'
-        '<circle cx="14" cy="21" r="3.5" fill="#D4A853" stroke="#1A1918"></circle>'
-        '<path d="M8.5 9.5l3.6 8.6M19.6 8.2l-4 9.6M9 7.6l10-1.2"></path></svg>')
+# Same mark as the favicon (assets/sce_logo.png), drawn in its 600x600 coordinates
+# and cropped to the mark.
+LOGO = ('<svg width="28" height="28" viewBox="90 90 425 425" aria-hidden="true">'
+        '<circle cx="156" cy="468" r="45" fill="#D4A853" fill-opacity=".5"></circle>'
+        '<g fill="none" stroke="#1A1918" stroke-width="13">'
+        '<path d="M156 129L468 166" stroke-opacity=".22"></path>'
+        '<path d="M156 131L300 300L468 167M300 300L156 468" stroke-opacity=".42"></path>'
+        '<circle cx="156" cy="131" r="32"></circle><circle cx="468" cy="167" r="27" stroke-width="12"></circle></g>'
+        '<circle cx="300" cy="300" r="60" fill="#D4A853"></circle></svg>')
 
 SECTIONS = [
     ("ecosystem", "Ecosystem", "/ecosystem/", [
