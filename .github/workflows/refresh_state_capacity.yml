@@ -73,9 +73,6 @@ jobs:
         if: steps.check.outputs.org_changed == 'true'
         run: python3 data/build_affinity.py --require-embeddings
 
-      - name: Update hardcoded stat strings
-        if: steps.check.outputs.org_changed == 'true'
-        run: python3 data/update_stats.py
 
       - name: Record directory changes (change feed)
         if: steps.check.outputs.org_changed == 'true'
@@ -92,6 +89,12 @@ jobs:
       - name: Rebuild Connect JSON
         if: steps.check.outputs.connect_changed == 'true'
         run: python3 data/build_people.py
+
+      # Exact stat strings (Methodology, README) and the rounded "N+" labels on every
+      # page; runs after both pipelines because the labels use both counts.
+      - name: Update stat strings and rounded labels
+        if: steps.check.outputs.org_changed == 'true' || steps.check.outputs.connect_changed == 'true'
+        run: python3 data/update_stats.py
 
 
       # ── Substack archive (post list on the Substack page) ──
@@ -146,6 +149,9 @@ jobs:
           fi
 
           git add data/substack_posts.json
+
+          # Rounded "N+ organizations" / "N+ people and opportunities" labels can sit on any page
+          git add -u -- '*.html'
 
           # Static snapshots rewritten by build_static_snapshots.py
           git add \

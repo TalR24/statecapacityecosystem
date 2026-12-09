@@ -397,20 +397,25 @@ def check_stats(chrome_pages):
         if expected_readme_funder not in readme:
             findings.append(f"README.md: missing line {expected_readme_funder!r}")
 
-    # "N00+ organizations" labels: N00 = org_count rounded down to the hundred.
-    # data/update_stats.py patches them and data/sync_chrome.py derives the nav label.
-    hundred = (org_count // 100) * 100
-    label_re = re.compile(r"(?<![\d,])(\d+00)\+(?=(?: state capacity)? organizations| ORGANIZATIONS)")
+    # Rounded "N+" labels: the organization and Connect counts rounded down to the
+    # nearest 5 (data/update_stats.py patches them, data/sync_chrome.py the nav).
+    n_people = len(json.loads(open(os.path.join(ROOT, "data/connect.json")).read()))
+    checks = [
+        (re.compile(r"(?<![\d,])(\d+)\+(?=(?: state capacity)? organizations| ORGANIZATIONS|</b><span>organizations)"), org_count // 5 * 5, "organizations"),
+        (re.compile(r"(?<![\d,])(\d+)\+(?= people and opportunities|</b><span>people and opportunities)"), n_people // 5 * 5, "people and opportunities"),
+    ]
     for page in sorted(Path(ROOT).rglob("index.html")):
         rel = page.relative_to(ROOT).as_posix()
         if rel.startswith(("community/substack/", "events/hackathons/public-engagement/budget-requests/",
                            "events/hackathons/public-engagement/hearts-and-minds/",
                            "events/hackathons/civic-tech-build-night/tideline/", ".git/")):
-            continue
-        stale = {m for m in label_re.findall(page.read_text()) if int(m) != hundred}
-        if stale:
-            findings.append(f"{rel}: '{'/'.join(sorted(stale))}+ organizations' should read '{hundred}+' "
-                            f"(org_count={org_count}); run python3 data/update_stats.py")
+            if 'class="site-header"' not in page.read_text():
+                continue
+        text = page.read_text()
+        for rx, want, what in checks:
+            stale = {m for m in rx.findall(text) if int(m) != want}
+            if stale:
+                findings.append(f"{rel}: '{'/'.join(sorted(stale))}+ {what}' should read '{want}+'; run python3 data/update_stats.py")
 
     # Community-page-style kicker: "N TOOLS · M PLAYBOOKS · K POSTS" (found site-wide, not pinned to one page)
     proof_points = json.loads(open(os.path.join(ROOT, "data/proof_points.json")).read())
