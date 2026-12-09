@@ -299,6 +299,7 @@
     .se-card-type.org    { background:#eff6ff; color:#2563eb; }
     .se-card-type.person { background:var(--orange-light); color:var(--orange); }
     .se-card-type.sunset { background:#f3f4f6; color:#6b7280; }
+    .se-card-type.paused { background:#FBF3DF; color:#6E4E1E; }
     .se-card-name { font-size:0.94rem; font-weight:600; color:var(--text); margin-bottom:2px; }
     .se-card-sub  { font-size:0.8rem; color:var(--text-muted); margin-bottom:6px; }
     .se-card-chips { display:flex; flex-wrap:wrap; gap:4px; margin-bottom:6px; }
@@ -403,6 +404,7 @@
     .seg-list li strong { color:var(--text); font-weight:600; display:block; margin-bottom:2px; }
 
     /* CHANGE FEED */
+    .cf-refreshed { font-size:0.85rem; color:var(--text-mid); margin:-6px 0 12px; }
     .cf-h2 { font-family:Carlito, Calibri, sans-serif; font-size:1.1rem; font-weight:700; color:var(--text); letter-spacing:-0.02em; margin-bottom:14px; }
     .cf-row { display:flex; flex-wrap:wrap; align-items:center; gap:10px; padding:10px 0; border-bottom:1px solid var(--border); }
     .cf-row:last-child { border-bottom:none; }
@@ -498,7 +500,7 @@
   <div class="hero-inner">
     <div class="kicker">Ecosystem</div>
     <h1>We map who's helping government grow its capacity.</h1>
-    <p class="hero-lede">We keep a searchable directory of agencies, nonprofits, researchers, funders and companies, and a board of people and open opportunities.</p>
+    <p class="hero-lede">We keep a searchable directory of agencies, nonprofits, researchers, funders and companies, and Connect, a list of people and open opportunities.</p>
     <div class="hero-cta" style="flex-direction:column;align-items:flex-start;gap:12px;">
       <button class="hero-cta-btn" onclick="openSearch()">
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
@@ -520,17 +522,17 @@
     <h2 class="eco-h2">Government teams, researchers and GovTech companies are the three biggest groups in the directory.</h2>
     <div class="seg-bars" id="seg-bars">
 <!-- static:eco-seg-bars:start -->
-<a class="seg-bar" href="/ecosystem/organizations/?seg=Government" aria-label="Government: 56 organizations"><span class="sb-name">Government</span><span class="sb-track"><span class="sb-fill" style="width:100.0%;background:#0891b2"></span></span><span class="sb-n">56</span></a>
-<a class="seg-bar" href="/ecosystem/organizations/?seg=Research" aria-label="Research: 50 organizations"><span class="sb-name">Research</span><span class="sb-track"><span class="sb-fill" style="width:89.3%;background:#2563eb"></span></span><span class="sb-n">50</span></a>
-<a class="seg-bar" href="/ecosystem/organizations/?seg=GovTech" aria-label="GovTech: 49 organizations"><span class="sb-name">GovTech</span><span class="sb-track"><span class="sb-fill" style="width:87.5%;background:#16a34a"></span></span><span class="sb-n">49</span></a>
-<a class="seg-bar" href="/ecosystem/organizations/?seg=Philanthropy" aria-label="Philanthropy: 37 organizations"><span class="sb-name">Philanthropy</span><span class="sb-track"><span class="sb-fill" style="width:66.1%;background:#dc2626"></span></span><span class="sb-n">37</span></a>
-<a class="seg-bar" href="/ecosystem/organizations/?seg=Digital%20Services%20%26%20Consulting" aria-label="Digital Services &amp; Consulting: 24 organizations"><span class="sb-name">Digital Services &amp; Consulting</span><span class="sb-track"><span class="sb-fill" style="width:42.9%;background:#0d9488"></span></span><span class="sb-n">24</span></a>
-<a class="seg-bar" href="/ecosystem/organizations/?seg=Ecosystems" aria-label="Ecosystems: 24 organizations"><span class="sb-name">Ecosystems</span><span class="sb-track"><span class="sb-fill" style="width:42.9%;background:#65a30d"></span></span><span class="sb-n">24</span></a>
-<a class="seg-bar" href="/ecosystem/organizations/?seg=Fellowships" aria-label="Fellowships: 24 organizations"><span class="sb-name">Fellowships</span><span class="sb-track"><span class="sb-fill" style="width:42.9%;background:#d97706"></span></span><span class="sb-n">24</span></a>
-<a class="seg-bar" href="/ecosystem/organizations/?seg=Advocacy" aria-label="Advocacy: 21 organizations"><span class="sb-name">Advocacy</span><span class="sb-track"><span class="sb-fill" style="width:37.5%;background:#db2777"></span></span><span class="sb-n">21</span></a>
-<a class="seg-bar" href="/ecosystem/organizations/?seg=Community" aria-label="Community: 21 organizations"><span class="sb-name">Community</span><span class="sb-track"><span class="sb-fill" style="width:37.5%;background:#7c3aed"></span></span><span class="sb-n">21</span></a>
-<a class="seg-bar" href="/ecosystem/organizations/?seg=Investor" aria-label="Investor: 21 organizations"><span class="sb-name">Investor</span><span class="sb-track"><span class="sb-fill" style="width:37.5%;background:#9333ea"></span></span><span class="sb-n">21</span></a>
-<a class="seg-bar" href="/ecosystem/organizations/?seg=Capacity%20Building" aria-label="Capacity Building: 8 organizations"><span class="sb-name">Capacity Building</span><span class="sb-track"><span class="sb-fill" style="width:14.3%;background:#ca8a04"></span></span><span class="sb-n">8</span></a>
+<a class="seg-bar" href="/ecosystem/organizations/?seg=Government" aria-label="Government: 59 organizations"><span class="sb-name">Government</span><span class="sb-track"><span class="sb-fill" style="width:100.0%;background:#0891b2"></span></span><span class="sb-n">59</span></a>
+<a class="seg-bar" href="/ecosystem/organizations/?seg=Research" aria-label="Research: 54 organizations"><span class="sb-name">Research</span><span class="sb-track"><span class="sb-fill" style="width:91.5%;background:#2563eb"></span></span><span class="sb-n">54</span></a>
+<a class="seg-bar" href="/ecosystem/organizations/?seg=GovTech" aria-label="GovTech: 49 organizations"><span class="sb-name">GovTech</span><span class="sb-track"><span class="sb-fill" style="width:83.1%;background:#16a34a"></span></span><span class="sb-n">49</span></a>
+<a class="seg-bar" href="/ecosystem/organizations/?seg=Philanthropy" aria-label="Philanthropy: 34 organizations"><span class="sb-name">Philanthropy</span><span class="sb-track"><span class="sb-fill" style="width:57.6%;background:#dc2626"></span></span><span class="sb-n">34</span></a>
+<a class="seg-bar" href="/ecosystem/organizations/?seg=Fellowships" aria-label="Fellowships: 26 organizations"><span class="sb-name">Fellowships</span><span class="sb-track"><span class="sb-fill" style="width:44.1%;background:#d97706"></span></span><span class="sb-n">26</span></a>
+<a class="seg-bar" href="/ecosystem/organizations/?seg=Digital%20Services%20%26%20Consulting" aria-label="Digital Services &amp; Consulting: 24 organizations"><span class="sb-name">Digital Services &amp; Consulting</span><span class="sb-track"><span class="sb-fill" style="width:40.7%;background:#0d9488"></span></span><span class="sb-n">24</span></a>
+<a class="seg-bar" href="/ecosystem/organizations/?seg=Ecosystems" aria-label="Ecosystems: 23 organizations"><span class="sb-name">Ecosystems</span><span class="sb-track"><span class="sb-fill" style="width:39.0%;background:#65a30d"></span></span><span class="sb-n">23</span></a>
+<a class="seg-bar" href="/ecosystem/organizations/?seg=Advocacy" aria-label="Advocacy: 21 organizations"><span class="sb-name">Advocacy</span><span class="sb-track"><span class="sb-fill" style="width:35.6%;background:#db2777"></span></span><span class="sb-n">21</span></a>
+<a class="seg-bar" href="/ecosystem/organizations/?seg=Community" aria-label="Community: 21 organizations"><span class="sb-name">Community</span><span class="sb-track"><span class="sb-fill" style="width:35.6%;background:#7c3aed"></span></span><span class="sb-n">21</span></a>
+<a class="seg-bar" href="/ecosystem/organizations/?seg=Investor" aria-label="Investor: 20 organizations"><span class="sb-name">Investor</span><span class="sb-track"><span class="sb-fill" style="width:33.9%;background:#9333ea"></span></span><span class="sb-n">20</span></a>
+<a class="seg-bar" href="/ecosystem/organizations/?seg=Capacity%20Building" aria-label="Capacity Building: 10 organizations"><span class="sb-name">Capacity Building</span><span class="sb-track"><span class="sb-fill" style="width:16.9%;background:#ca8a04"></span></span><span class="sb-n">10</span></a>
 <!-- static:eco-seg-bars:end -->
     </div>
     <p class="seg-note">Each bar counts organizations by their primary segment. Click one to open the Organization Directory filtered to it.</p>
@@ -589,14 +591,14 @@
               <rect x="178" y="36" width="74" height="11" rx="5" fill="#F5EDDA" stroke="#E0D0A8"/>
               <text x="215" y="44" font-size="6.5" fill="#8A5F1E" text-anchor="middle">Transparency</text>
               <rect x="256" y="36" width="48" height="11" rx="5" fill="#2A2723" stroke="#3E3931"/>
-              <text x="280" y="44" font-size="6.5" fill="#D4A853" text-anchor="middle">City</text>
+              <text x="280" y="44" font-size="6.5" fill="#D4A853" text-anchor="middle">Local</text>
               <circle cx="28" cy="68" r="7" fill="#16a34a"/>
               <text x="42" y="66">Nathan Storey</text>
               <text x="42" y="75" font-size="6" fill="#B3AC9D">NYC OTI · Technologist</text>
               <rect x="178" y="60" width="74" height="11" rx="5" fill="#F5EDDA" stroke="#E0D0A8"/>
               <text x="215" y="68" font-size="6.5" fill="#8A5F1E" text-anchor="middle">Data Integration</text>
               <rect x="256" y="60" width="48" height="11" rx="5" fill="#2A2723" stroke="#3E3931"/>
-              <text x="280" y="68" font-size="6.5" fill="#D4A853" text-anchor="middle">City</text>
+              <text x="280" y="68" font-size="6.5" fill="#D4A853" text-anchor="middle">Local</text>
               <circle cx="28" cy="92" r="7" fill="#7c3aed"/>
               <text x="42" y="90">Researcher</text>
               <text x="42" y="99" font-size="6" fill="#B3AC9D">University · Benefits access</text>
@@ -617,7 +619,7 @@
           </svg>
         </div>
         <div class="bubble-body">
-          <div class="bubble-cat">Connect</div>
+          <div class="bubble-cat">People</div>
           <div class="bubble-title">Connect</div>
           <div class="bubble-desc">Find people, problems and opportunities, and add yourself so others can find you.</div>
           <div class="bubble-cta">Open Connect →</div>
@@ -668,7 +670,7 @@
           </svg>
         </div>
         <div class="bubble-body">
-          <div class="bubble-cat">Affinity Map</div>
+          <div class="bubble-cat">Network</div>
           <div class="bubble-title">Affinity Map</div>
           <div class="bubble-desc">See which organizations share problems and funders. Ask a question like "who works on procurement at the state level?" or click through the map.</div>
           <div class="bubble-cta">Open the Affinity Map →</div>
@@ -681,13 +683,20 @@
     <section id="changes" style="margin-top:24px;">
       <div class="section-label" style="margin-top:0;">Change feed</div>
       <h2 class="cf-h2">What changed in the directory.</h2>
+      <p class="cf-refreshed">Last refreshed: <span id="cf-refreshed"><!-- static:cf-refreshed:start -->
+2026-12-09
+<!-- static:cf-refreshed:end --></span></p>
       <div id="change-feed" class="text-panel" style="border-left-color:var(--blue);">
         <div id="change-feed-rows">
 <!-- static:change-feed:start -->
 <div class="cf-row">
+        <span class="cf-date">2026-12-09</span>
+        <span class="cf-summary">10 added, 4 removed, 90 updated</span>
+        <span class="cf-chips"><a class="cf-chip" href="/ecosystem/organizations/?q=Better%20Government%20Lab%20(Georgetown%20and%20Michigan)">Better Government Lab (Georgetown and Michigan)</a><a class="cf-chip" href="/ecosystem/organizations/?q=Bloomberg%20Center%20for%20Cities%20at%20Harvard">Bloomberg Center for Cities at Harvard</a><a class="cf-chip" href="/ecosystem/organizations/?q=Bloomberg%20Center%20for%20Public%20Innovation%20(Johns%20Hopkins)">Bloomberg Center for Public Innovation (Johns Hopkins)</a><a class="cf-chip" href="/ecosystem/organizations/?q=Cornell%20Tech%20Urban%20Innovation%20Fellowship%20(Urban%20Tech%20Hub)">Cornell Tech Urban Innovation Fellowship (Urban Tech Hub)</a><a class="cf-chip" href="/ecosystem/organizations/?q=International%20City%2FCounty%20Management%20Association%20(ICMA)">International City/County Management Association (ICMA)</a><a class="cf-chip" href="/ecosystem/organizations/?q=NSF%20TechAccess%3A%20AI-Ready%20America">NSF TechAccess: AI-Ready America</a><span class="cf-chip" style="background:transparent;border-style:dashed;">+4 more</span></span>
+      </div><div class="cf-row">
         <span class="cf-date">2026-11-25</span>
-        <span class="cf-summary">3 added, 2 removed, 13 updated</span>
-        <span class="cf-chips"><a class="cf-chip" href="/ecosystem/organizations/?q=GroundVue">GroundVue</a><a class="cf-chip" href="/ecosystem/organizations/?q=Monetary%20(fmr.%20DebtBook)">Monetary (fmr. DebtBook)</a><a class="cf-chip" href="/ecosystem/organizations/?q=Recoding%20America%20(fmr.%20Recoding%20America%20Fund)">Recoding America (fmr. Recoding America Fund)</a></span>
+        <span class="cf-summary">1 added, 15 updated</span>
+        <span class="cf-chips"><a class="cf-chip" href="/ecosystem/organizations/?q=GroundVue">GroundVue</a></span>
       </div><div class="cf-row">
         <span class="cf-date">2026-10-21</span>
         <span class="cf-summary">37 updated</span>
@@ -710,7 +719,7 @@
     <div>
     <div class="section-label" style="margin-top:24px;">Submit feedback</div>
     <div class="text-panel" style="border-left-color:var(--orange);display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;">
-      <p style="margin-bottom:0">Is an organization in the wrong category, or is something broken? Send a suggestion for the Organization Directory, Connect or the site, and we read everything.</p>
+      <p style="margin-bottom:0">Is an organization in the wrong segment, or is something broken? Send a suggestion for the Organization Directory, Connect or the site, and we read everything. To fix one organization's record, open its row in the <a href="./organizations/">directory</a> and use <strong>Suggest an edit</strong>.</p>
       <a href="mailto:statecapacityecosystem@gmail.com?subject=State%20Capacity%20Ecosystem%20Feedback" class="info-link" style="flex-shrink:0;white-space:nowrap;background:var(--orange-light);border-color:#DFCEA1;color:var(--orange);" onmouseover="this.style.background='var(--orange)';this.style.color='#fff';" onmouseout="this.style.background='var(--orange-light)';this.style.color='var(--orange)';">Send feedback ↗</a>
     </div>
     </div>
@@ -740,7 +749,7 @@
 <script src="/assets/sce-search.js"></script>
 <script>
 const SE_SEGMENTS = ["Advocacy","Capacity Building","Community","Digital Services & Consulting","Ecosystems","Fellowships","GovTech","Government","Investor","Philanthropy","Research"];
-const SE_GEO = ["Federal","State","City","Outside US"];
+const SE_GEO = ["Federal","State","Local","Outside US"];
 
 let seBooted = false;
 let seInited = false;
@@ -929,7 +938,7 @@ function seApplyParamsFromURL() {
   const seg = params.get('seg'); if (seg) seg.split('|').forEach(s => seState.seg.add(s));
   const area = params.get('area'); if (area) area.split('|').forEach(s => seState.area.add(s));
   const topic = params.get('topic'); if (topic) topic.split('|').forEach(s => seState.topic.add(s));
-  const geo = params.get('geo'); if (geo) geo.split('|').forEach(s => seState.geo.add(s));
+  const geo = params.get('geo'); if (geo) geo.split('|').forEach(s => seState.geo.add(s === 'City' ? 'Local' : s));
   document.querySelectorAll('#se-show-chips .se-chip').forEach(b => b.classList.toggle('active', b.dataset.show === seState.show));
   seMS.seg.sync(); seMS.geo.sync(); seProblemMS.sync();
   seSyncClear();
@@ -1090,7 +1099,7 @@ function seOrgCardHtml(entry) {
   const why = entry.why && entry.why.length ? `<div class="se-card-why">Why: ${seEsc(entry.why.join(', '))}</div>` : '';
   const focus = (o.focus || []).join(', ');
   return `<div class="se-card se-card-org">
-    <div class="se-card-top"><span class="se-card-type org">Organization</span>${isSunset ? '<span class="se-card-type sunset">Closed</span>' : ''}</div>
+    <div class="se-card-top"><span class="se-card-type org">Organization</span>${isSunset ? '<span class="se-card-type sunset">Closed</span>' : ''}${o.status === 'paused' ? '<span class="se-card-type paused">Paused</span>' : ''}</div>
     <div class="se-card-name">${seEsc(o.name)}</div>
     <div class="se-card-sub">${seEsc(o.primary_segment || '')}${focus ? ' · ' + seEsc(focus) : ''}</div>
     ${why}
@@ -1188,6 +1197,8 @@ function seBindSuggestChips() {
   }
 
   fetch('/data/changes.json').then(r => r.ok ? r.json() : null).then(data => {
+    const lr = document.getElementById('cf-refreshed');
+    if (lr && data && data.last_refreshed) lr.textContent = data.last_refreshed;
     renderChangeFeed(data);
   }).catch(() => {
     renderChangeFeed(null);

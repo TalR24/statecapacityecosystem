@@ -45,7 +45,7 @@ Other folders:
 
 Two source files, edited by people, never by scripts:
 
-- `data/directory.csv`: the organization sheet (Henry's export). Ten columns read by name: Org Name, Primary Segment, Secondary Segments, Focus, Description, Funding Model, Funding Detail, Website, Problem Area, Problem Topic.
+- `data/directory.csv`: the organization sheet (Henry's export). Ten columns read by name: Org Name, Primary Segment, Secondary Segments, Focus, Description, Funding Model, Funding Detail, Website, Problem Area, Problem Topic. Curation rules (Henry): organizations are never removed (a closed one stays and its Description starts with `Defunct (Mon YYYY)`), a paused program's Description has a sentence starting `Paused:`, and a renamed organization keeps `(fmr. Old Name)` in Org Name. Focus holds the government level: Federal, State, Local (renamed from City in Dec 2026). The builds (`build_affinity.py`, `build_people.py`) and the `sce-connect` Worker accept both City and Local and always emit Local, in the order Federal, State, Local; front-end pages also map old `geo=City` URL params to Local. Once Henry's Local-only CSV has landed, City support can be dropped.
 - `data/connect_submissions.csv`: the Connect directory of people and opportunities, published from Henry's curated CSV. The in-page form sends new submissions to the CRM for review (see Connect under decisions).
 
 Scripts (run from the repo root; `data/requirements-build.txt` lists numpy and sentence-transformers):
@@ -54,7 +54,7 @@ Scripts (run from the repo root; `data/requirements-build.txt` lists numpy and s
 |---|---|---|
 | `data/build_affinity.py` | `directory.csv` | `affinity.json`, `directory.json`, `affinity_search.json` (`--require-embeddings` fails instead of falling back to TF-IDF) |
 | `data/build_people.py` | `connect_submissions.csv` | `connect.json` (including `contact_preference`) |
-| `data/build_changes.py` | the JSON above | `changes.json` (per-org hashes plus the last 12 refresh diffs) |
+| `data/build_changes.py` | the JSON above | `changes.json` (per-org website and hash, `last_refreshed`, and the last 12 refresh diffs). Rows match on normalized website, then name, then the `(fmr. Old Name)` tag, so a rename is one update with `previous_name`, never a removal plus an addition. `--diff OLD.csv NEW.csv` prints a diff without writing |
 | `data/build_substack.py` | Substack archive API | `substack_posts.json` |
 | `data/update_stats.py` | `affinity.json` | patches stat strings in `ecosystem/methodology/index.html` and this README |
 | `data/build_static_snapshots.py` | the JSON files | pre-rendered copies of JS-built content on 8 pages (see below) |
@@ -82,19 +82,19 @@ score = 0.40 x P(description embedding cosine)
 - **Funders (0.15):** Jaccard over funders from the `KNOWN_FUNDERS` list (with aliases) plus a regex for names ending in Foundation, Fund, Ventures, Philanthropies, Trust or Initiative. Zero when either organization has no detected funder.
 - **Segments (0.15):** plain Jaccard over primary and secondary segments, no primary-segment boost.
 - **Edges:** each organization keeps its K=6 strongest pairs; the edge set is the union. `mutual` marks pairs where each is in the other's top six. No score floor and no per-organization edge limit, so hubs exist. Each edge stores its shared topics, funders and terms.
-- **Status:** `sunset` when the description matches the regex in `SUNSET_RE`, or the name is in `STATUS_OVERRIDES`.
+- **Status:** `sunset` (shown as Closed) when the description starts with `Defunct (`; `paused` (shown as Paused) when a sentence starts with `Paused:`; `active` otherwise. `status_note` holds the date in the parentheses or the Paused sentence. `STATUS_OVERRIDES` still wins when set.
 
 Current dataset stats (refreshed by `data/update_stats.py`; do not reword these four lines, the script matches them):
-- 335 orgs, 1,382 kept edges
-- Funder coverage: 77/335 orgs
-- Max edge: 0.97, median: 0.74 (kept edges; the map opens at the 25th percentile)
+- 341 orgs, 1,422 kept edges
+- Funder coverage: 82/341 orgs
+- Max edge: 0.92, median: 0.73 (kept edges; the map opens at the 25th percentile)
 
-Other facts from `affinity.json`: 7 Problem Areas, 36 Problem Topics, 11 segments, 628 mutual edges, 2 sunset organizations.
+Other facts from `affinity.json`: 7 Problem Areas, 36 Problem Topics, 11 segments, 624 mutual edges, 4 closed and 1 paused organizations.
 
 ### Search
 
 `assets/sce-search.js` is the only search engine. It serves the Ecosystem landing modal, `/ecosystem/search/` and the directory search box, fetching `directory.json`, `affinity_search.json` and `connect.json` lazily. Ranking is TF-IDF cosine in the browser plus a name-substring bonus and multiplicative boosts (topic or area named in the query, place match, level match, funding intent). The default tab is a guided sentence builder (`SCESearch.mountGuide()`, goals in `SCESearch.GOALS`); the keyword tab carries `mode=search` in its URL.
-For 335 orgs with rich curator-assigned tags, TF-IDF in the browser is the right split: the affinity score uses embeddings at build time, and the query has to be scored with nothing to download.
+For 341 orgs with rich curator-assigned tags, TF-IDF in the browser is the right split: the affinity score uses embeddings at build time, and the query has to be scored with nothing to download.
 Keep the tokenizer (minimum 3 letters except `ai ml ux hr dc ev`, same stopword list) identical in `build_affinity.py`, the Affinity Map page and `sce-search.js`; `site_health.py` checks this.
 
 ### Static snapshots
@@ -176,7 +176,7 @@ Segment colors encode data and are not rethemed. The map lives in `SEGMENT_COLOR
 10. **Terminology:** the page is "Organization Directory"; the feature keeps the proper noun "Connect" ("Add Yourself to Connect"). Connect uses neutral words ("entry", "Name"), never "person" or "practitioners".
 11. **Links as buttons:** standalone links use `class="sce-btn"` (or `.btn-primary` / `.btn-outline` on new markup); a card with exactly one link becomes clickable as a whole through the `:has` rule in `assets/sce.css` (add a new card class there).
 12. **Hosted prototypes** (tideline, hearts-and-minds, budget-requests, grocery, the Mamdani prototypes) are served as-is with no chrome injected.
-13. **Hardcoded "300+ organizations"** copy (homepage, Ecosystem dropdown) changes only when the organization count crosses a hundred; `site_health.py` flags it.
+13. **The "300+ organizations" label** is the live count rounded down to the hundred: `update_stats.py` patches every "N00+ organizations" string on the site and `sync_chrome.py` derives the nav dropdown text; `site_health.py` flags any stale one.
 14. **Dated backup CSVs** in `data/` are local working files; the tracked source is `directory.csv`.
 15. **Design system and chrome (decision #30, Oct 15 2026):** follow `assets/sce.css` and the homepage. Never paste page-level fonts, colors, header or footer markup; extend `sce.css`. The header and footer come only from `data/sync_chrome.py` (edit its strings, run it, then `site_health.py` checks parity). Mission and vision match the homepage word for word: mission "Connect the people working to improve government. Help them build tools government can use."; vision "A government with the technology and talent to deliver for the people it serves."
 16. **Copy register:** the homepage is the model. Short plain sentences in the "we" voice, who it is for and what they get, real numbers, headlines as complete sentences. Name the audience the way the homepage does (public servants, technologists, researchers, funders).
@@ -200,5 +200,5 @@ Segment colors encode data and are not rethemed. The map lives in `SEGMENT_COLOR
 - **TF-IDF:** term frequency times inverse document frequency; rare distinctive words weigh more than common ones. Used for browser search.
 - **Jaccard:** intersection over union of two sets; used for topics, funders and segments.
 - **Problem Area / Problem Topic:** 7 coarse buckets and 36 fine tags; Topic maps to `problem_statements` in the JSON.
-- **Sunset:** an organization described as defunct or wound down; kept in the data, hollow on the map, hideable.
+- **Sunset:** the internal status code for Closed (description starts with `Defunct (`); kept in the data, hollow on the map, hideable. **Paused** is the second non-active status.
 - **Mutual edge:** each organization is in the other's top six.

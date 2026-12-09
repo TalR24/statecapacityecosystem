@@ -145,7 +145,8 @@ def orgs_rows():
         desc = f'<div class="desc-text">{esc(trunc)}</div>' if raw else DASH_FAINT
         areas = [norm_area(a) for a in o.get("problem_areas") or []]
         name_style = ' style="color:var(--text-faint)"' if sunset else ""
-        sun = ' <span class="seg-tag secondary" style="background:#f3f4f6;color:var(--text-faint)">Closed</span>' if sunset else ""
+        sun = (' <span class="seg-tag secondary" style="background:#f3f4f6;color:var(--text-faint)">Closed</span>' if sunset else
+               ' <span class="seg-tag secondary" style="background:#FBF3DF;color:#6E4E1E">Paused</span>' if o.get("status") == "paused" else "")
         out.append(
             f'<tr class="data-row" data-id="{o["id"]}">\n'
             f'    <td class="name-cell"><div class="org-name"{name_style}>{esc(o["name"])}</div></td>\n'
@@ -327,6 +328,7 @@ BLOCKS = [
     ("ecosystem/connect/index.html", "connect-count", people_count),
     ("ecosystem/connect/index.html", "connect-rows", people_rows),
     ("ecosystem/index.html", "change-feed", change_feed),
+    ("ecosystem/index.html", "cf-refreshed", lambda: esc((load("changes.json") or {}).get("last_refreshed") or "")),
     ("ecosystem/index.html", "eco-seg-bars", eco_seg_bars),
     ("ecosystem/methodology/index.html", "stat-mutual", lambda: stat("mutual_count")),
     ("ecosystem/methodology/index.html", "stat-cross", lambda: stat("cross_pct")),

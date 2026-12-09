@@ -14,11 +14,18 @@ are never touched. The active nav item is set from the page's path.
 Since Oct 15 2026 (Henry's homepage redesign, README decision #30).
 """
 
+import json
 import re
 import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+
+# "300+" in the nav is the live organization count rounded down to the hundred.
+try:
+    ORG_LABEL = f'{json.loads((ROOT / "data" / "affinity.json").read_text())["stats"]["org_count"] // 100 * 100}+'
+except Exception:
+    ORG_LABEL = "300+"
 
 SLACK = "/community/slack/"  # the Get involved form on the Slack page (posts to the intake Worker)
 CONTACT = "/community/slack/?contact=1"
@@ -31,7 +38,7 @@ LOGO = '<img src="/assets/sce_logo.svg" width="28" height="28" alt="">'
 SECTIONS = [
     ("ecosystem", "Ecosystem", "/ecosystem/", [
         ("/ecosystem/search/", "Search", "Find who's working on your problem."),
-        ("/ecosystem/organizations/", "Organization Directory", "300+ organizations helping government deliver."),
+        ("/ecosystem/organizations/", "Organization Directory", f"{ORG_LABEL} organizations helping government deliver."),
         ("/ecosystem/connect/", "Connect", "Find people and open opportunities and add your own."),
         ("/ecosystem/affinity-map/", "Affinity Map", "What organizations have in common."),
     ]),

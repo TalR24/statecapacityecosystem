@@ -459,17 +459,17 @@
           <label class="control-label">Segment filter</label>
           <div class="seg-chips" id="seg-chips">
 <!-- static:segment-chips:start -->
-<div class="seg-chip" data-seg="Government" style="border-color:#0891b2; color:#0891b2"><span class="swatch" style="background:#0891b2"></span>Government <span style="opacity:0.55;font-weight:500">56</span></div>
-<div class="seg-chip" data-seg="Research" style="border-color:#2563eb; color:#2563eb"><span class="swatch" style="background:#2563eb"></span>Research <span style="opacity:0.55;font-weight:500">50</span></div>
+<div class="seg-chip" data-seg="Government" style="border-color:#0891b2; color:#0891b2"><span class="swatch" style="background:#0891b2"></span>Government <span style="opacity:0.55;font-weight:500">59</span></div>
+<div class="seg-chip" data-seg="Research" style="border-color:#2563eb; color:#2563eb"><span class="swatch" style="background:#2563eb"></span>Research <span style="opacity:0.55;font-weight:500">54</span></div>
 <div class="seg-chip" data-seg="GovTech" style="border-color:#16a34a; color:#16a34a"><span class="swatch" style="background:#16a34a"></span>GovTech <span style="opacity:0.55;font-weight:500">49</span></div>
-<div class="seg-chip" data-seg="Philanthropy" style="border-color:#dc2626; color:#dc2626"><span class="swatch" style="background:#dc2626"></span>Philanthropy <span style="opacity:0.55;font-weight:500">37</span></div>
+<div class="seg-chip" data-seg="Philanthropy" style="border-color:#dc2626; color:#dc2626"><span class="swatch" style="background:#dc2626"></span>Philanthropy <span style="opacity:0.55;font-weight:500">34</span></div>
+<div class="seg-chip" data-seg="Fellowships" style="border-color:#d97706; color:#d97706"><span class="swatch" style="background:#d97706"></span>Fellowships <span style="opacity:0.55;font-weight:500">26</span></div>
 <div class="seg-chip" data-seg="Digital Services &amp; Consulting" style="border-color:#0d9488; color:#0d9488"><span class="swatch" style="background:#0d9488"></span>Digital Services &amp; Consulting <span style="opacity:0.55;font-weight:500">24</span></div>
-<div class="seg-chip" data-seg="Ecosystems" style="border-color:#65a30d; color:#65a30d"><span class="swatch" style="background:#65a30d"></span>Ecosystems <span style="opacity:0.55;font-weight:500">24</span></div>
-<div class="seg-chip" data-seg="Fellowships" style="border-color:#d97706; color:#d97706"><span class="swatch" style="background:#d97706"></span>Fellowships <span style="opacity:0.55;font-weight:500">24</span></div>
+<div class="seg-chip" data-seg="Ecosystems" style="border-color:#65a30d; color:#65a30d"><span class="swatch" style="background:#65a30d"></span>Ecosystems <span style="opacity:0.55;font-weight:500">23</span></div>
 <div class="seg-chip" data-seg="Advocacy" style="border-color:#db2777; color:#db2777"><span class="swatch" style="background:#db2777"></span>Advocacy <span style="opacity:0.55;font-weight:500">21</span></div>
 <div class="seg-chip" data-seg="Community" style="border-color:#7c3aed; color:#7c3aed"><span class="swatch" style="background:#7c3aed"></span>Community <span style="opacity:0.55;font-weight:500">21</span></div>
-<div class="seg-chip" data-seg="Investor" style="border-color:#9333ea; color:#9333ea"><span class="swatch" style="background:#9333ea"></span>Investor <span style="opacity:0.55;font-weight:500">21</span></div>
-<div class="seg-chip" data-seg="Capacity Building" style="border-color:#ca8a04; color:#ca8a04"><span class="swatch" style="background:#ca8a04"></span>Capacity Building <span style="opacity:0.55;font-weight:500">8</span></div>
+<div class="seg-chip" data-seg="Investor" style="border-color:#9333ea; color:#9333ea"><span class="swatch" style="background:#9333ea"></span>Investor <span style="opacity:0.55;font-weight:500">20</span></div>
+<div class="seg-chip" data-seg="Capacity Building" style="border-color:#ca8a04; color:#ca8a04"><span class="swatch" style="background:#ca8a04"></span>Capacity Building <span style="opacity:0.55;font-weight:500">10</span></div>
 <!-- static:segment-chips:end -->
 </div>
           <div class="toggle-row">
@@ -650,7 +650,7 @@ function tokenize(s) {
 }
 // Geographic terms in a query → the focus value they imply.
 const GEO_FOCUS_MAP = [
-  { terms: ["nyc","new york city","new york","city","local","municipal","county"], focus: "City" },
+  { terms: ["nyc","new york city","new york","city","local","municipal","county"], focus: "Local" },
   { terms: ["state","albany","statewide"], focus: "State" },
   { terms: ["federal","national","dc","washington","capitol"], focus: "Federal" },
 ];
@@ -1057,7 +1057,7 @@ function buildOrgsView() {
     .enter().append("text")
     .attr("class","label")
     .attr("text-anchor","middle")
-    .text(d => shortName(d.name) + (d.status === "sunset" ? " (sunset)" : ""));
+    .text(d => shortName(d.name) + (d.status === "sunset" ? " (closed)" : d.status === "paused" ? " (paused)" : ""));
 
   svg.on("click", () => { selected = null; selectedFunder = null; selectedEdge = null; pathResult = null; renderDetail(); updateHover(); });
 
@@ -1317,13 +1317,13 @@ function renderNodeDetail(panel) {
     ? allPeople.filter(p => orgTopics.has(p.problem_topic))
     : [];
 
-  const sunsetLine = (o.status === "sunset" && o.status_note)
+  const sunsetLine = (o.status === "sunset" || o.status === "paused")
     ? `<div class="detail-meta-item" style="grid-column:1/-1">
-        <div class="meta-val">Closed: ${esc(o.status_note)}</div>
+        <div class="meta-val">${o.status === "sunset" ? "Closed" : "Paused"}${o.status_note ? ": " + esc(o.status_note) : ""}</div>
       </div>` : "";
 
   panel.innerHTML = `
-    <div class="detail-name">${esc(o.name)}${o.status === "sunset" ? " (sunset)" : ""}</div>
+    <div class="detail-name">${esc(o.name)}${o.status === "sunset" ? " (closed)" : o.status === "paused" ? " (paused)" : ""}</div>
     <div class="detail-segs">${segHtml}${focHtml}</div>
     <div class="detail-desc">${esc(o.description || "—")}</div>
     <div class="detail-meta-grid">
@@ -1801,7 +1801,7 @@ function applyURLStateFromParams(sliderMin, sliderMax) {
       allNodes.filter(n => n.primary_segment === b).length - allNodes.filter(n => n.primary_segment === a).length));
   }
   const geo = params.get("geo");
-  if (geo) { geo.split(",").forEach(v => msFocus.selected.add(v)); msFocus._sync(); msFocus._upd(); }
+  if (geo) { geo.split(",").forEach(v => msFocus.selected.add(v === "City" ? "Local" : v)); msFocus._sync(); msFocus._upd(); }
   const area = params.get("area");
   if (area) { area.split(",").forEach(v => msArea.selected.add(v)); msArea._sync(); msArea._upd(); }
   const topic = params.get("topic");

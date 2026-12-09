@@ -264,41 +264,56 @@
 
 
       <h2>What state capacity means here</h2>
-      <p>We include organizations that help government become more capable and exclude organizations that do government's work for it. We add an organization if it helps government in the United States expand its own effectiveness or operating capacity.</p>
+      <p>We include organizations that help government in the United States build its own capacity to deliver: better tools, better-run processes, and stronger teams. We leave out organizations that do government's work for it, such as managed services that replace staff or products that lock agencies in at scale. Companies are included only when government is their main paying customer and their product adds to government's own operating capacity. Advocacy is included only when it builds that capacity. Organizations based outside the U.S. are included when they serve U.S. governments. When a case is borderline, we leave it out.</p>
 
       <h2>Data fields</h2>
+      <p>Each organization has 10 columns plus a derived Status.</p>
       <ul>
         <li><strong>Organization Name</strong>: the name of the organization.</li>
         <li><strong>Primary Segment</strong>: primary categorization based on the organization's focus.</li>
         <li><strong>Secondary Segments</strong>: additional areas the organization works on.</li>
-        <li><strong>Geography</strong>: geographic level at which the organization operates.</li>
-        <li><strong>Description</strong>: a 1–3 sentence summary of what the organization does.</li>
-        <li><strong>Funding Model</strong>: how the organization is funded.</li>
+        <li><strong>Geography</strong>: the levels of government the organization works with: Federal, State, Local, or Outside US. Local covers cities, counties, tribes, and regional bodies.</li>
+        <li><strong>Description</strong>: 1-3 sentences, 50 words or fewer.</li>
+        <li><strong>Funding Model</strong>: Government, Government Contracts, University, Private, Philanthropy, Membership, Earned Revenue, Volunteer, or one VC-backed stage label (VC-backed; Seed, Early, Growth, or Mature stage). An organization can have several, listed in that order.</li>
         <li><strong>Funding Detail</strong>: free-text description of funding detail.</li>
         <li><strong>Website</strong>: the organization's homepage.</li>
         <li><strong>Problem Area</strong>: problem topics classified into 7 buckets: Participatory Democracy, Procurement &amp; Operations, Service Delivery, Talent &amp; Hiring, Technology &amp; Data, Test &amp; Learn, Domains.</li>
         <li><strong>Problem Topic</strong>: 36 specific issues nested under the Problem Areas.</li>
-        <li><strong>Status</strong>: active, or closed when the description says the organization has closed. For now we infer it from the description text.</li>
+        <li><strong>Status</strong>: Active, Paused, or Closed, derived from the Description. A closed organization stays in the directory and its description starts with "Defunct (Mon YYYY)". A paused program's description has a sentence starting with "Paused:". Every other organization is Active.</li>
       </ul>
 
       <h2>Segment taxonomy</h2>
       <p>An organization's segment describes its primary operating model.</p>
-      <ul>
-        <li><strong>Advocacy</strong>: Organizations pushing for policy and structural changes that enable better government.</li>
-        <li><strong>Capacity Building</strong>: Groups training and strengthening the government workforce.</li>
-        <li><strong>Community</strong>: Networks and communities of practice connecting government practitioners.</li>
-        <li><strong>Digital Services &amp; Consulting</strong>: Firms doing hands-on technology and service design work with government.</li>
-        <li><strong>Ecosystems</strong>: Connectors and conveners building the field itself.</li>
-        <li><strong>Fellowships</strong>: Programs placing talent inside government agencies.</li>
-        <li><strong>GovTech</strong>: Companies building software and tools for government customers.</li>
-        <li><strong>Government</strong>: Public agencies and internal teams leading change from within.</li>
-        <li><strong>Investor</strong>: Funds and investors backing companies in this space.</li>
-        <li><strong>Philanthropy</strong>: Foundations and funders supporting the broader ecosystem.</li>
-        <li><strong>Research</strong>: Organizations studying what works and building the evidence base.</li>
-      </ul>
+      <div style="overflow-x:auto">
+      <table class="signals">
+        <thead>
+          <tr><th>Segment</th><th>Definition</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Advocacy</td><td>Organizations pushing for modernization, tech talent, and public interest technology policy.</td></tr>
+          <tr><td>Capacity Building</td><td>Programs that train and upskill government staff and practitioners.</td></tr>
+          <tr><td>Community</td><td>Volunteer civic tech groups and peer networks of individual practitioners.</td></tr>
+          <tr><td>Digital Services &amp; Consulting</td><td>Mission-driven firms and nonprofits whose hands-on work lands inside government.</td></tr>
+          <tr><td>Ecosystems</td><td>Intermediaries and associations that connect government with industry, academia, and peer institutions to pilot, buy, and share what works.</td></tr>
+          <tr><td>Fellowships</td><td>Programs that place people inside government teams.</td></tr>
+          <tr><td>GovTech</td><td>Companies whose main customer is government and whose product adds to its operating capacity.</td></tr>
+          <tr><td>Government</td><td>Digital service, innovation, delivery, and technology teams inside government.</td></tr>
+          <tr><td>Investor</td><td>Investors with a demonstrated focus on government technology that builds capacity.</td></tr>
+          <tr><td>Philanthropy</td><td>Foundations and pooled funds whose main activity is grantmaking.</td></tr>
+          <tr><td>Research</td><td>Think tanks, university centers, and research institutions studying government performance and state capacity.</td></tr>
+        </tbody>
+      </table>
+      </div>
 
       <h2>Problems taxonomy</h2>
-      <p>An organization gets a problem tag if it solves that problem directly for government, funds or builds the infrastructure that improves it, or sets the standards that govern it. The problem has to be part of the organization's mission. Side projects and one-time grants do not count.</p>
+      <p>An organization gets a problem tag when the problem is part of its mission and it helps government in one of four ways:</p>
+      <ul>
+        <li><strong>Solving</strong>: it addresses the problem directly.</li>
+        <li><strong>Enabling</strong>: it funds, studies, or staffs the work.</li>
+        <li><strong>Governing</strong>: it sets the standards.</li>
+        <li><strong>Applying</strong>: it brings a general skill to one policy area, like service design for Medicaid.</li>
+      </ul>
+      <p>Side projects and one-time grants don't count. Government teams need a named program or stated priority.</p>
       <div style="overflow-x:auto">
       <table class="signals">
         <thead>
@@ -310,15 +325,15 @@
           <tr><td>Transparency &amp; Accountability</td><td>Transparency, open data, FOIA, and public accountability infrastructure.</td></tr>
           <tr><td class="area" rowspan="4">Procurement &amp; Operations</td><td>Operational Excellence</td><td>Improving how government operates internally: processes, systems, and workforce efficiency.</td></tr>
           <tr><td>Procurement Reform</td><td>Modernizing how government buys, evaluates vendors, and manages technology and service contracts.</td></tr>
-          <tr><td>Reaction Time</td><td>Improving the speed at which government can respond to problems and opportunities.</td></tr>
+          <tr><td>Reaction Time</td><td>How fast government can notice a problem or opportunity and act on it.</td></tr>
           <tr><td>Regulatory &amp; Administrative Burden</td><td>Reducing unnecessary complexity in government rules, forms, procedures, and compliance requirements.</td></tr>
           <tr><td class="area" rowspan="2">Service Delivery</td><td>Benefits Access</td><td>Improving resident access to and delivery of government benefit programs.</td></tr>
           <tr><td>Service Design</td><td>Human-centered design of government services, forms, processes, and digital interfaces.</td></tr>
           <tr><td class="area" rowspan="5">Talent &amp; Hiring</td><td>Expert Contribution</td><td>Placing or mobilizing subject matter experts to work on government problems.</td></tr>
           <tr><td>Hiring Architecture</td><td>Redesigning how government structures its talent acquisition and retention systems.</td></tr>
           <tr><td>Hiring Process</td><td>Improving the mechanics of government recruitment, assessment, and onboarding.</td></tr>
-          <tr><td>Talent Pipeline</td><td>Building pathways for technologists, policy experts, and public servants to enter government.</td></tr>
-          <tr><td>Workforce Development</td><td>Upskilling existing government workers and the broader labor force served by government programs.</td></tr>
+          <tr><td>Talent Pipeline</td><td>Bringing new technologists and policy experts into government.</td></tr>
+          <tr><td>Workforce Development</td><td>Upskilling people already in the public workforce, or the labor force that public programs serve.</td></tr>
           <tr><td class="area" rowspan="4">Technology &amp; Data</td><td>Data Integration</td><td>Breaking down fragmented data systems that prevent agencies from sharing information.</td></tr>
           <tr><td>Data Security</td><td>Protecting government systems and data from cyber threats.</td></tr>
           <tr><td>Legacy Systems</td><td>Replacing or modernizing outdated government technology infrastructure.</td></tr>
@@ -335,8 +350,8 @@
           <tr><td>Crisis Response</td><td>Government capacity for emergency management, disaster response, and 911 systems.</td></tr>
           <tr><td>Economic Mobility</td><td>Government programs and systems that improve economic opportunity for residents.</td></tr>
           <tr><td>Education Delivery</td><td>Technology capacity for government education agencies to deliver and improve learning.</td></tr>
-          <tr><td>Healthcare Access</td><td>Technology capacity for government health programs: Medicaid, Medicare, public health delivery.</td></tr>
-          <tr><td>Housing &amp; Land Use</td><td>Government capacity for housing policy, permitting, zoning, and affordable housing delivery.</td></tr>
+          <tr><td>Healthcare Access</td><td>Technology and delivery for Medicaid, Medicare, and other health coverage programs.</td></tr>
+          <tr><td>Housing &amp; Land Use</td><td>Housing supply, zoning, land use, and affordable housing programs.</td></tr>
           <tr><td>Permitting &amp; Licensing</td><td>Modernizing government permitting, licensing, and code enforcement processes.</td></tr>
           <tr><td>Physical Infrastructure</td><td>Technology capacity for managing roads, utilities, transit, and built environment.</td></tr>
           <tr><td>Public Health</td><td>Capacity of public health departments and agencies to deliver and modernize health programs.</td></tr>
@@ -350,7 +365,7 @@
       <ul>
         <li><strong>Search</strong> accepts an organization name or a natural-language phrase ("procurement reform in NYC", "AI in benefits delivery") and ranks the table by relevance using the same engine as the Search page (see Search below).</li>
         <li><strong>Primary segment</strong>, <strong>Geography</strong>, <strong>Problem area</strong> and <strong>Problem topic</strong> are multi-selects; an organization matches if it carries any of the selected values.</li>
-        <li><strong>Hide closed organizations</strong> removes organizations whose description says they have closed. They stay in the directory as history, marked with a Closed chip.</li>
+        <li><strong>Hide closed organizations</strong> removes organizations whose description says they have closed. They stay in the directory as history, marked with a Closed chip. Paused programs stay visible with a Paused chip.</li>
         <li>The <strong>detail row</strong> shows the full record, the three most similar organizations from the affinity score, the people and opportunities on Connect from the same organization (or, failing that, on the same problem topics), and a <strong>Suggest an edit</strong> button that opens the submission form prefilled with the current values.</li>
         <li>Every filter, the search text, the page and the open row live in the URL, so <strong>Copy link</strong> gives you a view you can send to someone else.</li>
       </ul>
@@ -361,12 +376,12 @@
 
 
       <h2>Change feed</h2>
-      <p>The directory refreshes daily. Each run compares the new spreadsheet to the last one and records which organizations were added, removed, or edited. The latest changes appear on the <a href="/ecosystem/#changes">Ecosystem page</a>.</p>
+      <p>The directory refreshes daily. Each run compares the new spreadsheet to the last one and records which organizations were added, removed, or edited. Rows are matched on their website first and on their name second, and a renamed organization, which keeps its old name as "(fmr. Old Name)", counts as one edit. The latest changes and the date of the last refresh appear on the <a href="/ecosystem/#changes">Ecosystem page</a>.</p>
 
       <h2>Search</h2>
       <p>One search box ranks organizations and the people and opportunities on Connect together. It lives on the <a href="/ecosystem/search/">Search page</a>, in the Ecosystem page's search panel and behind the directory's search box. Type a problem, a place, or a name; filter by what to show, segment, problem area or topic, and geography; every state lives in the URL so a result set can be shared.</p>
-      <p>Search opens on a guided sentence: "I am a/an [role] looking for [anything] working on [any problem] at [any] level." Any one choice is enough. The goal sets a visible filter (funding shows Philanthropy and Investor organizations and Connect entries offering funding or grants; tools and vendors shows GovTech and Digital Services organizations; and so on for nine goals), the problem and level narrow it, and the role only suggests a goal. The result is a starting point: links that open the Organization Directory, the Affinity Map and Connect with those filters applied, plus the top organizations and people, ordered by how many of the chosen topics they carry. Closed organizations are left out. The second tab is the keyword search described next.</p>
-      <p>How keyword search ranks. At build time, every organization's description, problem-topic tags, segments, and funding-detail text are tokenized into one bag and a TF-IDF vector is stored in a static file of about 190 KB; the people index is built the same way in the browser from Connect entries. At query time the browser tokenizes the query, builds an IDF-weighted vector, and takes the cosine similarity against every organization and person. Then four adjustments: an exact substring match on a name adds 0.5; a query that contains a full topic or area name multiplies tagged organizations and people by 1.75; a place name that appears in an organization's name or description (a state, a major city, NYC) multiplies by 1.5, and a level word (state, federal, local) multiplies by 1.25 for organizations at that level; a query about money (fund, funder, foundation, philanthropy, investor) multiplies Philanthropy and Investor organizations by 1.5. Multiplying rather than adding keeps an irrelevant org from outranking a relevant one on geography alone. Each result says why it matched.</p>
+      <p>Search opens on a guided sentence: "I am a/an [role] looking for [anything] working on [any problem] at [any] level." Any one choice is enough. The goal sets a visible filter (funding shows Philanthropy and Investor organizations and Connect entries offering funding or grants, and tools and vendors shows GovTech and Digital Services organizations). The nine goals are organizations, funding, a job or fellowship, tools and vendors, research and evidence, people to talk to, collaborators, government teams, and training and peer networks. The problem and level narrow it, and the role only suggests a goal. The result is a starting point: links that open the Organization Directory, the Affinity Map and Connect with those filters applied, plus the top organizations and people, ordered by how many of the chosen topics they carry. Closed organizations are left out. The second tab is the keyword search described next.</p>
+      <p>How keyword search ranks. At build time, every organization's description, problem-topic tags, segments, and funding-detail text are tokenized into one bag and a TF-IDF vector is stored in a static file of about 190 KB; the people index is built the same way in the browser from Connect entries. At query time the browser tokenizes the query, builds an IDF-weighted vector, and takes the cosine similarity against every organization and person. Then four adjustments: an exact substring match on a name adds 0.5; a query that contains a full topic or area name multiplies tagged organizations and people by 1.75; a place name that appears in an organization's name or description (a state, a major city, NYC) multiplies by 1.5, and a level word (federal, state, or local, city, or county for Local) multiplies by 1.25 for organizations at that level; a query about money (fund, funder, foundation, philanthropy, investor) multiplies Philanthropy and Investor organizations by 1.5. Multiplying rather than adding keeps an irrelevant org from outranking a relevant one on geography alone. Each result says why it matched.</p>
       <p>Search is keyword-based: it cannot know that "permits" and "licensing" are the same concept unless the words co-occur in the corpus. The affinity score below uses sentence embeddings for exactly that reason; search stays on TF-IDF because the index has to run in the browser with nothing to download. Two-letter terms that matter here (AI, ML, UX, HR, DC, EV) are kept; other tokens under three letters are dropped.</p>
 
       <h2>The affinity score</h2>
@@ -413,7 +428,7 @@
       <h3>Shared funders (15%)</h3>
       <p>Funders are pulled from the free-text Funding Detail two ways: a curated list of well-known philanthropies, foundations, and venture funds (Schmidt Futures, Open Philanthropy, Omidyar Network, Ford, MacArthur, Knight, Bloomberg, Arnold Ventures, and others), and a pattern that catches any capitalized name ending in Foundation, Fund, Ventures, Philanthropies, Trust, or Initiative. The signal is the Jaccard similarity of the two funder sets, and it is zero when either organization has no detected funder.</p>
       <div class="callout">
-        <strong>Limitation worth flagging.</strong> Approximately 77 of 335 organizations have at least one named funder detected. Smaller foundations, family offices, and government grants are still missed, and a Funding Detail that says "philanthropic grants" names nobody. Organizations that share an unlisted funder will not score on this signal, so the description and topic scores carry them.
+        <strong>Limitation worth flagging.</strong> Approximately 82 of 341 organizations have at least one named funder detected. Smaller foundations, family offices, and government grants are still missed, and a Funding Detail that says "philanthropic grants" names nobody. Organizations that share an unlisted funder will not score on this signal, so the description and topic scores carry them.
       </div>
 
       <h3>Shared segments (15%)</h3>
@@ -421,8 +436,8 @@
 
       <h3>Which edges are kept</h3>
       <p>Every organization keeps its six strongest pairs, and the map's edge set is the union of those lists. An edge is <strong>mutual</strong> when each organization is in the other's top six; the map draws mutual edges solid and one-way edges faint. There is no minimum score and no cap on how many lists an organization can appear in, so a fellowship program that many organizations resemble can hold twenty edges while a niche vendor holds six. Organizations whose description says they have closed are marked closed, drawn hollow, and can be hidden.</p>
-      <p>The published dataset has <strong>335 nodes and 1,382 edges</strong>, with a maximum edge score of 0.97 and a median of 0.74. <span data-stat-line>Of those edges, <span data-stat="mutual_count"><!-- static:stat-mutual:start -->
-628
+      <p>The published dataset has <strong>341 nodes and 1,422 edges</strong>, with a maximum edge score of 0.92 and a median of 0.73. <span data-stat-line>Of those edges, <span data-stat="mutual_count"><!-- static:stat-mutual:start -->
+624
 <!-- static:stat-mutual:end --></span> are mutual and <span data-stat="cross_pct"><!-- static:stat-cross:start -->
 29%
 <!-- static:stat-cross:end --></span> connect organizations in different primary segments.</span> The map opens at the 25th-percentile score so the weakest quarter of edges is hidden until you lower the slider.</p>
@@ -435,7 +450,7 @@
           <tr><th>Signal</th><th>Weight</th><th>Raw range</th><th>Notes</th></tr>
         </thead>
         <tbody>
-          <tr><td>Sentence-embedding cosine (name, description, topics)</td><td class="weight">0.40</td><td>0 to 1.0</td><td>Most pairs land between 0.2 and 0.6; scaling spreads them out.</td></tr>
+          <tr><td>Sentence-embedding cosine (name, description, topics)</td><td class="weight">0.40</td><td>-1.0 to 1.0, clamped to 0 to 1.0</td><td>A negative cosine means the descriptions point in unrelated directions, so the build sets it to 0 before scaling. Most pairs land between 0.2 and 0.6, and scaling spreads them out.</td></tr>
           <tr><td>Rarity-weighted topic Jaccard</td><td class="weight">0.30</td><td>0 to 1.0</td><td>Highest-confidence signal: curator-assigned tags.</td></tr>
           <tr><td>Named-funder Jaccard</td><td class="weight">0.15</td><td>0 to 1.0</td><td>Zero when either organization has no detected funder.</td></tr>
           <tr><td>Segment Jaccard (no primary boost)</td><td class="weight">0.15</td><td>0 to 1.0</td><td>Kept small on purpose as a tiebreaker.</td></tr>
@@ -458,19 +473,19 @@
       <p><strong>It does not show</strong> documented relationships. The data does not encode partnerships, joint programs, alumni flows, board interlocks, or co-investments. An edge is an inference from public descriptions and tags and does not mean two organizations work together.</p>
 
       <h2>Color palette</h2>
-      <p>Primary segments are color-coded consistently across the directory's segment column and the Affinity Map's circles. The mapping:</p>
+      <p>Primary segments are color-coded consistently across the directory's segment column and the Affinity Map's circles. The mapping, with each color's hex value:</p>
       <ul style="list-style:none; padding-left:0; columns:2; column-gap:24px;">
-        <li style="break-inside:avoid"><span style="display:inline-block;width:11px;height:11px;border-radius:50%;background:#2563eb;margin-right:6px;vertical-align:middle"></span>Research</li>
-        <li style="break-inside:avoid"><span style="display:inline-block;width:11px;height:11px;border-radius:50%;background:#0891b2;margin-right:6px;vertical-align:middle"></span>Government</li>
-        <li style="break-inside:avoid"><span style="display:inline-block;width:11px;height:11px;border-radius:50%;background:#dc2626;margin-right:6px;vertical-align:middle"></span>Philanthropy</li>
-        <li style="break-inside:avoid"><span style="display:inline-block;width:11px;height:11px;border-radius:50%;background:#d97706;margin-right:6px;vertical-align:middle"></span>Fellowships</li>
-        <li style="break-inside:avoid"><span style="display:inline-block;width:11px;height:11px;border-radius:50%;background:#7c3aed;margin-right:6px;vertical-align:middle"></span>Community</li>
-        <li style="break-inside:avoid"><span style="display:inline-block;width:11px;height:11px;border-radius:50%;background:#16a34a;margin-right:6px;vertical-align:middle"></span>GovTech</li>
-        <li style="break-inside:avoid"><span style="display:inline-block;width:11px;height:11px;border-radius:50%;background:#db2777;margin-right:6px;vertical-align:middle"></span>Advocacy</li>
-        <li style="break-inside:avoid"><span style="display:inline-block;width:11px;height:11px;border-radius:50%;background:#0d9488;margin-right:6px;vertical-align:middle"></span>Digital Services &amp; Consulting</li>
-        <li style="break-inside:avoid"><span style="display:inline-block;width:11px;height:11px;border-radius:50%;background:#9333ea;margin-right:6px;vertical-align:middle"></span>Investor</li>
-        <li style="break-inside:avoid"><span style="display:inline-block;width:11px;height:11px;border-radius:50%;background:#ca8a04;margin-right:6px;vertical-align:middle"></span>Capacity Building</li>
-        <li style="break-inside:avoid"><span style="display:inline-block;width:11px;height:11px;border-radius:50%;background:#65a30d;margin-right:6px;vertical-align:middle"></span>Ecosystems</li>
+        <li style="break-inside:avoid"><span style="display:inline-block;width:11px;height:11px;border-radius:50%;background:#2563eb;margin-right:6px;vertical-align:middle"></span>Research <span style="font-size:0.85em;color:var(--text-mid)">#2563EB</span></li>
+        <li style="break-inside:avoid"><span style="display:inline-block;width:11px;height:11px;border-radius:50%;background:#0891b2;margin-right:6px;vertical-align:middle"></span>Government <span style="font-size:0.85em;color:var(--text-mid)">#0891B2</span></li>
+        <li style="break-inside:avoid"><span style="display:inline-block;width:11px;height:11px;border-radius:50%;background:#dc2626;margin-right:6px;vertical-align:middle"></span>Philanthropy <span style="font-size:0.85em;color:var(--text-mid)">#DC2626</span></li>
+        <li style="break-inside:avoid"><span style="display:inline-block;width:11px;height:11px;border-radius:50%;background:#d97706;margin-right:6px;vertical-align:middle"></span>Fellowships <span style="font-size:0.85em;color:var(--text-mid)">#D97706</span></li>
+        <li style="break-inside:avoid"><span style="display:inline-block;width:11px;height:11px;border-radius:50%;background:#7c3aed;margin-right:6px;vertical-align:middle"></span>Community <span style="font-size:0.85em;color:var(--text-mid)">#7C3AED</span></li>
+        <li style="break-inside:avoid"><span style="display:inline-block;width:11px;height:11px;border-radius:50%;background:#16a34a;margin-right:6px;vertical-align:middle"></span>GovTech <span style="font-size:0.85em;color:var(--text-mid)">#16A34A</span></li>
+        <li style="break-inside:avoid"><span style="display:inline-block;width:11px;height:11px;border-radius:50%;background:#db2777;margin-right:6px;vertical-align:middle"></span>Advocacy <span style="font-size:0.85em;color:var(--text-mid)">#DB2777</span></li>
+        <li style="break-inside:avoid"><span style="display:inline-block;width:11px;height:11px;border-radius:50%;background:#0d9488;margin-right:6px;vertical-align:middle"></span>Digital Services &amp; Consulting <span style="font-size:0.85em;color:var(--text-mid)">#0D9488</span></li>
+        <li style="break-inside:avoid"><span style="display:inline-block;width:11px;height:11px;border-radius:50%;background:#9333ea;margin-right:6px;vertical-align:middle"></span>Investor <span style="font-size:0.85em;color:var(--text-mid)">#9333EA</span></li>
+        <li style="break-inside:avoid"><span style="display:inline-block;width:11px;height:11px;border-radius:50%;background:#ca8a04;margin-right:6px;vertical-align:middle"></span>Capacity Building <span style="font-size:0.85em;color:var(--text-mid)">#CA8A04</span></li>
+        <li style="break-inside:avoid"><span style="display:inline-block;width:11px;height:11px;border-radius:50%;background:#65a30d;margin-right:6px;vertical-align:middle"></span>Ecosystems <span style="font-size:0.85em;color:var(--text-mid)">#65A30D</span></li>
       </ul>
 
       <h2>Credits</h2>

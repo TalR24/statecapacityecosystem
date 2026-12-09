@@ -299,6 +299,7 @@
     .se-card-type.org    { background:#eff6ff; color:#2563eb; }
     .se-card-type.person { background:var(--orange-light); color:var(--orange); }
     .se-card-type.sunset { background:#f3f4f6; color:#6b7280; }
+    .se-card-type.paused { background:#FBF3DF; color:#6E4E1E; }
     .se-card-name { font-size:0.94rem; font-weight:600; color:var(--text); margin-bottom:2px; }
     .se-card-sub  { font-size:0.8rem; color:var(--text-muted); margin-bottom:6px; }
     .se-card-chips { display:flex; flex-wrap:wrap; gap:4px; margin-bottom:6px; }
@@ -549,7 +550,7 @@ body{overflow:auto !important;}
 <script src="/assets/sce-search.js"></script>
 <script>
 const SE_SEGMENTS = ["Advocacy","Capacity Building","Community","Digital Services & Consulting","Ecosystems","Fellowships","GovTech","Government","Investor","Philanthropy","Research"];
-const SE_GEO = ["Federal","State","City","Outside US"];
+const SE_GEO = ["Federal","State","Local","Outside US"];
 
 let seShown = 10;
 let seShownOrgs = 10;
@@ -713,7 +714,7 @@ function seApplyParamsFromURL() {
   const seg = params.get('seg'); if (seg) seg.split('|').forEach(s => seState.seg.add(s));
   const area = params.get('area'); if (area) area.split('|').forEach(s => seState.area.add(s));
   const topic = params.get('topic'); if (topic) topic.split('|').forEach(s => seState.topic.add(s));
-  const geo = params.get('geo'); if (geo) geo.split('|').forEach(s => seState.geo.add(s));
+  const geo = params.get('geo'); if (geo) geo.split('|').forEach(s => seState.geo.add(s === 'City' ? 'Local' : s));
   document.querySelectorAll('#se-show-chips .se-chip').forEach(b => b.classList.toggle('active', b.dataset.show === seState.show));
   seMS.seg.sync(); seMS.geo.sync(); seProblemMS.sync();
   seSyncClear();
@@ -872,7 +873,7 @@ function seOrgCardHtml(entry) {
   const why = entry.why && entry.why.length ? `<div class="se-card-why">Why: ${seEsc(entry.why.join(', '))}</div>` : '';
   const focus = (o.focus || []).join(', ');
   return `<div class="se-card se-card-org">
-    <div class="se-card-top"><span class="se-card-type org">Organization</span>${isSunset ? '<span class="se-card-type sunset">Closed</span>' : ''}</div>
+    <div class="se-card-top"><span class="se-card-type org">Organization</span>${isSunset ? '<span class="se-card-type sunset">Closed</span>' : ''}${o.status === 'paused' ? '<span class="se-card-type paused">Paused</span>' : ''}</div>
     <div class="se-card-name">${seEsc(o.name)}</div>
     <div class="se-card-sub">${seEsc(o.primary_segment || '')}${focus ? ' · ' + seEsc(focus) : ''}</div>
     ${why}

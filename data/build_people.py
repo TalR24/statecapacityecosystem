@@ -29,6 +29,22 @@ def split_semi(v):
 with open(CSV, encoding="utf-8-sig") as f:
     rows = list(csv.DictReader(f))
 
+# Geography level "City" was renamed "Local" (Dec 2026): accept both, emit Local,
+# in the order Federal, State, Local.
+GEO_ALIASES = {"city": "Local", "local": "Local", "state": "State",
+               "federal": "Federal", "outside us": "Outside US"}
+GEO_ORDER = ["Federal", "State", "Local", "Outside US"]
+
+
+def norm_geo(vals):
+    out = []
+    for v in vals:
+        v = GEO_ALIASES.get(v.strip().lower(), v.strip())
+        if v and v not in out:
+            out.append(v)
+    return sorted(out, key=lambda v: GEO_ORDER.index(v) if v in GEO_ORDER else len(GEO_ORDER))
+
+
 people = []
 for r in rows:
     name = norm(r.get("Name"))
@@ -36,7 +52,7 @@ for r in rows:
         continue
     areas  = split_semi(r.get("Problem Area"))
     topics = split_semi(r.get("Problem Topic"))
-    geo    = split_semi(r.get("Geography"))
+    geo    = norm_geo(split_semi(r.get("Geography")))
     people.append({
         "id": len(people),
         "name": name,
