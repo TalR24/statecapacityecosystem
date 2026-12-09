@@ -102,10 +102,12 @@ new york nyc states programs program program's
 WORD_RE = re.compile(r"[a-zA-Z][a-zA-Z\-]+")
 
 # ── Status detection ─────────────────────────────────────────────────────────
-SUNSET_RE = re.compile(
-    r"\b(defunct|dissolved|disbanded|shut down|wound down|sunsetted|ceased operations)\b",
-    re.IGNORECASE,
-)
+# Curation rules (Henry, Dec 2026): a closed organization's description STARTS
+# with "Defunct (Mon YYYY)" (or "Defunct (YYYY)"); a paused program's description
+# contains a sentence starting with "Paused:". Internal status codes: "sunset"
+# (shown as Closed everywhere), "paused" (shown as Paused), "active".
+SUNSET_RE = re.compile(r"^Defunct \(([^)]*)\)")
+PAUSED_RE = re.compile(r"(?:^|[.!?]\s+)Paused:\s*([^.!?]*[.!?]?)")
 # Manual overrides for orgs whose status the description text doesn't capture.
 # Henry's future Status column on the CSV will replace this dict.
 STATUS_OVERRIDES = {}
@@ -183,8 +185,23 @@ def parse_segments(primary: str, secondary: str):
     return primary, set(all_segs)
 
 
+# Geography level: "City" was renamed "Local" (Dec 2026). Both are accepted from
+# the CSV and always emitted as "Local", in the order Federal, State, Local.
+FOCUS_ALIASES = {"city": "Local", "local": "Local", "state": "State",
+                 "federal": "Federal", "outside us": "Outside US"}
+FOCUS_ORDER = ["Federal", "State", "Local", "Outside US"]
+
+
 def parse_focus(focus: str):
-    return [s.strip() for s in (focus or "").split(",") if s.strip()]
+    vals = []
+    for s in (focus or "").split(","):
+        s = s.strip()
+        if not s:
+            continue
+        v = FOCUS_ALIASES.get(s.lower(), s)
+        if v not in vals:
+            vals.append(v)
+    return sorted(vals, key=lambda v: FOCUS_ORDER.index(v) if v in FOCUS_ORDER else len(FOCUS_ORDER))
 
 
 def parse_problem_statements(value: str):
@@ -280,10 +297,13 @@ for r in rows:
     funders = extract_funders(r["Funding Detail"], name)
     desc = normalize(r["Description"])
     sunset_match = SUNSET_RE.search(desc)
+    paused_match = PAUSED_RE.search(desc)
     if name in STATUS_OVERRIDES:
         status, status_note = STATUS_OVERRIDES[name]
     elif sunset_match:
-        status, status_note = "sunset", sunset_match.group(0)
+        status, status_note = "sunset", sunset_match.group(1).strip()
+    elif paused_match:
+        status, status_note = "paused", paused_match.group(1).strip()
     else:
         status, status_note = "active", ""
     orgs.append({
@@ -616,6 +636,7 @@ funder_count = len({f for o in orgs for f in o["named_funders"]})
         "cross_share": cross_share,
         "mutual_count": mutual_count,
         "sunset_count": len(sunset_orgs),
+        "paused_count": sum(1 for o in orgs if o["status"] == "paused"),
         "funder_coverage": funder_coverage,
         "funder_count": funder_count,
     },

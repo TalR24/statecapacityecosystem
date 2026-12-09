@@ -75,6 +75,26 @@ md = sub(
 )
 p.write_text(md)
 
+# ── 3. Rounded "N00+ organizations" label (nav dropdown, meta tags, heroes, cards) ──
+# Derived from the live count, rounded down to the nearest hundred (Henry, Dec 2026).
+# The nav dropdown text itself comes from data/sync_chrome.py, which reads the same
+# count; this patch keeps already-written pages in step without a chrome rerun.
+ORG_LABEL = f"{org_count // 100 * 100}+"
+LABEL_RE = re.compile(r"(?<![\d,])\d+00\+(?=(?: state capacity)? organizations| ORGANIZATIONS)")
+SKIP = ("community/substack/", "events/hackathons/public-engagement/budget-requests/",
+        "events/hackathons/public-engagement/hearts-and-minds/", "events/hackathons/civic-tech-build-night/tideline/")
+n_files = 0
+for page in sorted(Path(".").rglob("index.html")):
+    rel = page.as_posix()
+    if rel.startswith(SKIP) or rel.startswith((".git/", "node_modules/")):
+        continue
+    text = page.read_text()
+    new = LABEL_RE.sub(ORG_LABEL, text)
+    if new != text:
+        page.write_text(new)
+        n_files += 1
+print(f"  rounded label {ORG_LABEL}: {n_files} page(s) patched")
+
 print(
     f"\nAll stats updated: {org_count} orgs · {edge_count:,} edges · "
     f"{len(topics)} topics · {funded}/{org_count} funded"

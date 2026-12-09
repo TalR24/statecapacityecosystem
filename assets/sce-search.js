@@ -23,7 +23,7 @@
       .filter(t => (t.length > 2 || SHORT_TERMS.has(t)) && !STOPWORDS.has(t));
   }
   const GEO_FOCUS_MAP = [
-    { terms: ["nyc", "new york city", "new york", "city", "local", "municipal", "county"], focus: "City" },
+    { terms: ["nyc", "new york city", "new york", "city", "local", "municipal", "county"], focus: "Local" },
     { terms: ["state", "albany", "statewide"], focus: "State" },
     { terms: ["federal", "national", "dc", "washington", "capitol"], focus: "Federal" },
   ];
@@ -245,7 +245,7 @@
         const why = matchedTerms(qTokensUnique, _orgTokenSets[idx], 4);
         if (nameHit) why.push("name");
         if (geoHit) why.push("place: " + place);
-        else if (levelHit) why.push("level: " + { City: "local", State: "state", Federal: "federal" }[levelEntry.focus]);
+        else if (levelHit) why.push("level: " + { Local: "local", City: "local", State: "state", Federal: "federal" }[levelEntry.focus]);
         if (fundHit) why.push("funding");
         orgTags.forEach(t => why.push("tag: " + t));
         orgsOut.push({ org: o, score: s, why });
@@ -386,7 +386,7 @@
   ];
   const ROLE_DEFAULT = { funder: "orgs", tech: "gov", gov: "tools", researcher: "research", advocate: "collab", builder: "gov", fellowship: "gov", journalist: "people", newcomer: "orgs" };
   const GOAL_ORDER = ["orgs", "funding", "jobs", "tools", "research", "people", "collab", "gov", "training"];
-  const LEVELS = ["Federal", "State", "City"];
+  const LEVELS = ["Federal", "State", "Local"];
   const EXAMPLES = [
     { role: "funder", goal: "orgs", topics: ["Procurement Reform"], text: "A funder looking for organizations working on Procurement Reform" },
     { role: "tech", goal: "gov", topics: ["AI in Government"], text: "A technologist looking for government teams working on AI in Government" },
@@ -452,7 +452,7 @@
     if (S.GOALS[prm.get("goal")]) state.goal = prm.get("goal");
     csv("area").forEach(a => { if (S.TAXONOMY[a]) state.areas.add(a); });
     csv("topic").forEach(t => state.topics.add(t));
-    csv("level").forEach(l => { if (LEVELS.includes(l)) state.levels.add(l); });
+    csv("level").map(l => (l === "City" ? "Local" : l)).forEach(l => { if (LEVELS.includes(l)) state.levels.add(l); });
     const m = prm.get("mode");
     state.mode = m === "search" || m === "guide" ? m : (prm.get("q") || prm.get("seg") || prm.get("show") || prm.get("geo") ? "search" : "guide");
     // Guide params only count in guide mode; area/topic in search mode belong to the keyword filters.
