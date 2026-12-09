@@ -75,25 +75,38 @@ md = sub(
 )
 p.write_text(md)
 
-# ── 3. Rounded "N00+ organizations" label (nav dropdown, meta tags, heroes, cards) ──
-# Derived from the live count, rounded down to the nearest hundred (Henry, Dec 2026).
-# The nav dropdown text itself comes from data/sync_chrome.py, which reads the same
-# count; this patch keeps already-written pages in step without a chrome rerun.
-ORG_LABEL = f"{org_count // 100 * 100}+"
-LABEL_RE = re.compile(r"(?<![\d,])\d+00\+(?=(?: state capacity)? organizations| ORGANIZATIONS)")
+# ── 3. Rounded "N+" labels (nav dropdown, meta tags, heroes, cards, homepage stats) ──
+# Evergreen copy (Henry, Dec 9 2026): counts in visible copy are rounded DOWN to
+# the nearest 5 ("340+ organizations", "65+ people and opportunities"), so they
+# stay true between refreshes and never overstate. Exact figures stay where they
+# are measurements (Methodology statistics, the tables' "Showing x of y").
+# data/sync_chrome.py derives the nav dropdown label the same way.
+def floor5(n):
+    return f"{n // 5 * 5}+"
+
+people_count = len(json.loads(Path("data/connect.json").read_text()))
+LABELS = [
+    (re.compile(r"(?<![\d,])\d+\+(?=(?: state capacity)? organizations| ORGANIZATIONS|</b><span>organizations)"), floor5(org_count)),
+    (re.compile(r"(?<![\d,])\d+\+(?= people and opportunities|</b><span>people and opportunities)"), floor5(people_count)),
+]
 SKIP = ("community/substack/", "events/hackathons/public-engagement/budget-requests/",
         "events/hackathons/public-engagement/hearts-and-minds/", "events/hackathons/civic-tech-build-night/tideline/")
 n_files = 0
 for page in sorted(Path(".").rglob("index.html")):
     rel = page.as_posix()
-    if rel.startswith(SKIP) or rel.startswith((".git/", "node_modules/")):
+    if rel.startswith((".git/", "node_modules/")):
         continue
     text = page.read_text()
-    new = LABEL_RE.sub(ORG_LABEL, text)
+    # hosted third-party tools carry no site header and are never touched
+    if rel.startswith(SKIP) and 'class="site-header"' not in text:
+        continue
+    new = text
+    for rx, label in LABELS:
+        new = rx.sub(label, new)
     if new != text:
         page.write_text(new)
         n_files += 1
-print(f"  rounded label {ORG_LABEL}: {n_files} page(s) patched")
+print(f"  rounded labels {floor5(org_count)} organizations, {floor5(people_count)} people and opportunities: {n_files} page(s) patched")
 
 print(
     f"\nAll stats updated: {org_count} orgs · {edge_count:,} edges · "

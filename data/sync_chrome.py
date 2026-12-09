@@ -21,9 +21,10 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 
-# "300+" in the nav is the live organization count rounded down to the hundred.
+# The nav's "340+" is the live organization count rounded down to the nearest 5
+# (same rule as data/update_stats.py).
 try:
-    ORG_LABEL = f'{json.loads((ROOT / "data" / "affinity.json").read_text())["stats"]["org_count"] // 100 * 100}+'
+    ORG_LABEL = f'{json.loads((ROOT / "data" / "affinity.json").read_text())["stats"]["org_count"] // 5 * 5}+'
 except Exception:
     ORG_LABEL = "300+"
 
