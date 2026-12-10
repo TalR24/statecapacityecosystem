@@ -184,7 +184,7 @@ Segment colors encode data and are not rethemed. The map lives in `SEGMENT_COLOR
 ## Ideas not built
 
 - A documented-relationships layer (explicit partnerships) over the inferred affinity edges.
-- A curated Funders column in Henry's sheet to replace regex extraction (77 of 335 organizations have a detected funder).
+- A curated Funders column in Henry's sheet to replace regex extraction (about a quarter of organizations have a detected funder; the Methodology page gives the current figure).
 - Query-side embeddings for search (a transformers.js model of about 23 MB loaded on the first search).
 - Tap-to-select with a slide-up panel for the map on phones.
 
