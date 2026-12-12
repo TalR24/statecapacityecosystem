@@ -1,0 +1,51 @@
+name: Refresh rehosted Budget Requests
+
+on:
+  schedule:
+    # 10:00 UTC, an hour before the State Capacity data refresh, so the two never push at once
+    - cron: "0 10 * * *"
+  workflow_dispatch:  # allow manual trigger from the Actions tab
+
+jobs:
+  rehost:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Checkout Budget Requests source
+        uses: actions/checkout@v4
+        with:
+          repository: michaelzoorob/nyc-cb-budget-requests
+          path: .source/nyc-cb-budget-requests
+          persist-credentials: false
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.14"
+
+      # Fails, and changes nothing, if a page is missing or a root link is left unrewritten.
+      - name: Rehost the pages
+        run: python3 data/rehost_budget_requests.py .source/nyc-cb-budget-requests
+
+      - name: Commit and push
+        run: |
+          DEST=events/hackathons/public-engagement/budget-requests
+          git add -A -- "$DEST"
+          if git diff --staged --quiet; then
+            echo "Rehosted copy already matches the source; nothing to commit."
+            exit 0
+          fi
+
+          SHA=$(git -C .source/nyc-cb-budget-requests rev-parse --short HEAD)
+          git config user.name  "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git commit -m "Budget Requests: rehost michaelzoorob/nyc-cb-budget-requests@${SHA} [$(date -u '+%Y-%m-%d')]"
+          git pull --rebase
+          git push
