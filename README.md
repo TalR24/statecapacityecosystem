@@ -55,7 +55,7 @@ Scripts (run from the repo root; `data/requirements-build.txt` lists numpy and s
 | `data/build_affinity.py` | `directory.csv` | `affinity.json`, `directory.json`, `affinity_search.json` (`--require-embeddings` fails instead of falling back to TF-IDF) |
 | `data/build_people.py` | `connect_submissions.csv` | `connect.json` (including `contact_preference`) |
 | `data/build_changes.py` | the JSON above | `changes.json` (per-org website and hash, `last_refreshed`, and the last 12 refresh diffs). Rows match on normalized website, then name, then the `(fmr. Old Name)` tag, so a rename is one update with `previous_name`, never a removal plus an addition. `--diff OLD.csv NEW.csv` prints a diff without writing |
-| `data/build_substack.py` | Substack archive API | `substack_posts.json` |
+| `data/build_substack.py` | Substack archive API (cursor paging, `limit=25`; offset and `limit=50` return HTTP 400 since late Oct 2026) | `substack_posts.json` |
 | `data/update_stats.py` | `affinity.json` | patches stat strings in `ecosystem/methodology/index.html` and this README |
 | `data/build_static_snapshots.py` | the JSON files | pre-rendered copies of JS-built content on 8 pages (see below) |
 | `data/notify_new_connect.py` | old and new `connect.json` | emails new Connect entries that carry a contact address |
@@ -105,7 +105,7 @@ Crawlers that do not run JavaScript read pre-rendered copies of JS-built blocks.
 
 | Workflow | Schedule (UTC) | What it does |
 |---|---|---|
-| `.github/workflows/refresh_state_capacity.yml` | daily 11:00, or manual (`force_rebuild`) | Rebuilds org JSON, stats and the change feed when `directory.csv` is newer than `affinity.json`; rebuilds `connect.json` and emails new entries when the Connect CSV changed; refreshes `substack_posts.json`; rebuilds static snapshots; commits whatever changed |
+| `.github/workflows/refresh_state_capacity.yml` | daily 11:00, or manual (`force_rebuild`) | Rebuilds org JSON, stats and the change feed when `directory.csv` is newer than `affinity.json`; rebuilds `connect.json` and emails new entries when the Connect CSV changed; refreshes `substack_posts.json` (a network error keeps the old list; a 4xx from the archive API also keeps it but fails the run at the end, so an API change is noticed); rebuilds static snapshots; commits whatever changed |
 | `.github/workflows/site_health.yml` | 1st of the month 13:00, or manual | Runs `data/site_health.py` and opens or updates the `Site health: YYYY-MM` issue (label `site-health`); fails on hard failures |
 | `.github/workflows/send_note.yml` | manual only | Emails a short note from the hub Gmail account |
 
