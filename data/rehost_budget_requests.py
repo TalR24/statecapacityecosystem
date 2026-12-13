@@ -4,7 +4,8 @@
 
 The app is served as-is (README rule 12) with two additions on its map home page:
 an SEO head and a credit line, as on the rehosted Hearts & Minds. Its pages link to
-each other with root paths ("/dashboard/", "/fy2026/", "/plan/", "/summary/", "/"),
+each other with root paths ("/dashboard/", "/fy2026/", "/plan/", "/summary/",
+"/stories/", "/"),
 so this script prefixes those with the rehost path.
 
 Re-run after the source repo refreshes its data:
@@ -24,7 +25,8 @@ SITE = "https://statecapacityecosystem.com"
 # Only the pages and the data they load. The pipeline, labeling tools and build
 # scripts stay in the source repo.
 PAGES = ["index.html", "dashboard/index.html", "home/index.html",
-         "plan/index.html", "plan/planner.json", "summary/index.html"]
+         "plan/index.html", "plan/planner.json", "summary/index.html",
+         "stories/index.html"]
 
 DESC = ("Every NYC community board's Capital and Expense Budget Requests since 2019 "
         "and the agency response to each, from NYC Open Data and the Register PDFs. "
@@ -48,7 +50,7 @@ CREDIT = ('<p class="sce-credit" style="font-size:11px;line-height:1.45;color:#6
           'rel="noopener" style="color:inherit;">Source ↗</a></p>')
 
 # Quoted root paths to the app's own pages: "/dashboard/...", '/fy2026/', "/".
-PAGE_PATH = re.compile(r"""(["'])/((?:dashboard|summary|plan|home|fy20\d\d)/)""")
+PAGE_PATH = re.compile(r"""(["'])/((?:dashboard|summary|plan|home|stories|fy20\d\d)/)""")
 ROOT_HREF = re.compile(r"""href=(["'])/\1""")
 
 
@@ -66,6 +68,8 @@ def rewrite(text):
 def main():
     src = pathlib.Path(sys.argv[1] if len(sys.argv) > 1 else ROOT.parent / "nyc-cb-budget-requests")
     pages = PAGES + sorted(p.relative_to(src).as_posix() for p in src.glob("fy20[0-9][0-9]/index.html"))
+    # stories/ loads its data (trends, phrase search, one file per year) by relative path.
+    pages += sorted(p.relative_to(src).as_posix() for p in src.glob("stories/*.json"))
     missing = [p for p in pages if not (src / p).is_file()]
     if missing:
         sys.exit(f"missing in {src}: {missing}")
@@ -91,7 +95,7 @@ def main():
     left = []
     for p in DEST.rglob("*.html"):
         t = p.read_text(encoding="utf-8")
-        for m in re.finditer(r"""(["'])/(dashboard|summary|plan|home|fy20\d\d)/""", t):
+        for m in re.finditer(r"""(["'])/(dashboard|summary|plan|home|stories|fy20\d\d)/""", t):
             left.append(f"{p.relative_to(ROOT)}: {t[m.start():m.start()+40]!r}")
         for m in re.finditer(r"""href=(["'])/\1""", t):
             left.append(f"{p.relative_to(ROOT)}: {t[m.start():m.start()+40]!r}")
