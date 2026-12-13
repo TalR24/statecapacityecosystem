@@ -102,7 +102,11 @@ jobs:
       - name: Refresh Substack post list
         id: substack
         run: |
-          python3 data/build_substack.py || echo "archive fetch failed; keeping previous list"
+          # Exit 2 means the archive API refused the request (its format changed):
+          # keep the old list now, fail the run at the end so the change is noticed.
+          rc=0; python3 data/build_substack.py || rc=$?
+          if [ "$rc" = 2 ]; then echo "api_broken=true" >> "$GITHUB_OUTPUT"
+          elif [ "$rc" != 0 ]; then echo "archive fetch failed; keeping previous list"; fi
           if git diff --quiet -- data/substack_posts.json; then
             echo "changed=false" >> "$GITHUB_OUTPUT"
           else
@@ -204,3 +208,11 @@ jobs:
           python3 data/notify_new_connect.py \
             /tmp/connect_prev.json \
             data/connect.json
+
+      # ── Last: surface a Substack API change instead of keeping a stale list in silence ──
+
+      - name: Fail if the Substack archive API refused the request
+        if: steps.substack.outputs.api_broken == 'true'
+        run: |
+          echo "::error::data/build_substack.py got a 4xx from the Substack archive API; the post list is stale until the script is updated."
+          exit 1
