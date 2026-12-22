@@ -113,6 +113,16 @@ jobs:
             echo "changed=true" >> "$GITHUB_OUTPUT"
           fi
 
+      - name: Update homepage posts and counts
+        id: latest
+        run: |
+          python3 data/update_latest.py
+          if git diff --quiet -- index.html; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
       # ── Static snapshots (no-JS readable copies of the JS-rendered blocks, from the JSON above) ──
 
       - name: Rebuild static snapshots
@@ -128,7 +138,7 @@ jobs:
       # ── Commit and push whatever changed ──
 
       - name: Commit and push
-        if: steps.check.outputs.org_changed == 'true' || steps.check.outputs.connect_changed == 'true' || steps.substack.outputs.changed == 'true' || steps.snap.outputs.changed == 'true'
+        if: steps.check.outputs.org_changed == 'true' || steps.check.outputs.connect_changed == 'true' || steps.substack.outputs.changed == 'true' || steps.latest.outputs.changed == 'true' || steps.snap.outputs.changed == 'true'
         env:
           ORG_CHANGED: ${{ steps.check.outputs.org_changed }}
           CON_CHANGED: ${{ steps.check.outputs.connect_changed }}
