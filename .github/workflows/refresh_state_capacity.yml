@@ -113,6 +113,9 @@ jobs:
             echo "changed=true" >> "$GITHUB_OUTPUT"
           fi
 
+      - name: Update homepage posts and counts
+        run: python3 data/update_latest.py
+
       # ── Static snapshots (no-JS readable copies of the JS-rendered blocks, from the JSON above) ──
 
       - name: Rebuild static snapshots
