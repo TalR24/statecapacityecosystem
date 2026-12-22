@@ -99,6 +99,10 @@ SOURCE_LABELS = {
 }
 
 
+# Keep SHOWN_LABELS and the card markup in step with the script in community/proof-points/index.html.
+SHOWN_LABELS = {"demo-night-2026-12": "Demo Night · Dec 2026"}
+
+
 def proof_points_grid():
     out = []
     for tl in load("proof_points.json")[:TOP]:
@@ -110,12 +114,14 @@ def proof_points_grid():
             thumb = f'<div class="tool-thumb"><img alt="{alt}" loading="lazy" width="640" height="360" src="{esc(tl["image"])}"></div>'
         handle = f'<div class="tool-handle">{esc(tl["handle"])}</div>' if tl.get("handle") and tl["handle"] != tl["name"] else ""
         credit = f'<div class="tool-credit">By {esc(tl["builders"])}</div>' if tl.get("builders") else ""
+        shown = (f'<span class="tool-tag tool-tag-shown">{esc(SHOWN_LABELS.get(tl["shown_at"], tl["shown_at"]))}</span>'
+                 if tl.get("shown_at") else "")
         out.append(
             f'<a class="tool-card" href="{esc(tl["url"])}"{attrs}>{thumb}'
             f'<div class="tool-kicker">{esc(SOURCE_LABELS.get(tl["source"], tl["source"]))}</div>'
             f'<div class="tool-title">{esc(tl["name"])}</div>{handle}'
             f'<div class="tool-desc">{esc(tl.get("blurb"))}</div>'
-            f'<div class="tool-tags"><span class="tool-tag">{"Hosted here" if hosted else "External"}</span>'
+            f'<div class="tool-tags">{shown}<span class="tool-tag">{"Hosted here" if hosted else "External"}</span>'
             f'<span class="tool-tag">{esc(tl["problem_area"])}</span></div>{credit}'
             f'<div class="tool-cta">{"Open the tool →" if hosted else "Open the tool ↗"}</div></a>')
     return "\n".join(out)
