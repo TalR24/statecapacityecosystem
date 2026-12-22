@@ -76,7 +76,7 @@ score = 0.40 x P(description embedding cosine)
 - **Status:** `sunset` (shown as Closed) when the description starts with `Defunct (`; `paused` (shown as Paused) when a sentence starts with `Paused:`; `active` otherwise. `status_note` holds the date in the parentheses or the Paused sentence. `STATUS_OVERRIDES` still wins when set.
 
 Current dataset stats (refreshed by `data/update_stats.py`; do not reword these four lines, the script matches them):
-- 341 orgs, 1,422 kept edges
+- 341 orgs, 1,421 kept edges
 - Funder coverage: 82/341 orgs
 - Max edge: 0.92, median: 0.73 (kept edges; the map opens at the 25th percentile)
 

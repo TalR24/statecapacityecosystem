@@ -2,19 +2,19 @@
   "state": {
     "#BlackTechFutures Research Institute": {
       "site": "blacktechfutures.org",
-      "hash": "568695bcb7238c6bf7fbd9492a1c94c06efac0de"
+      "hash": "bc262a74ffa3407104ebd7b7f95a42979acd5c77"
     },
     "Abundance New York": {
       "site": "abundanceny.org",
-      "hash": "3b714a73617d561d0eadc80f237a4ea1a13333e1"
+      "hash": "5ef7790dadb0e0b57fe974dd11d612c5e83e0e37"
     },
     "Alliance of Civic Technologists (ACT)": {
       "site": "civictechnologists.org",
-      "hash": "d179e874e8a6771328bae3c483d78a2f7aa190a9"
+      "hash": "69cf2567435b60f7538ae502898d2207a987c8e3"
     },
     "Civic Tech Field Guide": {
       "site": "civictech.guide",
-      "hash": "da39c15ee512ae53b2533593b23c8d66b4dbb329"
+      "hash": "bda4f9414fa712753af16e5c4fe0b4800e93b912"
     },
     "Demand Progress": {
       "site": "demandprogress.org",
@@ -22,11 +22,11 @@
     },
     "Electronic Frontier Foundation (EFF)": {
       "site": "eff.org",
-      "hash": "d48afcd7c83f0e4259f1782b58b04fdadbbf43f5"
+      "hash": "5331bda95eca3184941ad8c6f58cb8c7d5560bfe"
     },
     "Federation of American Scientists (FAS)": {
       "site": "fas.org",
-      "hash": "32ccb68a42186ef52e0082e30eff11a487bc55b1"
+      "hash": "e9f95a912d3df178f37b0d305537a33f7a29f302"
     },
     "Inclusive Abundance": {
       "site": "inclusiveabundance.org",
@@ -34,11 +34,11 @@
     },
     "Institute for Responsive Government (IRG)": {
       "site": "responsivegov.org",
-      "hash": "fc07f1a15f62352a2df17f3af5e1cd416338e821"
+      "hash": "7c786a21c64172497989993a9f0a2238e702ce71"
     },
     "National Conference on Citizenship (NCoC) / Project Redesign": {
       "site": "ncoc.org",
-      "hash": "60c05a0f11b8ade9d922928951b815f73ee0eedf"
+      "hash": "1f7a64cd1ccb2b7a99dd6d316a38443fb3f4355a"
     },
     "New Practice Lab": {
       "site": "nplimpact.org",
@@ -46,7 +46,7 @@
     },
     "Open New York": {
       "site": "opennewyork.org",
-      "hash": "75ebc01b6d6f0bbfb74f669994e66e7caa03de94"
+      "hash": "f43683587eb8712403e9a1d7ac09872f0cddaed2"
     },
     "Open The Government": {
       "site": "pogo.org/projects-and-partnerships",
@@ -54,7 +54,7 @@
     },
     "Partnership for Public Service": {
       "site": "ourpublicservice.org",
-      "hash": "fe41e9f4deb9d138295689b86d60b8d8c4af302e"
+      "hash": "67e51eee9e8e57f84afe41899f3fe4c3800dc808"
     },
     "POPVOX Foundation": {
       "site": "popvox.org",
@@ -62,7 +62,7 @@
     },
     "Public Interest Technology University Network (PIT-UN)": {
       "site": "newamerica.org/pit/university-network",
-      "hash": "869a008b8820eb2ade6690faafa01471761a9a3b"
+      "hash": "ed2e816844c5aa99d98ea04407fb4e8d207e7bb9"
     },
     "Recoding America (fmr. Recoding America Fund)": {
       "site": "recodingamerica.org",
@@ -70,23 +70,23 @@
     },
     "Results for America": {
       "site": "results4america.org",
-      "hash": "68ef4d891fa8d49b95227d4a05bb3c8b126f65df"
+      "hash": "a7cebaea6aee145b43b7561b7d88b3c75f107488"
     },
     "Tech Talent Project": {
       "site": "techtalentproject.org",
-      "hash": "bccbf22405d01e8fcbd2fcbc3804e69a9bbdccb7"
+      "hash": "8b0a4cf5de38b104c90ad4c35e6500cd10ddab95"
     },
     "Work for America": {
       "site": "workforamerica.org",
-      "hash": "40c2aa30f7154eaf6f06b4dea74c0172f2cf8508"
+      "hash": "1a291e94b74570ad6d56c06184da0a92fedbceec"
     },
     "Apolitical": {
       "site": "apolitical.co",
-      "hash": "5b1394d5162d45a848e4aaf88989d29a5a090052"
+      "hash": "2ba84dd53cffc0751ab55c0a75d1e50acd68a24d"
     },
     "Aspen Policy Academy (fmr. Aspen Tech Policy Hub)": {
       "site": "aspenpolicyacademy.org",
-      "hash": "e185e96c04fe90c866ec8563e103d483c4c4558a"
+      "hash": "7da1cf0afc98f5db869d2dcd6948c48cd4b4e3fb"
     },
     "Center for Civic Futures (CCF) / AI Readiness Project": {
       "site": "centerforcivicfutures.org",
@@ -94,19 +94,19 @@
     },
     "Civic Tech Institute (Equitech Futures)": {
       "site": "equitechfutures.com",
-      "hash": "7979370d49d8e0f15f5a1b7570832e3d17309b7b"
+      "hash": "3182aeb74024f5057bc5dc90172e47dc7f5a2a5d"
     },
     "Decoded Futures (Tech:NYC Foundation)": {
       "site": "decodedfutures.nyc",
-      "hash": "c7f0abea79f8dc0a4855e1420df81ba50d8402c0"
+      "hash": "c2c427fe15cd2c8ff49f16ffd12ce5ae0f7202d8"
     },
     "InnovateUS": {
       "site": "innovate-us.org",
-      "hash": "864f9c1c5f48fb5308e65b488d1c33c65e93a191"
+      "hash": "832fc98526140aef08d1f0eb91bf6d544ddc35ad"
     },
     "National Academy of Public Administration (NAPA)": {
       "site": "napawash.org",
-      "hash": "380af7fe93ece2b27a060af8b7dc3492f9eadd99"
+      "hash": "5b887183106a0c7963f86e206ad2569f32081f8d"
     },
     "Special Competitive Studies Project (SCSP): AI Expo / Talent Initiatives": {
       "site": "scsp.ai",
@@ -114,39 +114,39 @@
     },
     "BetaNYC": {
       "site": "beta.nyc",
-      "hash": "41659fda11b8e77a9b626374de024aa20801550b"
+      "hash": "0613e72ea02e2763d5ba8c398d05b2ecbc7d0cb6"
     },
     "Chi Hack Night": {
       "site": "chihacknight.org",
-      "hash": "143077be3a96238040a1b28a70638ca2b772fcfc"
+      "hash": "148c45eb4375648ed3439794e48047db83d110e7"
     },
     "Civic Tech Atlanta": {
       "site": "civictechatlanta.org",
-      "hash": "86d945fc3f0e2c92b6ee3d085d011bbadd58b307"
+      "hash": "4afc35dcde1404b05139e6d86c37ba46b3782835"
     },
     "Civic Tech DC": {
       "site": "civictechdc.org",
-      "hash": "7b1b5549e980626c31c812e0f276bd0619d5dba0"
+      "hash": "39644f437ec2920a8aa058b7830a17fb170b5179"
     },
     "Code for Boston": {
       "site": "codeforboston.org",
-      "hash": "7d4248276b5678f6195e3f815390d2d9c7fd0ec1"
+      "hash": "882dc7ab3c2e347b22cd8580795f5e54e56b44c2"
     },
     "Code for BTV": {
       "site": "codeforbtv.org",
-      "hash": "89c63a33996130fef0a1363e16c061b29dae94eb"
+      "hash": "eda9f0e0f6ec9d6319169af7bf47126c0a333c1d"
     },
     "Code for Charlottesville": {
       "site": "codeforcville.org",
-      "hash": "bd6eaf9e069733e7d06ca819d81df5dedbe5b7e2"
+      "hash": "b21c34f29c9a617466f69f547094e226fb83c089"
     },
     "Code for Dayton": {
       "site": "codefordayton.org",
-      "hash": "9f4430b1423a5cdc9e5b0be30363f0a48df4e5d9"
+      "hash": "542c22ca8bb766fcb15590ebf2295016ec16f94b"
     },
     "Code for Philly": {
       "site": "codeforphilly.org",
-      "hash": "c85518c97f991f49595cff21fbe8aead0c09cea1"
+      "hash": "e749b50cc5bd4afdb6000b4ea829866eb5b9bf86"
     },
     "Code with the Carolinas": {
       "site": "codewiththecarolinas.org",
@@ -154,7 +154,7 @@
     },
     "ELGL (Engaging Local Government Leaders)": {
       "site": "elgl.org",
-      "hash": "838755c69bd0f4f82db7a17bea455b1fefa3a665"
+      "hash": "dd8132598b5588e899c68d15bf1ac648511e269f"
     },
     "Florida Community Innovation (FCI)": {
       "site": "floridainnovation.org",
@@ -162,39 +162,39 @@
     },
     "GovLoop": {
       "site": "govloop.com",
-      "hash": "1e8416bc8fad03645ed53f8ec77e04f0ebbbe6e3"
+      "hash": "9847d2d1b316f30d6838c4aa7b772451b9f5e210"
     },
     "Hack for LA": {
       "site": "hackforla.org",
-      "hash": "39178a2a41bce8118a40eafb5f2afaa430908dbe"
+      "hash": "52a2962a1e0dfdfcab8314cccd4b89b20c5df569"
     },
     "Open Austin": {
       "site": "open-austin.odoo.com",
-      "hash": "0a955e25d3b4a232bf16123ebd25be74040a6ac5"
+      "hash": "2f6aefb91b239fcc3b42a908c4bbac33abcca7c9"
     },
     "Open Sacramento": {
       "site": "opensacramento.org",
-      "hash": "e05cf6ea364a7008b8105cb1f40d1d3526d9bd40"
+      "hash": "c41fe0bc214eb9bdf16c3ad50b9c7bc48a17cc6c"
     },
     "Open Source San Jose": {
       "site": "opensourcesanjose.org",
-      "hash": "45598c8adc3165c90c482be52bb1b185b19e4f60"
+      "hash": "4e987378e3ec642081d276ccbb835c838195c212"
     },
     "OpenOakland": {
       "site": "openoakland.org",
-      "hash": "f290b38268d1056e8c01db29366e43d9af0e44e2"
+      "hash": "499876de3e50997db2e0bf73b9d792bc947b3419"
     },
     "SF Civic Tech": {
       "site": "sfcivictech.org",
-      "hash": "d487b852e9018ede5a38a84f3f1dd21b53329f9f"
+      "hash": "2f814e5d9eda69e8a2f091ed904911e14b5415c7"
     },
     "Technologists for the Public Good (TPG)": {
       "site": "publicgood.tech",
-      "hash": "8147af4ec774781e167b6d40007ceb725095977c"
+      "hash": "5ef10806d45096a9d4569d62d2178b3092ee84b4"
     },
     "Civic Analytics Network (GovEx)": {
       "site": "govex.jhu.edu/civic-analytics-network",
-      "hash": "7f4e015b52250bc89ecbf0a45c1b89e0f1417758"
+      "hash": "5c900578786e7ff7d3b4ab121dd7e10f6fa52d24"
     },
     "Ad Hoc": {
       "site": "adhoc.team",
@@ -206,7 +206,7 @@
     },
     "Behavioural Insights Team (BIT)": {
       "site": "bi.team",
-      "hash": "e44e5a8bb44e88581c6eb1bf9fdcfc9acd1adab6"
+      "hash": "b5065a0983d96ba4669ce4be8f5b2fe3293724a7"
     },
     "Bloom Works": {
       "site": "bloomworks.digital",
@@ -214,11 +214,11 @@
     },
     "Civic Consulting Alliance": {
       "site": "ccachicago.org",
-      "hash": "d1d6a61736c5222b8966f3623d5e3556bb7464ca"
+      "hash": "8e8aa0b083cd0b2f1bd0def097a3d0a5d39ddf94"
     },
     "Civic Design Collaborative": {
       "site": "civicdesign.co",
-      "hash": "322462ab86d4dbea45add4db6b49da6ad566acfe"
+      "hash": "6c71e3804914731c502b95bf898cc242f9535f3f"
     },
     "CivicActions": {
       "site": "civicactions.com",
@@ -226,11 +226,11 @@
     },
     "Civilla": {
       "site": "civilla.org",
-      "hash": "6699262966e34f1deae7d73604b07d34e80eeb6b"
+      "hash": "92fcc9fda274534c2113e2522cbee22f308ed00a"
     },
     "Code for America": {
       "site": "codeforamerica.org",
-      "hash": "4f09fc3fc59f906dc65722cffb9fcc4557969233"
+      "hash": "c821881b57aafe8821f7e99a18d1447b0ec31862"
     },
     "Coforma": {
       "site": "coforma.io",
@@ -238,27 +238,27 @@
     },
     "Greater Good Studio": {
       "site": "greatergoodstudio.com",
-      "hash": "b87bd47ec214e29edd7a115df2ea711ab9e5efb9"
+      "hash": "b393e7007448eb6102082836087c174cf7cd2b32"
     },
     "GreenInfo Network": {
       "site": "greeninfo.org",
-      "hash": "5da08c0fa7bf51fa535355cf4ca0fb33bea8b75d"
+      "hash": "2933286b3442f90242d3b7591eb47168336f16eb"
     },
     "Harvard Government Performance Lab (GPL)": {
       "site": "govlab.hks.harvard.edu",
-      "hash": "beb344ed5760658889a4ed5b0b39849acdd0c78e"
+      "hash": "ad085175057615668042c3a0fe77932d697d3043"
     },
     "Illinois Digital Service": {
       "site": "illinoisdigitalservice.org",
-      "hash": "314a7315ecdfb2f959af820605318e735a0df11d"
+      "hash": "85019cf875e3b2c288877766e6f51cf748b37c91"
     },
     "Mighty Acorn Digital": {
       "site": "mightyacorn.com",
-      "hash": "c21083c7bf761e6099016dc8a4f0b62fd73b045c"
+      "hash": "83445104c05db33beabf791518fdcd8a567e36ac"
     },
     "mRelief": {
       "site": "mrelief.com",
-      "hash": "218f6907858a69d7e5f449f8a64adbb429609377"
+      "hash": "9b2b4096c106d7cb47f3ef6cf2d09f5a919fa49c"
     },
     "Nava PBC": {
       "site": "navapbc.com",
@@ -266,19 +266,19 @@
     },
     "Partners for Public Good (PPG)": {
       "site": "partnersforpublicgood.org",
-      "hash": "22a0ecf0fdb94ef00b0ebdcdd3b2914d2d9d9a2d"
+      "hash": "e1429678aca29325c4b505142b278ff336149825"
     },
     "Public Policy Lab": {
       "site": "publicpolicylab.org",
-      "hash": "a34b6d013f1aec113838547737b41b31b16c3b85"
+      "hash": "f08a762d4b9b0c5af5995057dc509d727a7e39ed"
     },
     "Skylight Digital": {
       "site": "skylight.digital",
-      "hash": "322532dabb49318b92fee73cab9b66e4f05dade0"
+      "hash": "69c356921d4b4c11b865c4e29253847d6355eaa2"
     },
     "Third Sector Capital Partners": {
       "site": "thirdsectorcap.org",
-      "hash": "81f0ea1269220d11821ddcf78d196c70d7d1366a"
+      "hash": "57a8f7449edadb16576bed348b6b3b981263e8b9"
     },
     "Truss": {
       "site": "truss.works",
@@ -286,23 +286,23 @@
     },
     "U.S. Digital Response (USDR)": {
       "site": "usdigitalresponse.org",
-      "hash": "c0c7c7857416714fe0578b132b4f2cf82bc48b92"
+      "hash": "67e9a2c0e7994eb60db28684a86f72eedac881ff"
     },
     "VotingWorks": {
       "site": "voting.works",
-      "hash": "b8d7133f2f2eb66269f0f7db5698a65a8c26b915"
+      "hash": "d15a5038e5008d37dcb44345f8992b2131fe19ba"
     },
     "Abundance Network": {
       "site": "abundancenetwork.com",
-      "hash": "f7bbd403a1986a8c3cabc23f507cc1b6ea36408e"
+      "hash": "2a81492facc5fc7990ef77ab9f7aace43edc063b"
     },
     "Accelerator for America": {
       "site": "acceleratorforamerica.org",
-      "hash": "893f116d50f3ed9c355db14b767d9bd8cd800639"
+      "hash": "c92d62aecdf5aef56f75cde2d13bdea79251fdda"
     },
     "All Tech Is Human": {
       "site": "alltechishuman.org",
-      "hash": "4a46386d787e123a627f1d565c2a474199fbefd6"
+      "hash": "015e2cba159fe003d3dbd3224a2c0cb70fc02bdd"
     },
     "ASTHO (Association of State and Territorial Health Officials)": {
       "site": "astho.org",
@@ -310,43 +310,43 @@
     },
     "Bloomberg Cities Network": {
       "site": "bloombergcities.jhu.edu",
-      "hash": "f1db498c868a5a5acb37d370d30af95eaa0c1815"
+      "hash": "4281cf7370127f208308bbbf9d5ddbaaa8f3d4bd"
     },
     "Bloomberg Philanthropies City Data Alliance": {
       "site": "bloombergcities.jhu.edu/program/data-alliance",
-      "hash": "4b5177a7bdc4a0e2444af81cff87e1b5b2142bf4"
+      "hash": "f60340d9602cad041ad62945e1ad9d64539a376a"
     },
     "City Innovate": {
       "site": "cityinnovate.org",
-      "hash": "c68c64c3015965cca26c12c6058b2827f32446f6"
+      "hash": "4a070bfb264fd5fd53209ad6522627fd23328e80"
     },
     "CivStart": {
       "site": "civstart.com",
-      "hash": "d81e6d8c166d1da889cf67d49117e0ae1396e5e6"
+      "hash": "d615a285e2165da42f420b8b0dca04a91bb69cdb"
     },
     "Colorado Smart Cities Alliance": {
       "site": "coloradosmart.city",
-      "hash": "96d84e87d3ffebbd5ef87b9bb3b7675397e3aa0f"
+      "hash": "847184aa168332529283beadb8416f5894e29445"
     },
     "GovAI Coalition": {
       "site": "sanjoseca.gov/govai",
-      "hash": "ef86e84c04545e6ed2b6a2cd9988594d0ead8555"
+      "hash": "cae5b18d9aa12dc638f7bf2eb3e08f4142761dda"
     },
     "HSITAG (Human Services IT Advisory Group)": {
       "site": "hsitag.org",
-      "hash": "5b94966f25c100bb0bf3c01d19e5d69c15c5cecc"
+      "hash": "5d32505c970467df901b243aec1a22729ecdf9f3"
     },
     "Illinois Smart City and Region Association (ISCRA)": {
       "site": "illinoissmart.org",
-      "hash": "1f31c20ed12861ae4785d36e9275dcc0b50b8fcc"
+      "hash": "96e7a43970d2df2f99454b6f8f8249ef46239c35"
     },
     "KC Digital Drive": {
       "site": "kcdigitaldrive.org",
-      "hash": "3d73f0f8747360ceb327f9a449193bc3d432e31e"
+      "hash": "017795a78a27aceb15106b22d7ac59339bd95d9e"
     },
     "Leading Cities": {
       "site": "leadingcities.org",
-      "hash": "c9d50da1c0029e2f8e459575bc0b66b8e6ddb630"
+      "hash": "00a9cdebefca610a823aa51e396edff2f04dc520"
     },
     "NASCIO (National Association of State Chief Information Officers)": {
       "site": "nascio.org",
@@ -358,15 +358,15 @@
     },
     "NNPHI (National Network of Public Health Institutes)": {
       "site": "nnphi.org",
-      "hash": "bffc0c6cfee256998373f0de1a6ef103648feff4"
+      "hash": "375fe6b05e984e973569309c67281fcb90b983ed"
     },
     "North Texas Innovation Alliance (NTXIA)": {
       "site": "ntxia.org",
-      "hash": "67562e5c2c68d27ee3850aa7d1787086f214882a"
+      "hash": "8448d4d5e64aa7de952b13db2695eb05d54c2eac"
     },
     "Partnership Fund for NYC": {
       "site": "pfnyc.org",
-      "hash": "3a59ba4d3a02d76c971998686bd8c61009bdd440"
+      "hash": "69d048212c2b1387543372de3aebfff10c5cc4f8"
     },
     "SETDA (State Educational Technology Directors Association)": {
       "site": "setda.org",
@@ -374,19 +374,19 @@
     },
     "Smart North Florida (SNF)": {
       "site": "smartnorthflorida.org",
-      "hash": "cdbadb02b020cd42632f27db0ee59fbc8f7db3ad"
+      "hash": "56b101b8ee8d9bcc46fbad93e1d58bd056f85089"
     },
     "Southern Arizona Smart Region (Regional Partnering Center)": {
       "site": "regionalpartneringcenter.org",
-      "hash": "9caeeae38e2065f2a12399e705a33cd72a5a98cb"
+      "hash": "8e6d0d8e07f37bf516ea2ab377a755f43a8f27a4"
     },
     "The Connective": {
       "site": "connective.city",
-      "hash": "4e28180bce5e146f18fcdb2673e233646f65d906"
+      "hash": "3e82d58a9bbf827f5ac362121ea98275b3ef88b8"
     },
     "US Ignite": {
       "site": "us-ignite.org",
-      "hash": "0ec1fe922ceafe299bb8c4f77325b81419f59499"
+      "hash": "cd49598d37b9993fadf7a0cc0a97b10916efcabe"
     },
     "AAAS S&T Policy Fellowships": {
       "site": "aaas.org/stpf",
@@ -402,63 +402,63 @@
     },
     "CivicSpark (AmeriCorps)": {
       "site": "civicsparkfellowship.org",
-      "hash": "19f6d939143be5b64631fdc2555cc742ea5f70ce"
+      "hash": "4a72228991311f2b5bb119cd964253419258abad"
     },
     "Coding it Forward Fellowship": {
       "site": "codingitforward.com",
-      "hash": "b2a729bce76a9b0b2f7d681f66404cb46202a058"
+      "hash": "e3fd34ab003aaf4abefb68b850d4cf99d575519e"
     },
     "Cornell Tech PiTech Initiative": {
       "site": "tech.cornell.edu/pitech",
-      "hash": "bf8a78b1942c3cf2a3bcadd30e8c6f46b5513a82"
+      "hash": "2b6afabbea5074b759df18e39e4f44ba56e64275"
     },
     "Coro Fellows Program in Public Affairs": {
       "site": "corofellowship.org",
-      "hash": "3b1cf8e1b79f9d1d9463b4961fff4fff9b48f0ff"
+      "hash": "ba74dddf66e7350ed94ab807a56e1dfed1c4622d"
     },
     "DC Capital City Fellows Program (CCFP)": {
       "site": "dc.gov/capitalcityfellows",
-      "hash": "edbabcc31ed573e6984e7f93b2d007354d9d4300"
+      "hash": "3e0317990d21509889cd4483b5a94ad02485d562"
     },
     "FUSE Corps": {
       "site": "fuse.org",
-      "hash": "a7942cdb25b3d4524cf48af654946b54c4ab7be3"
+      "hash": "780785fb76f04b7ab7b837bc93e7f3267950084c"
     },
     "Georgetown McCourt Tech & Policy Visiting Fellows": {
       "site": "mccourt.georgetown.edu/tech-and-public-policy",
-      "hash": "b2f3e005d55ce781b6c548635501ecbe957da528"
+      "hash": "aef6c777322e422fdc21b943d6c84ccbe098e091"
     },
     "Govern for America (GFA)": {
       "site": "govforamerica.org",
-      "hash": "f2903bc3d50c8a521d96235f07e2be77b69f9b8d"
+      "hash": "6f51824ec9b27e745f630ff7a05e8453cf068b72"
     },
     "Harvard Ash Center Democracy Fellowships": {
       "site": "ash.harvard.edu",
-      "hash": "a834ec76cb54c0c659d54f70df21e69619e97926"
+      "hash": "6cdf514840b4aebca18d664c094e58582c272c19"
     },
     "Horizon Institute for Public Service": {
       "site": "horizonpublicservice.org",
-      "hash": "863e1d8f0181d36bfef602ea61f75fa355ea6074"
+      "hash": "d3373720457a23d057d7ab55cac9862383be9489"
     },
     "Judicial Innovation Fellowship (Georgetown)": {
       "site": "law.georgetown.edu/tech-institute/programs-and-initiatives/georgetown-justice-lab/judicial-innovation",
-      "hash": "d66ef9db2f7507ed8c6eb02e981988fbe4992296"
+      "hash": "4d20d41a12097024503cd01b5823fbbf9b4d288a"
     },
     "Lead for America": {
       "site": "leadforamerica.org",
-      "hash": "eed5d83299b31091e445810af296efa79d4f2dc6"
+      "hash": "b73441f192b45e83e641a7a3be3da68bbaaca2d6"
     },
     "Media Democracy Fund Fellowships": {
       "site": "mediademocracyfund.org",
-      "hash": "a964483e9636257117f74c513b7e025b3c018ce8"
+      "hash": "1ba952aea0c06d2a02a8afd012a46cc568f7f519"
     },
     "NobleReach Scholars (NobleReach Foundation)": {
       "site": "noblereach.org",
-      "hash": "77e016d0e9fbf6be51237ac2e4c540b0b49e4880"
+      "hash": "8e53e886e2c5280dcc39532134e2f90ceb5cf77f"
     },
     "Paragon Policy Fellowship": {
       "site": "paragonpolicyfellowship.org",
-      "hash": "d07d1d18a26edf6d1d0456ed47d3df71ce9375e0"
+      "hash": "86a292b558f591b50ba6bd75d8dc464883c3ec85"
     },
     "S&T Impact Advisory Group": {
       "site": "stimpact.org",
@@ -490,7 +490,7 @@
     },
     "Arlington County Digital Innovation": {
       "site": "arlingtonva.us",
-      "hash": "5b6d8ce158741f917cadc2b5ba323bc7fddfa77b"
+      "hash": "87371ea18c95b5834d955a54ce390c6c2b8f63d7"
     },
     "ARPA-H": {
       "site": "arpa-h.gov",
@@ -498,11 +498,11 @@
     },
     "Austin Office of Design & Delivery": {
       "site": "austintexas.gov",
-      "hash": "02b61f92182bb3997be21ad6aa1429beb3ce2fa5"
+      "hash": "906b79ad8a3a4e78f7bfac5642cf737429e74680"
     },
     "Baltimore Digital": {
       "site": "baltimorecity.gov/opi",
-      "hash": "c0f381e9ed8f6a1d18988abd6750074565e99f08"
+      "hash": "d692b8565952a33ed8f96ea6f72f4a00dff1bd2b"
     },
     "BIA Indigenous Connectivity and Technology Division": {
       "site": "bia.gov/bia/ots/ict",
@@ -510,7 +510,7 @@
     },
     "Boston Department of Innovation and Technology (DoIT)": {
       "site": "boston.gov/government/cabinets/innovation-and-technology",
-      "hash": "2b69d07765b73def26a7d2538c7865a6000fbd46"
+      "hash": "5503e2620f573e2b5080f271acec64c72ea3a4fc"
     },
     "California Office of Data & Innovation (ODI)": {
       "site": "innovation.ca.gov",
@@ -518,11 +518,11 @@
     },
     "Chicago Department of Technology and Innovation (DTI)": {
       "site": "chicago.gov/city/en/depts/dti.html",
-      "hash": "43abe1f65488b6a7c35021ca5e35a317d7cac227"
+      "hash": "5a98c6cf19f8e58c702e322c1884e54e6ad1d00a"
     },
     "City and County of Denver - Peak Academy & Technology Services": {
       "site": "denvergov.org/government/agencies-departments-offices/agencies-departments-offices-directory/department-of-finance/our-divisions/budget-and-management-office/peak-performance",
-      "hash": "e871ede8613059fec4d9231c26ca7fb2aac70f48"
+      "hash": "5740b13b98a768b3a89aac9a5db7408dfa25acc4"
     },
     "CMS Digital Service (DSAC)": {
       "site": "cms.gov",
@@ -550,7 +550,7 @@
     },
     "Franklin County GX Foundry": {
       "site": "franklincountyohio.gov",
-      "hash": "3060c0a5823225dcfb894530e1880425a9438806"
+      "hash": "7b36c6b0ce4936ee6d02c9b7279648f7dbfcf3a8"
     },
     "Georgia Digital Services and Solutions": {
       "site": "digital.georgia.gov",
@@ -562,11 +562,11 @@
     },
     "Gilbert, AZ Office of Digital Government": {
       "site": "gilbertaz.gov",
-      "hash": "0834e9a1d6f502b2e56db698549e84fd7278a39b"
+      "hash": "75f6c03b72e90a605decc3bc2aaa4026ff90609f"
     },
     "Hennepin County Digital Experience (DX)": {
       "site": "hennepin.us",
-      "hash": "95014911ff090f3681dd302950d28e586cf8a460"
+      "hash": "1377e2dca835f5c1555b383664ed112360f31ba6"
     },
     "House Digital Service (HDS)": {
       "site": "house.gov",
@@ -582,11 +582,11 @@
     },
     "Lebanon, NH": {
       "site": "lebanonnh.gov",
-      "hash": "462026bdfdbd04dbd22f81aeb79cf8d9936343cd"
+      "hash": "b6defd52247789230b6a47060d54005c9334f336"
     },
     "Los Angeles Information Technology Agency (ITA)": {
       "site": "ita.lacity.gov",
-      "hash": "d9a436a0fb6bd839b315f159f4b6653e10e94ab0"
+      "hash": "a159f0e5e3c9cd8adb395f3c2576df9a0ddf4377"
     },
     "Maryland Digital Service & Office of AI Enablement": {
       "site": "doit.maryland.gov",
@@ -618,19 +618,19 @@
     },
     "NYC Office of Technology and Innovation (OTI)": {
       "site": "nyc.gov/content/oti/pages",
-      "hash": "79611b7db886767290ab8803bed9d55a0e8489b9"
+      "hash": "5e023c50d5b946f31c05f6a157a75d8b61efc615"
     },
     "Orlando Digital Innovation and Service Design Team": {
       "site": "orlando.gov",
-      "hash": "8283b09aaf680c07b01d2bc0cd3035fc809f29b3"
+      "hash": "ca448e31a2f348f832ac6079744fcbb7a095d57e"
     },
     "Philadelphia Digital Services": {
       "site": "phila.gov",
-      "hash": "1111efdd644729c55593083ad572255039902c27"
+      "hash": "674c0b8120a5d2ab25a9b4e1f1d6a16dc5f11df2"
     },
     "Portland Digital Services": {
       "site": "portland.gov/digital-services",
-      "hash": "12e4453b31be2e3c5b6e2020240f99c6e49d9fe8"
+      "hash": "3bef736f53f5995398093bd2fcedfdb44ef70504"
     },
     "Presidential Innovation Fellows (PIF)": {
       "site": "presidentialinnovationfellows.gov",
@@ -642,31 +642,31 @@
     },
     "San Diego Digital Experience Team": {
       "site": "sandiegocounty.gov",
-      "hash": "854b3b243a42a4dd5e234c2e1671b9c2137a6889"
+      "hash": "47da6e09f1c1e7615757ea56d87d1bb9497a4fe0"
     },
     "San Francisco Digital and Data Services (DDS)": {
       "site": "sf.gov/departments--city-administrator--digital-and-data-services",
-      "hash": "0d7bcde19abd0a1a6c3cf58e52fff7fa27f964ea"
+      "hash": "71742ebed9a4000f0922a189613976103c85eadd"
     },
     "San Jose Innovation & IT": {
       "site": "sanjoseca.gov",
-      "hash": "cdb5b283889afa18a069cf8922771a4b5bee0174"
+      "hash": "12159f4d41ee815c5e01264cd1af2afa75aa1896"
     },
     "Seattle Information Technology (Seattle IT)": {
       "site": "seattle.gov/tech",
-      "hash": "c17c8e846140f058ac3d7c65e6ef2bd8c5cfd2d2"
+      "hash": "e2846ac9534e97f70d2bb6beddcb6ce066bffbd1"
     },
     "South Bend Division of Digital Services": {
       "site": "southbendin.gov",
-      "hash": "6b46564a23c2c82e2cd2db23d5d4581a99d6fe4c"
+      "hash": "09fca171e228e83249d8d24d3e9a1df6219d5c26"
     },
     "Syracuse Digital Services Division": {
       "site": "syrgov.net",
-      "hash": "f947ec900dec620a253882a6c3a2a8b6bd1081ce"
+      "hash": "9818dfbc88d81d63256d7cd68c32c7bae4a96e53"
     },
     "Technology Modernization Fund (TMF)": {
       "site": "tmf.cio.gov",
-      "hash": "7d2075b140ce05c44b42143f540f4023e75088e3"
+      "hash": "798a801a8ff71135e9d21f7a1eb9db953cc1e9bf"
     },
     "The Lab at OPM": {
       "site": "opm.gov",
@@ -682,7 +682,7 @@
     },
     "U.S. Tech Force (OPM)": {
       "site": "techforce.gov",
-      "hash": "b54c1b10d636ae1d21320b4cb13149bc9df07410"
+      "hash": "f22e08415fab11beb3d992e09cb2dc3a8bc40a04"
     },
     "Utah Digital Government": {
       "site": "utah.gov",
@@ -698,55 +698,55 @@
     },
     "120Water": {
       "site": "120water.com",
-      "hash": "74b6e02c5dd969c4503152a5de8319af4233250f"
+      "hash": "71d2fefbd055f822267956f670969153e568654d"
     },
     "Binti": {
       "site": "binti.com",
-      "hash": "7fff90ea6c5d1e0334c403647eb1877799098bcf"
+      "hash": "a3e39e9fafddb3df335082ab30062614a3f7acad"
     },
     "Biobot Analytics": {
       "site": "biobot.io",
-      "hash": "d1201ca8abfc82d619890d03bb1a880b71662519"
+      "hash": "92a9ca028266053be68108d9ca39ed55be019e5f"
     },
     "Bloom Housing (Exygy)": {
       "site": "bloomhousing.com",
-      "hash": "c99509bf7d0cfd3c0c2ce38397336c4e19205741"
+      "hash": "1c83460b30c5bb9e49eda36b797e5668270a9e36"
     },
     "Cambium AI": {
       "site": "cambium.ai",
-      "hash": "9a4f8a575778b67b107faf8c340e24a676b9b83f"
+      "hash": "2c1e34a57b267baa60284149208c4fc5aee84e22"
     },
     "Casebook PBC": {
       "site": "casebook.net",
-      "hash": "04632b58338051016f99d648b7e9c47ee0d568f9"
+      "hash": "8adb89ff0106291781a8c3d8dfc3291df93385e3"
     },
     "Civic": {
       "site": "get-civic.com",
-      "hash": "684ab6703973be028475b4c92358aba35cf3684e"
+      "hash": "64fae3b9aca0f23e1b9dfde1a0fbdcd67bf2a969"
     },
     "Civic Roundtable": {
       "site": "civicroundtable.com",
-      "hash": "db9fd71a4e5c8161076f40d895d688c9ee90c64d"
+      "hash": "d4bfa9c8940c70595eee185edcff87cea33f8bd1"
     },
     "CivicReach": {
       "site": "civicreach.ai",
-      "hash": "7544fd16902f9d3742a3d5cedf18d9ff504365bc"
+      "hash": "0ea0b48998694cab570aba2632208105da0362e7"
     },
     "CiviForm": {
       "site": "civiform.us",
-      "hash": "f70eb191da08c1c24fae79b8d026b829af7b1852"
+      "hash": "d6c2501fbd8712b24a97cdb16b40d8af0b2dcc1c"
     },
     "Cyvl.ai": {
       "site": "cyvl.ai",
-      "hash": "2ad257cd721324bf62bbb9221059bbe9a09d95f5"
+      "hash": "667fa9bf360af25a01c67570f9a86439cdad8163"
     },
     "Daupler": {
       "site": "daupler.com",
-      "hash": "2460ced704645270d177e0cb38f89c4317dd4795"
+      "hash": "3f497ebfcf47ef7bff6c2225c04ecb39b7d1991f"
     },
     "Democracy Works": {
       "site": "democracy.works",
-      "hash": "5f14f3a5f7d1df5b8289748c01f06f64ceb4f808"
+      "hash": "56f3ad0a7abefd5ebd05236e0d0bfcba21bb78dd"
     },
     "Digital Public Works": {
       "site": "digitalpublicworks.org",
@@ -754,35 +754,35 @@
     },
     "GovWell": {
       "site": "govwell.com",
-      "hash": "60dda90585f54f6cdf2e02cc9d31fcb143618288"
+      "hash": "b494818263a0ea836729d02e4cab93deaebccd49"
     },
     "Holly": {
       "site": "hollygov.com",
-      "hash": "3b4730d286db4b7e6ebb20ff50052d2dbf781c33"
+      "hash": "8b12369c2a64ad2496ed78e0cbf008375a8a3920"
     },
     "Marketplace.city": {
       "site": "marketplace.city",
-      "hash": "fc0f737588389f287d114ae7b3fa57a6f484bb69"
+      "hash": "3de5f13ebaf6ec74bb0106971605aa58e28ae52c"
     },
     "PayIt": {
       "site": "payit.com",
-      "hash": "99239579b89f678ad8431e753ba04677a81da212"
+      "hash": "83d4f1e2b7e669921cf68a21ba9102cd4ab148ed"
     },
     "Peregrine Technologies": {
       "site": "peregrine.io",
-      "hash": "acecfc9322c0c31a5abbcb48d220251546e922e1"
+      "hash": "c9acf2323f5141eb1194f70350893fd15be3c55f"
     },
     "Polco": {
       "site": "polco.us",
-      "hash": "e1a078f59c4d04dafd79a8c04acb65ba9d4bbe9e"
+      "hash": "153fc117f384136d7a325e4bb2b6551dc2ecbe19"
     },
     "Polimorphic": {
       "site": "polimorphic.ai",
-      "hash": "6cb7c6368fdc530fc32dfddcc8674d8dc8d6c40c"
+      "hash": "6ba77251f62ea7e61eb126173a2ca52e393deb33"
     },
     "Promise": {
       "site": "promise-pay.com",
-      "hash": "09d52aa48d493c0264b7f6fbd3b395edaf7b738a"
+      "hash": "5e95e2eedf9dba6b56a797e1bbcaefd876dc631d"
     },
     "Propel": {
       "site": "propel.app",
@@ -794,23 +794,23 @@
     },
     "SimpliGov": {
       "site": "simpligov.com",
-      "hash": "7f252df4d5e6c29fc04993cc56709bfd360852bf"
+      "hash": "f59da45e0d753e61dc5c932eba59bf1fe8da5402"
     },
     "Syncurrent": {
       "site": "syncurrent.com",
-      "hash": "e3aa930e9ef2498bdaaf4aa9a34479a35eddbf68"
+      "hash": "387d06be6fc3054e92accc3b1a1bec535fdee2b3"
     },
     "Zencity": {
       "site": "zencity.io",
-      "hash": "1872c516e877e5e13671e389dd17ad7b326baaca"
+      "hash": "2cee8a0809d9c3667bf212af503adb02d7828faf"
     },
     "8VC (Joe Lonsdale)": {
       "site": "8vc.com",
-      "hash": "ba46b523ac24848c442a920cdc279eeb96a8d79f"
+      "hash": "31475f48ef965577edd957632a5fcc22230e545d"
     },
     "Advantage Capital / InState Partners": {
       "site": "advantagecap.com",
-      "hash": "2f3ca57b44171a25ffff1ffda8e672b10b79c9c8"
+      "hash": "cc1757f6a841e4243418b94f9a4875632d620af0"
     },
     "America's Frontier Fund": {
       "site": "americasfrontier.com",
@@ -818,35 +818,35 @@
     },
     "Andreessen Horowitz": {
       "site": "a16z.com",
-      "hash": "1eac8623d43ec688de525079cf8aabf6ccbb0864"
+      "hash": "3e83b153db3f5354b270816ce997c8ddaf8cbb4d"
     },
     "BarronKent Ventures": {
       "site": "barronkent.com",
-      "hash": "b71c131f7e40a39922e400289deb354549f8e9ea"
+      "hash": "44679ac38184e3f1dbd6d447931ccd3c8a990fd6"
     },
     "Blue Ridge Labs (Robin Hood Foundation)": {
       "site": "robinhood.org/our-work/blue-ridge-labs",
-      "hash": "d9863e8e6cf9a77965c8720a0abf6acfeb6fe28b"
+      "hash": "347c91f6dddde800ed4610f184956901d9e84055"
     },
     "BV Investment Partners": {
       "site": "bvlp.com",
-      "hash": "c962446dc976530bca9e5b3419d71f4de45f4382"
+      "hash": "7f4341c156b2bc8114d5b7452b1098ccd45c0f18"
     },
     "Commonweal Ventures": {
       "site": "commonwealventures.com",
-      "hash": "8667c08637182a88a5761f2cffa18cedc1fb4f57"
+      "hash": "8d7bca91050981639b74ac50bd7a56ae18e3e4cf"
     },
     "Govtech Fund (Ron Bouganim)": {
       "site": "govtechfund.com",
-      "hash": "e2655058c8c91735591164a4854d6346ce0aec7a"
+      "hash": "87b1f704e72462414c158b4cfa477b76bc415725"
     },
     "Govtech Ventures (Rachel Stern)": {
       "site": "govtechventures.com",
-      "hash": "bbbc512a671740fedcf1d8daffed2cb77f42ebe0"
+      "hash": "161052403bccab798b8a7eca90ea0d982ee0b7de"
     },
     "Great Hill Partners": {
       "site": "greathillpartners.com",
-      "hash": "f08282e163fbaa36cccb88674a67bb0577731ab0"
+      "hash": "0676805a0ad724eda62c639fec851fe9018b6db8"
     },
     "IQT (In-Q-Tel)": {
       "site": "iqt.org",
@@ -854,67 +854,67 @@
     },
     "J2 Ventures": {
       "site": "j2vc.com",
-      "hash": "3fb48c9b85e87c81f4ce9b36b9ae52f4a4a857d3"
+      "hash": "4d8dc98df4b1f51f033f9fc27575f486243c0cd3"
     },
     "JFF Ventures": {
       "site": "jffventures.org",
-      "hash": "34ef247af7b1441c999909a2cd9f9954bca99d7f"
+      "hash": "2465ffa14d2481016038b1688b9257b781fce441"
     },
     "Kapor Capital": {
       "site": "kaporcapital.com",
-      "hash": "bac33f308abd3b3b083c527c5976bc3a57bb4fdc"
+      "hash": "848b91f2a911292500cd6f1bff0e45ddf34a3496"
     },
     "Omidyar Network": {
       "site": "omidyar.com",
-      "hash": "83e9a81044bec43c0086ad45a7ddfbe071975ce4"
+      "hash": "c978f3c2a5d09a7942b339191756f4262d851665"
     },
     "Paladin Capital Group": {
       "site": "paladincapgroup.com",
-      "hash": "0de235952f9601e4770ba8df932c620f48252c60"
+      "hash": "abdd234abc5ff9b8e441c07590921c3e4ce8ecd3"
     },
     "Serent Capital": {
       "site": "serentcapital.com",
-      "hash": "fc4ed200f015a4ea180b6eac570cfe30b28b8e3d"
+      "hash": "2b21f6d3595a938079634b6e42cab72284fe6d61"
     },
     "Socium Ventures": {
       "site": "sociumventures.com",
-      "hash": "b6fa8db68f39f4382579db8fbff4d4140d2a8ebc"
+      "hash": "48515bc85d65e2a3acde808468ecbabff6cdda36"
     },
     "Weatherford Capital (Will Weatherford)": {
       "site": "weatherfordcapital.com",
-      "hash": "9406eafffdec9e2a7cc8886eced4fbc93697bb0e"
+      "hash": "a95674cdb1ecc770833c3ff6910bafbe234a4a85"
     },
     "Annie E. Casey Foundation": {
       "site": "aecf.org",
-      "hash": "eea443e55d117fbf008ac179cfc9b4063e59b970"
+      "hash": "d50b2b457d857b7dc3b7388594ebef32289957ea"
     },
     "Arnold Ventures": {
       "site": "arnoldventures.org",
-      "hash": "c6ca14dda3638eeb5e188f74588f61e04dbc2757"
+      "hash": "6bf24015dac86a8da057785040797d5cbb0ebc1e"
     },
     "Ballmer Group (Steve & Connie Ballmer)": {
       "site": "ballmergroup.org",
-      "hash": "4409caabd740694a2fb5dd5c3335e59e34b14f44"
+      "hash": "28790404e2385f3e244f738bff7576279aa5702b"
     },
     "Bloomberg Philanthropies: Government Innovation": {
       "site": "bloomberg.org/government-innovation",
-      "hash": "280b61dec4f09e225b95ddfce2925e96c9030698"
+      "hash": "def4754d25081a11c4774f0d1f0f44b23b05f4bc"
     },
     "Blue Meridian Partners": {
       "site": "bluemeridian.org",
-      "hash": "3d6b47a565dcaf2225d68b9d8033043debe84f65"
+      "hash": "28794b32747aab0ddc399b342eff9cecf23f521d"
     },
     "Craig Newmark Philanthropies": {
       "site": "craignewmarkphilanthropies.org",
-      "hash": "ece51979d8595706edbe98459eb907be8f5ab46e"
+      "hash": "b2d6bac5fef99ff6d83bb62a05d7aace99fdf1e4"
     },
     "Data.org": {
       "site": "data.org",
-      "hash": "02aaa8ff2648bdc5ded4e03b0f4eefbecc8771a1"
+      "hash": "3f265d24cd362160372ba977a0aae23eef652838"
     },
     "de Beaumont Foundation": {
       "site": "debeaumont.org",
-      "hash": "51859f32666a8a2cd563d555b0144b3b68021584"
+      "hash": "c3cf75179933366ccbb6fbe59531f7c3b359b252"
     },
     "Democracy Fund (Omidyar Group)": {
       "site": "democracyfund.org",
@@ -922,91 +922,91 @@
     },
     "Emerson Collective (Laurene Powell Jobs)": {
       "site": "emersoncollective.com",
-      "hash": "849617506e1e6faaef3939783b08a547430bf69c"
+      "hash": "93ce12b17334f3d51e334c7c6d5d6c3709bdda0d"
     },
     "Families and Workers Fund": {
       "site": "familiesandworkers.org",
-      "hash": "dc6cf22e8785666d60052894b1e119b3b87c3219"
+      "hash": "c8ac5588b7879295a3ad06d4303f4a2d7288f452"
     },
     "Ford Foundation": {
       "site": "fordfoundation.org",
-      "hash": "6d23d02f43c47d5539c8ef01c4280faf1807c9b5"
+      "hash": "818a36a19eb8f149157b75c6ca4df10f126a725a"
     },
     "Gates Foundation": {
       "site": "gatesfoundation.org",
-      "hash": "3932e7ff5d53555bd00fc83d42bcfd433f6bdb7e"
+      "hash": "8003f669092fefc5a6d34a0036fc8862507771ff"
     },
     "Google.org": {
       "site": "google.org",
-      "hash": "045b7256fde19dfde12025410faa995e8a4fbbcc"
+      "hash": "09b058bf173a4e0690b643a6ce2760001b4e1c15"
     },
     "Hewlett Foundation": {
       "site": "hewlett.org",
-      "hash": "a8beedb413deb1de5832ce6693dd9ada46dbd6ae"
+      "hash": "6bfb2212ad67969fbcecbf1d1838cdd9f92a16aa"
     },
     "Irvine Foundation (James Irvine Foundation)": {
       "site": "irvine.org",
-      "hash": "530463e78ce2e9ed2aedcbafe035cfd1fd8b32a4"
+      "hash": "b0bee7348fb6f4a2b6b24c9d7bffc2539ee6ad35"
     },
     "Knight Foundation": {
       "site": "knightfoundation.org",
-      "hash": "88e5dcdb8551c772bbb791a940d8ca54161b825c"
+      "hash": "a9b6c2dddcc875b8effe70c238c53d3b51ab94b6"
     },
     "MacArthur Foundation": {
       "site": "macfound.org",
-      "hash": "db8498ee872bd156657ddb8ef8fa814b6ea0d4a1"
+      "hash": "0092756d7ddbb7052054de69540452d3ad975dae"
     },
     "Mastercard Center for Inclusive Growth / Mastercard Impact Fund": {
       "site": "mastercard.com/global/en/vision/who-we-are/center-for-inclusive-growth.html",
-      "hash": "90d86b3cdf1b8167c0fda8f0aaf5a4e413e51c3b"
+      "hash": "9a7050b36ae4849a33dea6a2787cc525c6789113"
     },
     "New Profit": {
       "site": "newprofit.org",
-      "hash": "c5714eefa74fb4a9c811c1875c46ee24182aa0ef"
+      "hash": "499a8cf285fc6007256961c8c0c34737e8432805"
     },
     "NextLadder Ventures": {
       "site": "nextladder.com",
-      "hash": "2c4bf680c58c8fc82e356dade77b3a24b5f34caa"
+      "hash": "e088058a8ca8121d0efade3f91c6b22a9ebf5a25"
     },
     "Coefficient Giving (fmr. Open Philanthropy)": {
       "site": "coefficientgiving.org",
-      "hash": "6fc81e7a34724d619b6e1cc63a353e35b9a40176"
+      "hash": "7cc58bc1937111a157ec4ffe0af1cbe674b08084"
     },
     "Patrick J. McGovern Foundation": {
       "site": "mcgovern.org",
-      "hash": "b5c337e4beb010eb7d36e0b63bbe07b47951fbe3"
+      "hash": "5e8986f3b462eb6e41dd1ccd9d05762e6af08820"
     },
     "Pivotal Ventures (Melinda French Gates)": {
       "site": "pivotal.com",
-      "hash": "6e91fe317b9698378bb46ae654996c91a4c6dc52"
+      "hash": "c4362539ccf6b261d6b26174aa2ed25a4d1b17e1"
     },
     "Public Benefit Innovation Fund": {
       "site": "publicbenefitinnovationfund.org",
-      "hash": "cf4111013143a863dc727b63d73a9605f7f3c27c"
+      "hash": "f5f343b515ac0a4ccbca0a84cdcdc6ac28cb286f"
     },
     "Public Interest Technology Infrastructure Fund (PIT Fund)": {
       "site": "newventurefund.org",
-      "hash": "0c470d06dd894bb925f2f6bbc987d3067a17d8a3"
+      "hash": "b6ec516443f305441ebc3984e09547a563893e89"
     },
     "Raikes Foundation": {
       "site": "raikesfoundation.org",
-      "hash": "aebe955b5b73b28429c2b79d6764fe4ba008f7e8"
+      "hash": "d2fed052f28ea3a0e77e3bd374fc6aba6824fa05"
     },
     "Robin Hood Foundation": {
       "site": "robinhood.org",
-      "hash": "dfbb1963a3b6a51953a24a6a1fe077b5a5d67f3e"
+      "hash": "21a30bac24d806e306405786e8fa386bda919631"
     },
     "Rockefeller Foundation": {
       "site": "rockefellerfoundation.org",
-      "hash": "3b6bed6d07b8c0263b8f00f83de5b2a6f9ecc733"
+      "hash": "ace0ad9a268687ab0ff92ea6bd39ed004a2a92b4"
     },
     "Siegel Family Endowment": {
       "site": "siegelendowment.org",
-      "hash": "ba34fc561e895bffaf0000b3a2d023d6dfa7df8b"
+      "hash": "fbe2a32ea0be3e4c7e8c3a41baf7f6f967a6ec5a"
     },
     "Thierer Family Foundation": {
       "site": "thiererfamilyfoundation.org",
-      "hash": "5fe7e508f5bdeb23ca8cf105207a0e55c7e8ed3b"
+      "hash": "77c9ad6518e4f12c575263127e9ccee1d8c5d773"
     },
     "Valhalla Foundation": {
       "site": "valhalla.org",
@@ -1018,7 +1018,7 @@
     },
     "Aspen Institute": {
       "site": "aspeninstitute.org",
-      "hash": "17165a29a1b6e37167585907f313b72de5fce133"
+      "hash": "e3552ff2086bd6bcb57a9ffbf68caf09d21241a7"
     },
     "Bipartisan Policy Center (BPC)": {
       "site": "bipartisanpolicy.org",
@@ -1026,11 +1026,11 @@
     },
     "Brookings: Center for Technology Innovation": {
       "site": "brookings.edu/center/center-for-technology-innovation",
-      "hash": "9e60fc651c660b97420f15a39d89673507f395f6"
+      "hash": "02638ce04f4997fc7abac5b0ca7f1f87d4fab4c8"
     },
     "Building State Capability (BSC) - Harvard Kennedy School": {
       "site": "bsc.hks.harvard.edu",
-      "hash": "3c32cd83c6d73a4150f78951dd4c800b70779098"
+      "hash": "df258fbab8d93b8f64126653de6471f70644ef79"
     },
     "Center for a New American Security (CNAS)": {
       "site": "cnas.org",
@@ -1042,7 +1042,7 @@
     },
     "Center for Information Technology Policy (CITP, Princeton)": {
       "site": "citp.princeton.edu",
-      "hash": "e70882fc710da0be7807b452dc04d463891f85b8"
+      "hash": "2ae89e4a49ea4ee1c8e5cc0dd8153bd027e6996f"
     },
     "Center for Security and Emerging Technology (CSET)": {
       "site": "cset.georgetown.edu",
@@ -1054,7 +1054,7 @@
     },
     "Centre for Public Impact (CPI)": {
       "site": "centreforpublicimpact.org",
-      "hash": "7a1d49b763bc70653f1f847979615fba833e73d3"
+      "hash": "ab0e7881bab5a736473da2e9f3e7ba0f396623f1"
     },
     "Council of State Governments (CSG)": {
       "site": "csg.org",
@@ -1062,7 +1062,7 @@
     },
     "Data & Society": {
       "site": "datasociety.net",
-      "hash": "7d6d92ab90b7d52a6ee4a4154f7541b7b5006b19"
+      "hash": "fc038201de278392a11c7fbb217005d85cfeec3b"
     },
     "Data Foundation": {
       "site": "datafoundation.org",
@@ -1070,31 +1070,31 @@
     },
     "Foundation for American Innovation": {
       "site": "thefai.org",
-      "hash": "4c480fb18e05bcf15f56f59c2b3b37a19199b7ad"
+      "hash": "7137202644bf3ba626cac3b7d8c2bc017a9378fb"
     },
     "Georgetown Beeck Center": {
       "site": "beeckcenter.georgetown.edu",
-      "hash": "b003b2caf072b4e3a50f13891c03cc25088b601a"
+      "hash": "0f0c5e794773fd97cf17ad97750dc6f599417fd4"
     },
     "Government Finance Officers Association (GFOA)": {
       "site": "gfoa.org",
-      "hash": "79b0fd642f8c089c9ae26c8a856feca29c2327d1"
+      "hash": "e4dfe438d185a27abae526090e83713e97eab25d"
     },
     "GovEx / Johns Hopkins Centers for Civic Impact": {
       "site": "govex.jhu.edu",
-      "hash": "69411f05354e6a3697401dbc1e871ce60aacd025"
+      "hash": "c47f888907bf2531349f3d2cb2edae640c1a0e31"
     },
     "Harvard Ash Center for Democratic Governance and Innovation": {
       "site": "ash.harvard.edu",
-      "hash": "8e653aed65b189fec35001f409cd49e3ef65f0b0"
+      "hash": "01e4a0f3416f03cc992b7cb3f6aeadf5f2a03a37"
     },
     "IBM Center for the Business of Government": {
       "site": "businessofgovernment.org",
-      "hash": "38fe24aca394e3e655db124665b74c150cab483d"
+      "hash": "a9f1b3ee9bf4bca1d376b280d0b0c04c1cac21d3"
     },
     "Information Technology and Innovation Foundation (ITIF)": {
       "site": "itif.org",
-      "hash": "38ba02b74595c8f9e7369254bfc1c437236bd882"
+      "hash": "0aacc99d139f2032d395d3d3366c534dc451e5b1"
     },
     "Institute for Progress (IFP)": {
       "site": "ifp.org",
@@ -1102,19 +1102,19 @@
     },
     "Jain Family Institute": {
       "site": "jfiresearch.org",
-      "hash": "5d56089bf8ea52f1fc8fc6c0b83454f60493448c"
+      "hash": "814a2525c13d1b8d4f3617197da9683cabb92e8c"
     },
     "J-PAL North America": {
       "site": "povertyactionlab.org/j-pal-north-america",
-      "hash": "7efffca08fdfcebc27f67b5ab424dda631dde74f"
+      "hash": "03c07dca488b947ff8dae0040d6f4300815ce76a"
     },
     "Manhattan Institute": {
       "site": "manhattan.institute",
-      "hash": "5efa38abe2d49f9f1395092292e1b54eb382e2f2"
+      "hash": "5c89f92e5e96828d8c70056c3910af2354802b35"
     },
     "MDRC": {
       "site": "mdrc.org",
-      "hash": "e0b724ac35e7c47ff043a340e959ee0f6b187cc9"
+      "hash": "d2fa666c0b4b16d741bec348a351aa46f176e31a"
     },
     "Mercatus Center (George Mason University)": {
       "site": "mercatus.org",
@@ -1122,15 +1122,15 @@
     },
     "MIT GOV/LAB": {
       "site": "mitgovlab.org",
-      "hash": "a73c5322edc813677467e452874306f7bfe8923f"
+      "hash": "cb818a9905ba181418aaf01ad6241199e18b0577"
     },
     "National Association of Counties (NACo)": {
       "site": "naco.org",
-      "hash": "90fafc0f42023042232bfff1a28efa63b8e0bdcd"
+      "hash": "967175c371229b6dda7c29875b5456e160784bd1"
     },
     "National Civic League": {
       "site": "nationalcivicleague.org",
-      "hash": "c1b46c4a4c50749b27bcd8237f1419b11c496e26"
+      "hash": "5585a2d4f16390b8e713a0c28d86e5fa1a46f425"
     },
     "National Conference of State Legislatures (NCSL)": {
       "site": "ncsl.org",
@@ -1138,11 +1138,11 @@
     },
     "National League of Cities (NLC)": {
       "site": "nlc.org",
-      "hash": "ab56155edc29650bc7509cfe00f1e69a66e76415"
+      "hash": "af02d29b7048e3f4194f40b2a9217d647f1daa44"
     },
     "New America: Public Interest Technology": {
       "site": "newamerica.org/public-interest-technology",
-      "hash": "edb6a54ba8a83ec5b07f99f9a68e7952ad70e631"
+      "hash": "f90c05bce5141b10fa7821e7399a860aa69d330d"
     },
     "NGA Center for Best Practices": {
       "site": "nga.org/bestpractices",
@@ -1150,7 +1150,7 @@
     },
     "Niskanen Center: State Capacity Initiative": {
       "site": "niskanencenter.org/policy/state-capacity",
-      "hash": "aece547cfb06e77288d64e4b1bcde1d2a44b8af9"
+      "hash": "2d2fb09914ac69b2b3c3c17a5b4c007de2d806da"
     },
     "Pew Charitable Trusts: Government Performance": {
       "site": "pew.org/en/topics/strengthen-state-government",
@@ -1158,55 +1158,55 @@
     },
     "Progressive Policy Institute (PPI)": {
       "site": "progressivepolicy.org",
-      "hash": "94791c32016cd00a2d0069148e7edb850d80a3ce"
+      "hash": "1c9dbc7f7529404317dc7284b971de1b0a895c30"
     },
     "R Street Institute": {
       "site": "rstreet.org",
-      "hash": "bc3cd78d814f6be3dbde3d857573cee54dc7d117"
+      "hash": "e28c11172e8dc7c8873512c716a5e02b9a220378"
     },
     "RAND Corporation": {
       "site": "rand.org",
-      "hash": "c82c8da572764e4841f22672857f58e4aa554fde"
+      "hash": "b1739a923efb0c97e3d38720b295f2f240d3f812"
     },
     "RegLab (Stanford)": {
       "site": "reglab.stanford.edu",
-      "hash": "0de400c29b786a562bff36b5791cea3ec7a9cba4"
+      "hash": "06c1fcac44efe05f53397ec589927cd6a7652ffc"
     },
     "Responsible AI Institute (RAI Institute)": {
       "site": "responsible.ai",
-      "hash": "5a55b8034123cb1010132a4c3eb5f1987cd08219"
+      "hash": "11778d4c6625eba35fc0009d35d2f5c033fabf8b"
     },
     "Roosevelt Institute": {
       "site": "rooseveltinstitute.org",
-      "hash": "ecaaedcbbf0e57aacd44ff4a5dc3cd9ba3cb8fa0"
+      "hash": "d4e4aaa5d25d67ad5e311721e91d94096b0389f1"
     },
     "Searchlight Institute": {
       "site": "searchlightinstitute.org",
-      "hash": "55bddd0d7f43bc6a60c8bf0cd1e2e88ea9a5a073"
+      "hash": "9d7d3d5d0f5617a814131053eee99917b692a926"
     },
     "Stanford Digital Economy Lab": {
       "site": "digitaleconomy.stanford.edu",
-      "hash": "a1b4e76b17ff98329c66d625f701786bc3800741"
+      "hash": "185f1586661c710a934a2c59124cf57dba0bbc66"
     },
     "Stanford HAI (Human-Centered AI Institute)": {
       "site": "hai.stanford.edu",
-      "hash": "0f424f5b5dbe2645dab590330dbaf207c9ef0408"
+      "hash": "39265ab17154ae657737ba2ca418e603af3df527"
     },
     "The GovLab (NYU Tandon + Burnes Center at Northeastern)": {
       "site": "thegovlab.org",
-      "hash": "b5513c544d794185d125bf53af34bc2ca09f4a97"
+      "hash": "fe78b6311d81e4b4ea9a929918066277579b8f58"
     },
     "Urban Institute": {
       "site": "urban.org",
-      "hash": "6877339b3fe7bd1610941f5e607659ded10792ce"
+      "hash": "eb490663cbc3c69d744d2eb31fd04cd2586ee0da"
     },
     "Volcker Alliance": {
       "site": "volckeralliance.org",
-      "hash": "63c3c4b8d4076fa2d41a355b567a380d254cbadf"
+      "hash": "3f1850cc5d255f06307a089e5ea44b10124d37b4"
     },
     "Yale Tobin Center for Economic Policy": {
       "site": "tobin.yale.edu",
-      "hash": "473afa8ef212d9a04879c51fdff9ce4448d767e3"
+      "hash": "8742e92aba9f2c02b7cfce9dc11a64ac9680d9e4"
     },
     "We the Doers": {
       "site": "wethedoers.org",
@@ -1214,87 +1214,87 @@
     },
     "ClearGov": {
       "site": "cleargov.com",
-      "hash": "ee37e335a6aadc18a402c6994c2a830f5b9243cb"
+      "hash": "5697e8880db39e92a9d1b43d6438a2f078984c2e"
     },
     "Monetary (fmr. DebtBook)": {
       "site": "monetaryhq.com",
-      "hash": "6f4eb1c5d5bc2230cc75605eccd4cfa104f2dc3d"
+      "hash": "dd966c597ab88f93e81f187e558f032b9c00f492"
     },
     "BondLink": {
       "site": "bondlink.com",
-      "hash": "75a76f05f6298ac704010bd555dc32dd29e206dd"
+      "hash": "ada02e04fef3f5c3c14a267a8dcc3fd38532ba3d"
     },
     "Hazel": {
       "site": "hazelai.com",
-      "hash": "8811c4b8687a82c49395597d87ac462e96c0e598"
+      "hash": "9010582078b1f372a4e1fab377ee3c6ed4e3a257"
     },
     "Cardinality.ai": {
       "site": "cardinality.ai",
-      "hash": "b11daa005198780a52100a6e6ae5a9d1bdf7929a"
+      "hash": "b4ef6684df08dd91cde45e6b91a0e8f0f52633e1"
     },
     "Govstream.ai": {
       "site": "govstream.ai",
-      "hash": "bf37ad1885bc8776de92afc5ebebdf96d4dbe6b3"
+      "hash": "76b9fd799a3417fed7872d1a6ed2add1d2a8824b"
     },
     "Just Appraised": {
       "site": "justappraised.com",
-      "hash": "88d35af9382d018f49aff1f10c383f28602cdcd3"
+      "hash": "2bc750254579e2d845775a6904f2098e2f85a718"
     },
     "Forerunner": {
       "site": "withforerunner.com",
-      "hash": "7f90bc87d277bf182d878896e9d94d884d9b2946"
+      "hash": "193b3bc42cec2fde615f86ea010b080583242999"
     },
     "Deckard Technologies": {
       "site": "deckard.com",
-      "hash": "eb01d03c3b2d87347117f8c0e7b5a747cfdccb32"
+      "hash": "524cc8210dadb95dd2ce6f93c627fc32e7c70632"
     },
     "Aclima": {
       "site": "aclima.io",
-      "hash": "365d5c3e20d740e9c5e414fe1511aa3366c73d56"
+      "hash": "3300706a309a14fd2eaa256520a8f70bd75e91b8"
     },
     "Automotus": {
       "site": "automotus.ai",
-      "hash": "6fec4af410779888d8376be59708e42953ede6fe"
+      "hash": "bcdec788a2495a362cdc53bc7f6be4ed37b2ca77"
     },
     "DeepWalk": {
       "site": "deepwalk.com",
-      "hash": "f3f4c80e288d380dc7f9b05d5488f4d624afad45"
+      "hash": "5b05d37aaf6cab5d18e7d5213aad5e72c5b1ada5"
     },
     "Ontra Mobility": {
       "site": "ontramobility.com",
-      "hash": "e52fe92ebbb9e867cd656e3b87ffcb9a1f0cff56"
+      "hash": "59f2de9d8fd3b0219db9ff2501262f788a9ec603"
     },
     "Waypoint Transit": {
       "site": "waypointtransit.com",
-      "hash": "ee285e6710d5489ff6af66f9bb522775923c8518"
+      "hash": "5e6ce61c1102af8f8b3d0ca2622e386f12060ce0"
     },
     "Waterly": {
       "site": "waterly.com",
-      "hash": "f24fe927eb1bc21215ff92bddeab65d942bffdb3"
+      "hash": "c8eb45d4832acc13853db6179dcc069e3c033967"
     },
     "Mark43": {
       "site": "mark43.com",
-      "hash": "e145722302e2cbb26e583c2b1cb5035e56d9ee60"
+      "hash": "09f4fca215a82c290024a0a91da347e172abf133"
     },
     "CivicEye": {
       "site": "civiceye.com",
-      "hash": "f9929fe8678a2a91c691fb3e275d31c7189e673a"
+      "hash": "48f6aabf839d69ba8104b7a7bbd03cfa6487801b"
     },
     "Ordinal": {
       "site": "ordinalforgov.com",
-      "hash": "aca99f6f4197caf50ff66cf6c8ccf61a7988954d"
+      "hash": "cbecaac22735e91a8a7e9bf915b6c6ccfaa91a1a"
     },
     "GovGuard": {
       "site": "govguard.com",
-      "hash": "4d6575354df2ede15eda5af54205505bb50d5efd"
+      "hash": "5906ebe843be350d692124e67682d39b7dbbb7fd"
     },
     "RapidSOS": {
       "site": "rapidsos.com",
-      "hash": "49b7f604ca18af83fc0b71ba9d98b7492c87f5a9"
+      "hash": "7d371c4c73210856815fa71c05304339ecae37da"
     },
     "Swiftly": {
       "site": "goswift.ly",
-      "hash": "ba9b769a2f0cfd978fabd9ba627f2e5b40333eec"
+      "hash": "41d92686123d2a6660be3490295b54bc5be36b6a"
     },
     "The Callimachus Project": {
       "site": "thecallimachusproject.org",
@@ -1310,7 +1310,7 @@
     },
     "Packard Foundation (David and Lucile Packard Foundation)": {
       "site": "packard.org",
-      "hash": "cc8f86df366eb5c66d23f56604a003d7ab4b3f47"
+      "hash": "5da4463d07584d6c1cbe1d0921fc32ca9fa5b8a1"
     },
     "Virginia Digital Service": {
       "site": "governor.virginia.gov",
@@ -1318,23 +1318,23 @@
     },
     "CITP Technology Fellows Program (Princeton)": {
       "site": "citp.princeton.edu",
-      "hash": "aff5899c8787b6869c241eb76a64d5af4690dc04"
+      "hash": "e2dd5f30e16ba8597112f05774136d273e35446a"
     },
     "GroundVue": {
       "site": "groundvue.org",
-      "hash": "82f314e5a2351df929ac7beb2f7d91b2feb2b414"
+      "hash": "fa3f10fd8b9719a556a10779f43c9ccda3ef62ae"
     },
     "Better Government Lab (Georgetown and Michigan)": {
       "site": "bettergovernmentlab.org",
-      "hash": "796a7d39742ea13e1e6cba5a7bbf18147d255a4f"
+      "hash": "d4f6e0a15600c06a4f1e0c0775412b2ee603fc63"
     },
     "Philadelphia Mayor's Office of Policy Planning & Delivery (OPPD)": {
       "site": "phila.gov/departments/mayors-office-of-policy-planning-and-delivery",
-      "hash": "f3896de5fef7ad302f08ec3c7183a98e8fb79d7f"
+      "hash": "d1f055c4cafe51bcb00ca8b058e570513ca1acd0"
     },
     "NYC PIT Crew (OTI)": {
       "site": "nyc.gov/pitcrew",
-      "hash": "014c88d152ea0eab880773a591a258c70d208d29"
+      "hash": "18aca9e8ce5aa473d3817428069aca6913985920"
     },
     "NSF TechAccess: AI-Ready America": {
       "site": "nsf.gov/funding/opportunities/techaccess-ai-ready-america",
@@ -1342,30 +1342,1062 @@
     },
     "Bloomberg Center for Cities at Harvard": {
       "site": "cities.harvard.edu",
-      "hash": "1e7f9a5ca14cfc16f51ad2f9bb67d8b7918b2053"
+      "hash": "05e72cca72acec94f3a2c6d8e4bec651631044cf"
     },
     "Bloomberg Center for Public Innovation (Johns Hopkins)": {
       "site": "publicinnovation.jhu.edu",
-      "hash": "05630246643343b76ea933ad07172975521cdf67"
+      "hash": "de3c055006e0225f198d9df60140e267d0559534"
     },
     "NYC Urban Fellows (DCAS)": {
       "site": "nyc.gov/site/dcas/employment/internship-and-fellowships-nyc-urban-fellows.page",
-      "hash": "518f9b9659dd0c2c51a8ff1614257a8d6e4bf69d"
+      "hash": "68a70c5abb3a2ea738209d92ad402fed906a406b"
     },
     "Cornell Tech Urban Innovation Fellowship (Urban Tech Hub)": {
       "site": "urbaninnovationfellows.com",
-      "hash": "5a324620c6b5034bb89b302061d340a87b0b9323"
+      "hash": "7cca942a8228ae8cdd44dd63970aa4c2e8387aeb"
     },
     "UC Berkeley Possibility Lab": {
       "site": "possibilitylab.berkeley.edu",
-      "hash": "f69469b420112280b9da4a99cc77dcc2c598db7f"
+      "hash": "e0828b4bcbb28e2fcd3710b8580b6060dba808c9"
     },
     "International City/County Management Association (ICMA)": {
       "site": "icma.org",
-      "hash": "4c91f8320f037fd5337e652b3dedf37ac288e828"
+      "hash": "b2b95b653ab447bd7817ec504a3e3490e76e22d2"
     }
   },
   "entries": [
+    {
+      "date": "2026-12-22",
+      "added": [],
+      "removed": [],
+      "edited": [
+        {
+          "name": "#BlackTechFutures Research Institute",
+          "fields": []
+        },
+        {
+          "name": "120Water",
+          "fields": []
+        },
+        {
+          "name": "8VC (Joe Lonsdale)",
+          "fields": []
+        },
+        {
+          "name": "Abundance Network",
+          "fields": []
+        },
+        {
+          "name": "Abundance New York",
+          "fields": []
+        },
+        {
+          "name": "Accelerator for America",
+          "fields": []
+        },
+        {
+          "name": "Aclima",
+          "fields": []
+        },
+        {
+          "name": "Advantage Capital / InState Partners",
+          "fields": []
+        },
+        {
+          "name": "All Tech Is Human",
+          "fields": []
+        },
+        {
+          "name": "Alliance of Civic Technologists (ACT)",
+          "fields": []
+        },
+        {
+          "name": "Andreessen Horowitz",
+          "fields": []
+        },
+        {
+          "name": "Annie E. Casey Foundation",
+          "fields": []
+        },
+        {
+          "name": "Apolitical",
+          "fields": []
+        },
+        {
+          "name": "Arlington County Digital Innovation",
+          "fields": []
+        },
+        {
+          "name": "Arnold Ventures",
+          "fields": []
+        },
+        {
+          "name": "Aspen Institute",
+          "fields": []
+        },
+        {
+          "name": "Aspen Policy Academy (fmr. Aspen Tech Policy Hub)",
+          "fields": []
+        },
+        {
+          "name": "Austin Office of Design & Delivery",
+          "fields": []
+        },
+        {
+          "name": "Automotus",
+          "fields": []
+        },
+        {
+          "name": "BV Investment Partners",
+          "fields": []
+        },
+        {
+          "name": "Ballmer Group (Steve & Connie Ballmer)",
+          "fields": []
+        },
+        {
+          "name": "Baltimore Digital",
+          "fields": []
+        },
+        {
+          "name": "BarronKent Ventures",
+          "fields": []
+        },
+        {
+          "name": "Behavioural Insights Team (BIT)",
+          "fields": []
+        },
+        {
+          "name": "BetaNYC",
+          "fields": []
+        },
+        {
+          "name": "Better Government Lab (Georgetown and Michigan)",
+          "fields": []
+        },
+        {
+          "name": "Binti",
+          "fields": []
+        },
+        {
+          "name": "Biobot Analytics",
+          "fields": []
+        },
+        {
+          "name": "Bloom Housing (Exygy)",
+          "fields": []
+        },
+        {
+          "name": "Bloomberg Center for Cities at Harvard",
+          "fields": []
+        },
+        {
+          "name": "Bloomberg Center for Public Innovation (Johns Hopkins)",
+          "fields": []
+        },
+        {
+          "name": "Bloomberg Cities Network",
+          "fields": []
+        },
+        {
+          "name": "Bloomberg Philanthropies City Data Alliance",
+          "fields": []
+        },
+        {
+          "name": "Bloomberg Philanthropies: Government Innovation",
+          "fields": []
+        },
+        {
+          "name": "Blue Meridian Partners",
+          "fields": []
+        },
+        {
+          "name": "Blue Ridge Labs (Robin Hood Foundation)",
+          "fields": []
+        },
+        {
+          "name": "BondLink",
+          "fields": []
+        },
+        {
+          "name": "Boston Department of Innovation and Technology (DoIT)",
+          "fields": []
+        },
+        {
+          "name": "Brookings: Center for Technology Innovation",
+          "fields": []
+        },
+        {
+          "name": "Building State Capability (BSC) - Harvard Kennedy School",
+          "fields": []
+        },
+        {
+          "name": "CITP Technology Fellows Program (Princeton)",
+          "fields": []
+        },
+        {
+          "name": "Cambium AI",
+          "fields": []
+        },
+        {
+          "name": "Cardinality.ai",
+          "fields": []
+        },
+        {
+          "name": "Casebook PBC",
+          "fields": []
+        },
+        {
+          "name": "Center for Information Technology Policy (CITP, Princeton)",
+          "fields": []
+        },
+        {
+          "name": "Centre for Public Impact (CPI)",
+          "fields": []
+        },
+        {
+          "name": "Chi Hack Night",
+          "fields": []
+        },
+        {
+          "name": "Chicago Department of Technology and Innovation (DTI)",
+          "fields": []
+        },
+        {
+          "name": "City Innovate",
+          "fields": []
+        },
+        {
+          "name": "City and County of Denver - Peak Academy & Technology Services",
+          "fields": []
+        },
+        {
+          "name": "CivStart",
+          "fields": []
+        },
+        {
+          "name": "CiviForm",
+          "fields": []
+        },
+        {
+          "name": "Civic",
+          "fields": []
+        },
+        {
+          "name": "Civic Analytics Network (GovEx)",
+          "fields": []
+        },
+        {
+          "name": "Civic Consulting Alliance",
+          "fields": []
+        },
+        {
+          "name": "Civic Design Collaborative",
+          "fields": []
+        },
+        {
+          "name": "Civic Roundtable",
+          "fields": []
+        },
+        {
+          "name": "Civic Tech Atlanta",
+          "fields": []
+        },
+        {
+          "name": "Civic Tech DC",
+          "fields": []
+        },
+        {
+          "name": "Civic Tech Field Guide",
+          "fields": []
+        },
+        {
+          "name": "Civic Tech Institute (Equitech Futures)",
+          "fields": []
+        },
+        {
+          "name": "CivicEye",
+          "fields": []
+        },
+        {
+          "name": "CivicReach",
+          "fields": []
+        },
+        {
+          "name": "CivicSpark (AmeriCorps)",
+          "fields": []
+        },
+        {
+          "name": "Civilla",
+          "fields": []
+        },
+        {
+          "name": "ClearGov",
+          "fields": []
+        },
+        {
+          "name": "Code for America",
+          "fields": []
+        },
+        {
+          "name": "Code for BTV",
+          "fields": []
+        },
+        {
+          "name": "Code for Boston",
+          "fields": []
+        },
+        {
+          "name": "Code for Charlottesville",
+          "fields": []
+        },
+        {
+          "name": "Code for Dayton",
+          "fields": []
+        },
+        {
+          "name": "Code for Philly",
+          "fields": []
+        },
+        {
+          "name": "Coding it Forward Fellowship",
+          "fields": []
+        },
+        {
+          "name": "Coefficient Giving (fmr. Open Philanthropy)",
+          "fields": []
+        },
+        {
+          "name": "Colorado Smart Cities Alliance",
+          "fields": []
+        },
+        {
+          "name": "Commonweal Ventures",
+          "fields": []
+        },
+        {
+          "name": "Cornell Tech PiTech Initiative",
+          "fields": []
+        },
+        {
+          "name": "Cornell Tech Urban Innovation Fellowship (Urban Tech Hub)",
+          "fields": []
+        },
+        {
+          "name": "Coro Fellows Program in Public Affairs",
+          "fields": []
+        },
+        {
+          "name": "Craig Newmark Philanthropies",
+          "fields": []
+        },
+        {
+          "name": "Cyvl.ai",
+          "fields": []
+        },
+        {
+          "name": "DC Capital City Fellows Program (CCFP)",
+          "fields": []
+        },
+        {
+          "name": "Data & Society",
+          "fields": []
+        },
+        {
+          "name": "Data.org",
+          "fields": []
+        },
+        {
+          "name": "Daupler",
+          "fields": []
+        },
+        {
+          "name": "Deckard Technologies",
+          "fields": []
+        },
+        {
+          "name": "Decoded Futures (Tech:NYC Foundation)",
+          "fields": []
+        },
+        {
+          "name": "DeepWalk",
+          "fields": []
+        },
+        {
+          "name": "Democracy Works",
+          "fields": []
+        },
+        {
+          "name": "ELGL (Engaging Local Government Leaders)",
+          "fields": []
+        },
+        {
+          "name": "Electronic Frontier Foundation (EFF)",
+          "fields": []
+        },
+        {
+          "name": "Emerson Collective (Laurene Powell Jobs)",
+          "fields": []
+        },
+        {
+          "name": "FUSE Corps",
+          "fields": []
+        },
+        {
+          "name": "Families and Workers Fund",
+          "fields": []
+        },
+        {
+          "name": "Federation of American Scientists (FAS)",
+          "fields": []
+        },
+        {
+          "name": "Ford Foundation",
+          "fields": []
+        },
+        {
+          "name": "Forerunner",
+          "fields": []
+        },
+        {
+          "name": "Foundation for American Innovation",
+          "fields": []
+        },
+        {
+          "name": "Franklin County GX Foundry",
+          "fields": []
+        },
+        {
+          "name": "Gates Foundation",
+          "fields": []
+        },
+        {
+          "name": "Georgetown Beeck Center",
+          "fields": []
+        },
+        {
+          "name": "Georgetown McCourt Tech & Policy Visiting Fellows",
+          "fields": []
+        },
+        {
+          "name": "Gilbert, AZ Office of Digital Government",
+          "fields": []
+        },
+        {
+          "name": "Google.org",
+          "fields": []
+        },
+        {
+          "name": "GovAI Coalition",
+          "fields": []
+        },
+        {
+          "name": "GovEx / Johns Hopkins Centers for Civic Impact",
+          "fields": []
+        },
+        {
+          "name": "GovGuard",
+          "fields": []
+        },
+        {
+          "name": "GovLoop",
+          "fields": []
+        },
+        {
+          "name": "GovWell",
+          "fields": []
+        },
+        {
+          "name": "Govern for America (GFA)",
+          "fields": []
+        },
+        {
+          "name": "Government Finance Officers Association (GFOA)",
+          "fields": []
+        },
+        {
+          "name": "Govstream.ai",
+          "fields": []
+        },
+        {
+          "name": "Govtech Fund (Ron Bouganim)",
+          "fields": []
+        },
+        {
+          "name": "Govtech Ventures (Rachel Stern)",
+          "fields": []
+        },
+        {
+          "name": "Great Hill Partners",
+          "fields": []
+        },
+        {
+          "name": "Greater Good Studio",
+          "fields": []
+        },
+        {
+          "name": "GreenInfo Network",
+          "fields": []
+        },
+        {
+          "name": "GroundVue",
+          "fields": []
+        },
+        {
+          "name": "HSITAG (Human Services IT Advisory Group)",
+          "fields": []
+        },
+        {
+          "name": "Hack for LA",
+          "fields": []
+        },
+        {
+          "name": "Harvard Ash Center Democracy Fellowships",
+          "fields": []
+        },
+        {
+          "name": "Harvard Ash Center for Democratic Governance and Innovation",
+          "fields": []
+        },
+        {
+          "name": "Harvard Government Performance Lab (GPL)",
+          "fields": []
+        },
+        {
+          "name": "Hazel",
+          "fields": []
+        },
+        {
+          "name": "Hennepin County Digital Experience (DX)",
+          "fields": []
+        },
+        {
+          "name": "Hewlett Foundation",
+          "fields": []
+        },
+        {
+          "name": "Holly",
+          "fields": []
+        },
+        {
+          "name": "Horizon Institute for Public Service",
+          "fields": []
+        },
+        {
+          "name": "IBM Center for the Business of Government",
+          "fields": []
+        },
+        {
+          "name": "Illinois Digital Service",
+          "fields": []
+        },
+        {
+          "name": "Illinois Smart City and Region Association (ISCRA)",
+          "fields": []
+        },
+        {
+          "name": "Information Technology and Innovation Foundation (ITIF)",
+          "fields": []
+        },
+        {
+          "name": "InnovateUS",
+          "fields": []
+        },
+        {
+          "name": "Institute for Responsive Government (IRG)",
+          "fields": []
+        },
+        {
+          "name": "International City/County Management Association (ICMA)",
+          "fields": []
+        },
+        {
+          "name": "Irvine Foundation (James Irvine Foundation)",
+          "fields": []
+        },
+        {
+          "name": "J-PAL North America",
+          "fields": []
+        },
+        {
+          "name": "J2 Ventures",
+          "fields": []
+        },
+        {
+          "name": "JFF Ventures",
+          "fields": []
+        },
+        {
+          "name": "Jain Family Institute",
+          "fields": []
+        },
+        {
+          "name": "Judicial Innovation Fellowship (Georgetown)",
+          "fields": []
+        },
+        {
+          "name": "Just Appraised",
+          "fields": []
+        },
+        {
+          "name": "KC Digital Drive",
+          "fields": []
+        },
+        {
+          "name": "Kapor Capital",
+          "fields": []
+        },
+        {
+          "name": "Knight Foundation",
+          "fields": []
+        },
+        {
+          "name": "Lead for America",
+          "fields": []
+        },
+        {
+          "name": "Leading Cities",
+          "fields": []
+        },
+        {
+          "name": "Lebanon, NH",
+          "fields": []
+        },
+        {
+          "name": "Los Angeles Information Technology Agency (ITA)",
+          "fields": []
+        },
+        {
+          "name": "MDRC",
+          "fields": []
+        },
+        {
+          "name": "MIT GOV/LAB",
+          "fields": []
+        },
+        {
+          "name": "MacArthur Foundation",
+          "fields": []
+        },
+        {
+          "name": "Manhattan Institute",
+          "fields": []
+        },
+        {
+          "name": "Mark43",
+          "fields": []
+        },
+        {
+          "name": "Marketplace.city",
+          "fields": []
+        },
+        {
+          "name": "Mastercard Center for Inclusive Growth / Mastercard Impact Fund",
+          "fields": []
+        },
+        {
+          "name": "Media Democracy Fund Fellowships",
+          "fields": []
+        },
+        {
+          "name": "Mighty Acorn Digital",
+          "fields": []
+        },
+        {
+          "name": "Monetary (fmr. DebtBook)",
+          "fields": []
+        },
+        {
+          "name": "NNPHI (National Network of Public Health Institutes)",
+          "fields": []
+        },
+        {
+          "name": "NYC Office of Technology and Innovation (OTI)",
+          "fields": []
+        },
+        {
+          "name": "NYC PIT Crew (OTI)",
+          "fields": []
+        },
+        {
+          "name": "NYC Urban Fellows (DCAS)",
+          "fields": []
+        },
+        {
+          "name": "National Academy of Public Administration (NAPA)",
+          "fields": []
+        },
+        {
+          "name": "National Association of Counties (NACo)",
+          "fields": []
+        },
+        {
+          "name": "National Civic League",
+          "fields": []
+        },
+        {
+          "name": "National Conference on Citizenship (NCoC) / Project Redesign",
+          "fields": []
+        },
+        {
+          "name": "National League of Cities (NLC)",
+          "fields": []
+        },
+        {
+          "name": "New America: Public Interest Technology",
+          "fields": []
+        },
+        {
+          "name": "New Profit",
+          "fields": []
+        },
+        {
+          "name": "NextLadder Ventures",
+          "fields": []
+        },
+        {
+          "name": "Niskanen Center: State Capacity Initiative",
+          "fields": []
+        },
+        {
+          "name": "NobleReach Scholars (NobleReach Foundation)",
+          "fields": []
+        },
+        {
+          "name": "North Texas Innovation Alliance (NTXIA)",
+          "fields": []
+        },
+        {
+          "name": "Omidyar Network",
+          "fields": []
+        },
+        {
+          "name": "Ontra Mobility",
+          "fields": []
+        },
+        {
+          "name": "Open Austin",
+          "fields": []
+        },
+        {
+          "name": "Open New York",
+          "fields": []
+        },
+        {
+          "name": "Open Sacramento",
+          "fields": []
+        },
+        {
+          "name": "Open Source San Jose",
+          "fields": []
+        },
+        {
+          "name": "OpenOakland",
+          "fields": []
+        },
+        {
+          "name": "Ordinal",
+          "fields": []
+        },
+        {
+          "name": "Orlando Digital Innovation and Service Design Team",
+          "fields": []
+        },
+        {
+          "name": "Packard Foundation (David and Lucile Packard Foundation)",
+          "fields": []
+        },
+        {
+          "name": "Paladin Capital Group",
+          "fields": []
+        },
+        {
+          "name": "Paragon Policy Fellowship",
+          "fields": []
+        },
+        {
+          "name": "Partners for Public Good (PPG)",
+          "fields": []
+        },
+        {
+          "name": "Partnership Fund for NYC",
+          "fields": []
+        },
+        {
+          "name": "Partnership for Public Service",
+          "fields": []
+        },
+        {
+          "name": "Patrick J. McGovern Foundation",
+          "fields": []
+        },
+        {
+          "name": "PayIt",
+          "fields": []
+        },
+        {
+          "name": "Peregrine Technologies",
+          "fields": []
+        },
+        {
+          "name": "Philadelphia Digital Services",
+          "fields": []
+        },
+        {
+          "name": "Philadelphia Mayor's Office of Policy Planning & Delivery (OPPD)",
+          "fields": []
+        },
+        {
+          "name": "Pivotal Ventures (Melinda French Gates)",
+          "fields": []
+        },
+        {
+          "name": "Polco",
+          "fields": []
+        },
+        {
+          "name": "Polimorphic",
+          "fields": []
+        },
+        {
+          "name": "Portland Digital Services",
+          "fields": []
+        },
+        {
+          "name": "Progressive Policy Institute (PPI)",
+          "fields": []
+        },
+        {
+          "name": "Promise",
+          "fields": []
+        },
+        {
+          "name": "Public Benefit Innovation Fund",
+          "fields": []
+        },
+        {
+          "name": "Public Interest Technology Infrastructure Fund (PIT Fund)",
+          "fields": []
+        },
+        {
+          "name": "Public Interest Technology University Network (PIT-UN)",
+          "fields": []
+        },
+        {
+          "name": "Public Policy Lab",
+          "fields": []
+        },
+        {
+          "name": "R Street Institute",
+          "fields": []
+        },
+        {
+          "name": "RAND Corporation",
+          "fields": []
+        },
+        {
+          "name": "Raikes Foundation",
+          "fields": []
+        },
+        {
+          "name": "RapidSOS",
+          "fields": []
+        },
+        {
+          "name": "RegLab (Stanford)",
+          "fields": []
+        },
+        {
+          "name": "Responsible AI Institute (RAI Institute)",
+          "fields": []
+        },
+        {
+          "name": "Results for America",
+          "fields": []
+        },
+        {
+          "name": "Robin Hood Foundation",
+          "fields": []
+        },
+        {
+          "name": "Rockefeller Foundation",
+          "fields": []
+        },
+        {
+          "name": "Roosevelt Institute",
+          "fields": []
+        },
+        {
+          "name": "SF Civic Tech",
+          "fields": []
+        },
+        {
+          "name": "San Diego Digital Experience Team",
+          "fields": []
+        },
+        {
+          "name": "San Francisco Digital and Data Services (DDS)",
+          "fields": []
+        },
+        {
+          "name": "San Jose Innovation & IT",
+          "fields": []
+        },
+        {
+          "name": "Searchlight Institute",
+          "fields": []
+        },
+        {
+          "name": "Seattle Information Technology (Seattle IT)",
+          "fields": []
+        },
+        {
+          "name": "Serent Capital",
+          "fields": []
+        },
+        {
+          "name": "Siegel Family Endowment",
+          "fields": []
+        },
+        {
+          "name": "SimpliGov",
+          "fields": []
+        },
+        {
+          "name": "Skylight Digital",
+          "fields": []
+        },
+        {
+          "name": "Smart North Florida (SNF)",
+          "fields": []
+        },
+        {
+          "name": "Socium Ventures",
+          "fields": []
+        },
+        {
+          "name": "South Bend Division of Digital Services",
+          "fields": []
+        },
+        {
+          "name": "Southern Arizona Smart Region (Regional Partnering Center)",
+          "fields": []
+        },
+        {
+          "name": "Stanford Digital Economy Lab",
+          "fields": []
+        },
+        {
+          "name": "Stanford HAI (Human-Centered AI Institute)",
+          "fields": []
+        },
+        {
+          "name": "Swiftly",
+          "fields": []
+        },
+        {
+          "name": "Syncurrent",
+          "fields": []
+        },
+        {
+          "name": "Syracuse Digital Services Division",
+          "fields": []
+        },
+        {
+          "name": "Tech Talent Project",
+          "fields": []
+        },
+        {
+          "name": "Technologists for the Public Good (TPG)",
+          "fields": []
+        },
+        {
+          "name": "Technology Modernization Fund (TMF)",
+          "fields": []
+        },
+        {
+          "name": "The Connective",
+          "fields": []
+        },
+        {
+          "name": "The GovLab (NYU Tandon + Burnes Center at Northeastern)",
+          "fields": []
+        },
+        {
+          "name": "Thierer Family Foundation",
+          "fields": []
+        },
+        {
+          "name": "Third Sector Capital Partners",
+          "fields": []
+        },
+        {
+          "name": "U.S. Digital Response (USDR)",
+          "fields": []
+        },
+        {
+          "name": "U.S. Tech Force (OPM)",
+          "fields": []
+        },
+        {
+          "name": "UC Berkeley Possibility Lab",
+          "fields": []
+        },
+        {
+          "name": "US Ignite",
+          "fields": []
+        },
+        {
+          "name": "Urban Institute",
+          "fields": []
+        },
+        {
+          "name": "Volcker Alliance",
+          "fields": []
+        },
+        {
+          "name": "VotingWorks",
+          "fields": []
+        },
+        {
+          "name": "Waterly",
+          "fields": []
+        },
+        {
+          "name": "Waypoint Transit",
+          "fields": []
+        },
+        {
+          "name": "Weatherford Capital (Will Weatherford)",
+          "fields": []
+        },
+        {
+          "name": "Work for America",
+          "fields": []
+        },
+        {
+          "name": "Yale Tobin Center for Economic Policy",
+          "fields": []
+        },
+        {
+          "name": "Zencity",
+          "fields": []
+        },
+        {
+          "name": "de Beaumont Foundation",
+          "fields": []
+        },
+        {
+          "name": "mRelief",
+          "fields": []
+        }
+      ],
+      "counts": {
+        "added": 0,
+        "removed": 0,
+        "edited": 255
+      }
+    },
     {
       "date": "2026-12-09",
       "added": [
@@ -2220,5 +3252,5 @@
       }
     }
   ],
-  "last_refreshed": "2026-12-09"
+  "last_refreshed": "2026-12-22"
 }
