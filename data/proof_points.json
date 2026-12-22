@@ -1,5 +1,18 @@
 [
   {
+    "name": "Find and prepare for City contracts",
+    "handle": "CityScroll",
+    "blurb": "CityScroll helps small businesses and nonprofits make sense of city procurement information and know their next step when they don't know where to start.",
+    "url": "https://cityscroll.org/",
+    "source": "civic-tech-build-night",
+    "hosted": false,
+    "problem_area": "Procurement & Operations",
+    "builders": "Anna Bao, James Carroll & Michael Sheehan",
+    "date": "2026-06-24",
+    "image": "/assets/proof-points/cityscroll.jpg",
+    "shown_at": "demo-night-2026-12"
+  },
+  {
     "name": "What every community board asked the City for",
     "handle": "Budget Requests",
     "blurb": "This tool combines every community board's Capital and Expense Budget Requests since 2019, and the agency response to each, from NYC Open Data and the Register PDFs. Click a district on the map, compare its requests against its 311 complaints and draft the follow-up email to the agency.",
@@ -9,7 +22,8 @@
     "problem_area": "Participatory Democracy",
     "builders": "Michael Zoorob, Vishnu Reddy & Sara Venkatraman",
     "date": "2026-09-30",
-    "image": "/assets/proof-points/budget-requests.jpg"
+    "image": "/assets/proof-points/budget-requests.jpg",
+    "shown_at": "demo-night-2026-12"
   },
   {
     "name": "Where Medicaid hurts, in New Yorkers' own words",
@@ -21,7 +35,8 @@
     "problem_area": "Service Delivery",
     "builders": "Douglas Dahl & Sherry Liu",
     "date": "2026-09-30",
-    "image": "/assets/proof-points/hearts-and-minds.jpg"
+    "image": "/assets/proof-points/hearts-and-minds.jpg",
+    "shown_at": "demo-night-2026-12"
   },
   {
     "name": "Community board updates for every feed",

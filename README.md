@@ -63,7 +63,7 @@ Scripts (run from the repo root; `data/requirements-build.txt` lists numpy and s
 | `data/site_health.py` | the whole repo | monthly drift report (see `.github/SITE_HEALTH.md`) |
 | `data/candidates/build_civictech_guide_candidates.py` | Civic Tech Field Guide export | the review CSV for Henry (see `data/candidates/README.md`) |
 
-`data/proof_points.json` is hand-maintained (14 tools). Every other `data/*.json` is generated; never hand-edit it. The builds are deterministic: the same CSV gives the same JSON.
+`data/proof_points.json` is hand-maintained (15 tools). File order is display order, and the homepage shows the first eight. An entry with `"shown_at": "demo-night-2026-12"` carries the "Demo Night · Dec 2026" tag and answers the gallery's "Shown at Demo Night" filter (`?shown=demo-night-2026-12`); the tag labels live in `SHOWN_LABELS` in both the gallery script and `proof_points_grid()`, which must match. Every other `data/*.json` is generated; never hand-edit it. The builds are deterministic: the same CSV gives the same JSON.
 
 ### Affinity score
 
