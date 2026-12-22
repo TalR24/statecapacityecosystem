@@ -23,7 +23,6 @@ Every page is a hand-authored static HTML file. The shared header (brand mark, E
 | Community | `/community/` | Landing; `slack/` (the Slack page, which holds the Get involved form), `substack/` (post hub, `mamdani-ai-priorities/` and the grocery prototype, hosted as-is), `playbooks/` (docx and pptx downloads), `proof-points/` |
 | About | `/about/` | Mission, what we run, the team, a Get in touch link to the Get involved form |
 | Redirects | `databases/` (index plus four subfolders), vacated paths | Meta-refresh stubs that keep query and hash; never delete one |
-| Old roadmap | `/roadmap/` | The Oct 2026 roadmap page fed by `data/roadmap.csv`. `noindex`, not in the sitemap or any menu, replaced by `/internal/tracker/`. Its removal is on the `internal-tracker` branch, waiting for Henry's confirmation |
 | Meta | `404.html`, `robots.txt`, `sitemap.xml`, `llms.txt`, `CNAME`, `.nojekyll` | Generated or fixed files (see SEO below) |
 
 Other folders:
@@ -31,15 +30,6 @@ Other folders:
 - `assets/`: `sce.css` (the design system), `sce-nav.js` (header dropdowns on touch), `sce-search.js` (the one search engine), `sce_logo.png` (favicon), `proof-points/` (640x360 JPG preview per tool).
 - `data/`: the pipeline, described next.
 - `.github/`: workflows and the site-health docs.
-
-## Internal tracker
-
-`/internal/tracker/` (`internal/tracker/index.html`) is the team's read-only tracker. It is `noindex, nofollow`, excluded from `sitemap.xml`, and linked from no page, nav or footer; it carries no site chrome.
-
-- **Data:** the Tracker tab (gid 836269501) of the team Google Sheet; the whole document is published to the web. Columns: group, kind, title, owner, when, status, workstream, partner, note.
-- **CSV URL:** `TRACKER_CSV_URL` at the top of the page script holds the tab's published CSV URL (`pub?gid=836269501&single=true&output=csv`). If the fetch fails or the response does not start with the `group,kind,title` header the page falls back to `/data/tracker.csv`.
-- **Refresh the fallback:** export the Tracker tab as CSV over `data/tracker.csv` and commit it. The file is public in the repo.
-- **Testing:** `?today=YYYY-MM-DD` overrides today for the overdue marker; `?share=1&partner=NAME` opens the share view.
 
 ## Data and build pipeline
 
