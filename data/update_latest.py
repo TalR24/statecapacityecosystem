@@ -44,7 +44,8 @@ newest = max((p["date"] for p in posts if p["url"] in listed), default="")
 if not newest:
     raise SystemExit("index.html: no listed row matches data/substack_posts.json")
 
-new = [p for p in posts if p["date"] > newest and p["url"] not in listed | SKIP_URLS]
+# >= so a second post dated the same day as the newest listed one still gets a row
+new = [p for p in posts if p["date"] >= newest and p["url"] not in listed | SKIP_URLS]
 new.sort(key=lambda p: p["date"], reverse=True)
 rows = [row(p) for p in new] + rows
 while len(rows) > MAX_ROWS:  # drop the oldest essay, never an event or op-ed
