@@ -150,10 +150,13 @@ a.sce-btn.primary:hover, .hero-cta-btn:hover { background: #C49A45 !important; b
 .post-link.pending, .proj-card.no-link .proj-link { color: var(--muted) !important; border-color: var(--line) !important; background: transparent !important; cursor: default; }
 
 /* A card with exactly one link is clickable as a whole. */
-.se-card, .proj-card, .lw-post { position: relative; }
-.se-card:not(:has(a ~ a)) .se-card-links a::after, .proj-card:not(:has(a ~ a)) a.proj-link::after { content: ""; position: absolute; inset: 0; border-radius: inherit; }
-.se-card:not(:has(a ~ a)), .proj-card:not(:has(a ~ a)) { cursor: pointer; }
-.se-card:not(:has(a ~ a)):hover a, .proj-card:not(:has(a ~ a)):hover a.proj-link { background: var(--ink) !important; color: var(--cream) !important; }
+.se-card, .proj-card, .lw-post, .post-row { position: relative; }
+.se-card:not(:has(a ~ a)) .se-card-links a::after, .proj-card:not(:has(a ~ a)) a.proj-link::after, .post-row:not(:has(a ~ a)) a.post-link::after { content: ""; position: absolute; inset: 0; border-radius: inherit; }
+.se-card:not(:has(a ~ a)), .proj-card:not(:has(a ~ a)), .post-row:not(:has(a ~ a)) { cursor: pointer; }
+.se-card:not(:has(a ~ a)):hover a, .proj-card:not(:has(a ~ a)):hover a.proj-link, .post-row:not(:has(a ~ a)):hover a.post-link { background: var(--ink) !important; color: var(--cream) !important; }
+
+/* Meta lines: parts are spaced apart instead of joined by separator characters. */
+.meta-parts { display: flex; flex-wrap: wrap; column-gap: 16px; row-gap: 2px; }
 
 /* ── Inner-page hero (breadcrumb + h1 + lede) ───────────────────────────── */
 .breadcrumb { padding: 20px 24px 0 !important; }

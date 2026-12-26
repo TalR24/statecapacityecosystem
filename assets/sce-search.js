@@ -647,7 +647,7 @@
     }
     function update() { render(); changed(); }
 
-    pane.innerHTML = `<div class="sg-sentence" aria-live="polite"></div><p class="sg-hint"><span>Pick any of the four. Results update as you go.</span><button type="button" class="sg-link" data-start="1">Start over</button><button type="button" class="sg-link" id="sg-copy">Copy link</button></p><div class="sg-suggest" hidden></div><div class="sg-showingwrap"></div><div class="sg-results"></div>`;
+    pane.innerHTML = `<div class="sg-sentence" aria-live="polite"></div><p class="sg-hint"><button type="button" class="sg-link" data-start="1">Start over</button><button type="button" class="sg-link" id="sg-copy">Copy link</button></p><div class="sg-suggest" hidden></div><div class="sg-showingwrap"></div><div class="sg-results"></div>`;
     pane.addEventListener("click", e => {
       const t = e.target.closest(".sg-tok");
       if (t) { menuKind = t.dataset.kind; openMenu(t, menuKind); return; }

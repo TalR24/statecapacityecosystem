@@ -127,7 +127,6 @@
     .info-panel {
       background:var(--surface);
       border:1px solid var(--border);
-      border-left:3px solid var(--orange);
       border-radius:8px;
       padding:16px 20px;
     }
@@ -289,8 +288,6 @@
       padding:14px 18px; margin-bottom:8px; transition:border-color 0.15s;
     }
     .se-card:hover { border-color:var(--blue-mid); }
-    .se-card-org    { border-left:3px solid #2563eb; }
-    .se-card-person { border-left:3px solid var(--orange); }
     .se-card-top { display:flex; align-items:center; gap:6px; flex-wrap:wrap; margin-bottom:4px; }
     .se-card-type {
       font-family:Carlito, Calibri, sans-serif; font-size:0.62rem; font-weight:700;
@@ -374,7 +371,6 @@
     /* TEXT PANELS (who gets included / problem statements) */
     .text-panel {
       background:var(--surface); border:1px solid var(--border);
-      border-left:3px solid var(--orange);
       border-radius:8px; padding:20px 24px; margin-bottom:8px;
     }
     .text-panel p { font-size:0.9rem; color:var(--text-mid); line-height:1.7; margin-bottom:12px; }
@@ -875,7 +871,7 @@ function seOrgCardHtml(entry) {
   return `<div class="se-card se-card-org">
     <div class="se-card-top"><span class="se-card-type org">Organization</span>${isSunset ? '<span class="se-card-type sunset">Closed</span>' : ''}${o.status === 'paused' ? '<span class="se-card-type paused">Paused</span>' : ''}</div>
     <div class="se-card-name">${seEsc(o.name)}</div>
-    <div class="se-card-sub">${seEsc(o.primary_segment || '')}${focus ? ' · ' + seEsc(focus) : ''}</div>
+    <div class="se-card-sub meta-parts">${[o.primary_segment, focus].filter(Boolean).map(x => `<span>${seEsc(x)}</span>`).join('')}</div>
     ${why}
     <div class="se-card-links">
       <a href="/ecosystem/organizations/?org=${o.id}">Open in the Organization Directory →</a>
@@ -893,7 +889,7 @@ function sePersonCardHtml(entry) {
   return `<div class="se-card se-card-person">
     <div class="se-card-top"><span class="se-card-type person">${typeLabel}</span></div>
     <div class="se-card-name">${seEsc(p.name)}</div>
-    <div class="se-card-sub">${seEsc(p.organization || '')}${p.role ? ' · ' + seEsc(p.role) : ''}</div>
+    <div class="se-card-sub meta-parts">${[p.organization, p.role].filter(Boolean).map(x => `<span>${seEsc(x)}</span>`).join('')}</div>
     ${chips ? `<div class="se-card-chips">${chips}</div>` : ''}
     ${why}
     <div class="se-card-links"><a href="/ecosystem/connect/?entry=${p.id}">Open on Connect →</a></div>

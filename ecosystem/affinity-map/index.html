@@ -522,8 +522,8 @@
     <div class="graph-wrap">
       <svg id="graph"></svg>
       <div class="graph-overlay" id="graph-overlay">
-        Showing <strong id="ovr-nodes">—</strong> organizations · <strong id="ovr-edges">—</strong> links<span id="ovr-funders-wrap" style="display:none;"> · <strong id="ovr-funders">—</strong> funders</span><br>
-        <span style="color:var(--text-faint)">Drag an organization · scroll to zoom · click for details</span>
+        <span class="meta-parts"><span>Showing <strong id="ovr-nodes">—</strong> organizations</span><span><strong id="ovr-edges">—</strong> links</span><span id="ovr-funders-wrap" style="display:none;"><strong id="ovr-funders">—</strong> funders</span></span>
+        <span class="meta-parts" style="color:var(--text-faint)"><span>Drag an organization</span><span>scroll to zoom</span><span>click for details</span></span>
       </div>
       <div class="graph-zoom">
         <button class="zoom-btn" id="zoom-in"  title="Zoom in">＋</button>
@@ -1259,11 +1259,11 @@ function updateHover() {
 function explainEdge(e) {
   if (!e) return "Description similarity only";
   const parts = [];
-  if (e.shared_topics && e.shared_topics.length) parts.push(e.shared_topics.join(" · "));
+  if (e.shared_topics && e.shared_topics.length) parts.push(e.shared_topics.join(", "));
   if (e.shared_funders && e.shared_funders.length) parts.push("Funders: " + e.shared_funders.join(", "));
   if (e.shared_terms && e.shared_terms.length) parts.push("Terms: " + e.shared_terms.join(", "));
   if (!parts.length) return "Description similarity only";
-  return parts.join(" · ");
+  return `<span class="meta-parts">${parts.map(x => `<span>${esc(x)}</span>`).join("")}</span>`;
 }
 
 function findEdgeBetween(aId, bId, pool) {
@@ -1353,7 +1353,7 @@ function renderNodeDetail(panel) {
         <div class="neighbors-list">${nbrs.slice(0,12).map(({other,w,edge}) =>
           `<span class="neighbor-chip" data-id="${other.id}">
             <span class="nc-top">${esc(other.name)}<span class="w">${w.toFixed(2)}</span></span>
-            <span class="explain-line">${esc(explainEdge(edge))}</span>
+            <span class="explain-line">${explainEdge(edge)}</span>
           </span>`
         ).join("")}</div>
       </div>` : ""}
@@ -1431,7 +1431,7 @@ function renderEdgeDetail(panel) {
     <table class="edge-table">
       ${rows.map(([lbl,v]) => `<tr><td class="lbl">${lbl}</td><td>${pct(v)}</td></tr>`).join("")}
     </table>
-    <div class="explain-line" style="margin-top:8px">${esc(explainEdge(edge))}</div>`;
+    <div class="explain-line" style="margin-top:8px">${explainEdge(edge)}</div>`;
 }
 
 // ── Feature 7: Find a path ───────────────────────────────────────────────
@@ -1519,7 +1519,7 @@ function renderPathDetail(panel) {
   const hops = pathResult.edges.map((e, i) => {
     const aId = pathResult.ids[i], bId = pathResult.ids[i+1];
     const a = nodeById.get(aId), b = nodeById.get(bId);
-    return `<div class="path-hop"><strong>${esc(a.name)} → ${esc(b.name)}</strong><div class="explain-line">${esc(explainEdge(e))}</div></div>`;
+    return `<div class="path-hop"><strong>${esc(a.name)} → ${esc(b.name)}</strong><div class="explain-line">${explainEdge(e)}</div></div>`;
   }).join("");
   panel.innerHTML = `
     <div class="path-chain">${chain}</div>
