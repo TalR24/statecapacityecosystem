@@ -16,7 +16,7 @@
     7. Update the LUMA archive link.
     8. Add a matching .card to ../index.html (the Events hub) linking here.
   Style note: NYCuriosity prose uses no em dashes. Use periods, colons,
-  commas, parentheses, or the "·" middot separator instead.
+  commas or parentheses instead (no "·" separator: site-wide rule, Dec 26 2026).
   ===========================================================================
 -->
 <head>
@@ -102,7 +102,7 @@
 
     /* TRACKS */
     .track-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(300px,1fr)); gap:14px; }
-    .track-card { background:var(--surface); border:1px solid var(--border); border-left:3px solid var(--blue); border-radius:8px; padding:16px 18px; }
+    .track-card { background:var(--surface); border:1px solid var(--border); border-radius:8px; padding:16px 18px; }
     .track-name { font-family:Carlito, Calibri, sans-serif; font-size:0.9rem; font-weight:700; color:var(--text); margin-bottom:7px; letter-spacing:-0.01em; }
     .track-desc { font-size:0.85rem; color:var(--text-muted); line-height:1.6; margin-bottom:10px; }
     .track-judge { font-family:Carlito, Calibri, sans-serif; font-size:0.7rem; color:var(--text-faint); }
@@ -123,7 +123,7 @@
 
     /* WRITEUPS */
     .post-list { display:flex; flex-direction:column; gap:10px; }
-    .post-row { display:flex; align-items:center; justify-content:space-between; gap:16px; background:var(--surface); border:1px solid var(--border); border-left:3px solid var(--orange); border-radius:8px; padding:14px 18px; flex-wrap:wrap; }
+    .post-row { display:flex; align-items:center; justify-content:space-between; gap:16px; background:var(--surface); border:1px solid var(--border); border-radius:8px; padding:14px 18px; flex-wrap:wrap; }
     .post-info { flex:1; min-width:200px; }
     .post-title { font-size:0.92rem; font-weight:600; color:var(--text); margin-bottom:2px; }
     .post-sub { font-size:0.78rem; color:var(--text-muted); }
@@ -132,7 +132,7 @@
     .post-link.pending { color:var(--text-faint); border-color:var(--border); background:var(--bg); cursor:default; }
 
     /* CTA / archive panel */
-    .text-panel { background:var(--surface); border:1px solid var(--border); border-left:3px solid var(--orange); border-radius:8px; padding:18px 22px; display:flex; align-items:center; justify-content:space-between; gap:20px; flex-wrap:wrap; }
+    .text-panel { background:var(--surface); border:1px solid var(--border); border-radius:8px; padding:18px 22px; display:flex; align-items:center; justify-content:space-between; gap:20px; flex-wrap:wrap; }
     .text-panel p { font-size:0.9rem; color:var(--text-mid); line-height:1.65; margin:0; }
     .text-panel strong { color:var(--text); font-weight:600; }
     .arch-btn { display:inline-flex; align-items:center; gap:8px; font-family:Carlito, Calibri, sans-serif; font-size:0.8rem; font-weight:700; color:#fff; background:var(--orange); border:none; border-radius:8px; padding:10px 18px; text-decoration:none; box-shadow:0 3px 12px rgba(212,168,83,0.32); transition:transform 0.15s, box-shadow 0.15s; flex-shrink:0; white-space:nowrap; }
@@ -208,8 +208,8 @@
   <div class="hero-inner">
     <div class="hero-eyebrow">State Capacity Hackathon</div>
     <h1>Public <span>Engagement</span></h1>
-    <p class="meta-line">Wednesday, September 30, 2026 · 5:30 to 9:30pm · CUNY Graduate Center, Midtown Manhattan</p>
-    <p class="meta-line" style="color:var(--blue);font-weight:700;margin-top:6px;">About 80 builders · teams of 4 · about 20 tools built · 2 themes · 5 judges · 2 hours of build time</p>
+    <p class="meta-line meta-parts"><span>Wednesday, September 30, 2026</span><span>5:30 to 9:30pm</span><span>CUNY Graduate Center, Midtown Manhattan</span></p>
+    <p class="meta-line meta-parts" style="color:var(--blue);font-weight:700;margin-top:6px;"><span>About 80 builders</span><span>teams of 4</span><span>about 20 tools built</span><span>2 themes</span><span>5 judges</span><span>2 hours of build time</span></p>
   </div>
 </div>
 
@@ -275,7 +275,7 @@
       <div class="proj-card">
         <img class="proj-banner" src="/assets/proof-points/budget-requests.jpg" alt="Map of New York City community districts in the Budget Requests app" loading="lazy" width="640" height="360">
         <div class="proj-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V8l7-5 7 5v13"/><path d="M9 21v-6h6v6"/></svg></div>
-        <div class="proj-badge">Winner · Hosted on this site</div>
+        <div class="proj-badge">Winner, Hosted on this site</div>
         <div class="proj-title">Budget Requests</div>
         <div class="proj-desc">Every community board files Capital and Expense Budget Requests under the City Charter, but until now the requests and the agency responses sat scattered across NYC Open Data and the Register PDFs. Budget Requests puts them in one place for every board since 2019. Click a district on the map to read its requests and how each agency answered, or open the planning view, which sets the district's 311 complaint categories against its past requests to show the gaps. The app also drafts the follow-up email to the agency or elected official.</div>
         <div style="font-size:0.72rem; color:var(--text-faint); line-height:1.5; margin-bottom:12px;">By Michael Zoorob, Vishnu Reddy &amp; Sara Venkatraman. Republished with permission.</div>
@@ -285,7 +285,7 @@
       <div class="proj-card">
         <img class="proj-banner" src="/assets/proof-points/hearts-and-minds.jpg" alt="The Hearts and Minds radar of Medicaid pain points" loading="lazy" width="640" height="360">
         <div class="proj-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l8.8 8.8 8.8-8.8a5.5 5.5 0 0 0 0-7.8z"/></svg></div>
-        <div class="proj-badge">Runner-up · Hosted on this site</div>
+        <div class="proj-badge">Runner-up, Hosted on this site</div>
         <div class="proj-title">Hearts &amp; Minds</div>
         <div class="proj-desc">Agencies rarely have the budget for user research and vendors build from requirements instead. Hearts &amp; Minds gives the NYS Office of Customer Experience a radar for Medicaid: the biggest problems New Yorkers hit, laid out in the order people move through the program. Each box is sized by the people affected and shaded by how often the problem comes up online, and selecting a problem shows its 90-day trend and public YouTube stories told in residents' own words. The counts and trends are sample data.</div>
         <div style="font-size:0.72rem; color:var(--text-faint); line-height:1.5; margin-bottom:12px;">By Douglas Dahl &amp; Sherry Liu. Republished with permission.</div>
@@ -362,33 +362,33 @@
     -->
     <div class="section-label">Expert judges</div>
     <div class="track-grid">
-      <div class="track-card" style="border-left-color:var(--orange);">
+      <div class="track-card">
         <div class="track-name">Raj Korpan</div>
-        <div class="track-judge" style="color:var(--text-muted);font-family:Carlito, Calibri, sans-serif;font-size:0.78rem;margin-bottom:8px;">Assistant Professor of Computer Science, Hunter College, CUNY; Associate Director for Research &amp; Community Engagement, CUNY PIT Lab · Community board operations</div>
+        <div class="track-judge meta-parts" style="color:var(--text-muted);font-family:Carlito, Calibri, sans-serif;font-size:0.78rem;margin-bottom:8px;"><span>Assistant Professor of Computer Science, Hunter College, CUNY; Associate Director for Research &amp; Community Engagement, CUNY PIT Lab</span><span>Community board operations</span></div>
         <div class="track-desc">Raj directs Hunter's Trustworthy, Intelligent, and Explainable Robotics (TIER) Lab, where he works on explainable AI, human-robot interaction and inclusive technology design. He pushed teams on who their AI is designed for and whose perspectives are missing.</div>
         <div class="track-desc" style="margin-top:10px;"><strong>Asked teams to build:</strong> a tool that helps communities organize around local issues, use data to strengthen their case and engage their community board effectively.</div>
       </div>
-      <div class="track-card" style="border-left-color:var(--orange);">
+      <div class="track-card">
         <div class="track-name">Jeremy Ney</div>
-        <div class="track-judge" style="color:var(--text-muted);font-family:Carlito, Calibri, sans-serif;font-size:0.78rem;margin-bottom:8px;">Author, American Inequality and The Opportunity Map · Public voice at scale</div>
+        <div class="track-judge meta-parts" style="color:var(--text-muted);font-family:Carlito, Calibri, sans-serif;font-size:0.78rem;margin-bottom:8px;"><span>Author, American Inequality and The Opportunity Map</span><span>Public voice at scale</span></div>
         <div class="track-desc">Jeremy maps America's regional divides county by county for more than 25,000 readers, in work that TIME, The New York Times and NPR have covered. He works on tech policy at Google and teaches at Columbia. He pushed teams on what the data reveals that conventional wisdom misses and whether the insight improves lives for the least advantaged.</div>
         <div class="track-desc" style="margin-top:10px;"><strong>Asked teams to build:</strong> a map of the areas around transit hubs that could be upzoned for transit-oriented housing (C8, M1 or R3-5 zones), with a focus on the Bronx.</div>
       </div>
-      <div class="track-card" style="border-left-color:var(--orange);">
+      <div class="track-card">
         <div class="track-name">Sara Lind</div>
-        <div class="track-judge" style="color:var(--text-muted);font-family:Carlito, Calibri, sans-serif;font-size:0.78rem;margin-bottom:8px;">Co-Executive Director, Open Plans · Community board operations</div>
+        <div class="track-judge meta-parts" style="color:var(--text-muted);font-family:Carlito, Calibri, sans-serif;font-size:0.78rem;margin-bottom:8px;"><span>Co-Executive Director, Open Plans</span><span>Community board operations</span></div>
         <div class="track-desc">Sara leads Open Plans, a nonprofit changing how New Yorkers experience streets and public space. She has driven policy agendas in City Hall and Albany and shaped the public case for livable streets. She pushed teams on whether the tool gives New Yorkers a real role in shaping the spaces they share.</div>
         <div class="track-desc" style="margin-top:10px;"><strong>Asked teams to build:</strong> a tool that makes community boards accessible and accountable to the public between meetings and online as well as in the room.</div>
       </div>
-      <div class="track-card" style="border-left-color:var(--orange);">
+      <div class="track-card">
         <div class="track-name">Amaury Dujardin</div>
-        <div class="track-judge" style="color:var(--text-muted);font-family:Carlito, Calibri, sans-serif;font-size:0.78rem;margin-bottom:8px;">Public Policy Manager, Citizens Union · Public voice at scale</div>
+        <div class="track-judge meta-parts" style="color:var(--text-muted);font-family:Carlito, Calibri, sans-serif;font-size:0.78rem;margin-bottom:8px;"><span>Public Policy Manager, Citizens Union</span><span>Public voice at scale</span></div>
         <div class="track-desc">Amaury leads Citizens Union's legislative advocacy on corruption, democracy and effective government in Albany and City Hall and manages its candidate endorsements. He spent nearly a decade in politics before moving to policy. He pushed teams on whether the tool closes the gap between constituents and the officials who represent them.</div>
         <div class="track-desc" style="margin-top:10px;"><strong>Asked teams to build:</strong> a tracker of the issues that come up most in public engagement, drawn from a sample that reflects a district's or the city's population.</div>
       </div>
-      <div class="track-card" style="border-left-color:var(--orange);">
+      <div class="track-card">
         <div class="track-name">Abbey Kos</div>
-        <div class="track-judge" style="color:var(--text-muted);font-family:Carlito, Calibri, sans-serif;font-size:0.78rem;margin-bottom:8px;">Director of Customer Experience, State of New York · Public voice at scale</div>
+        <div class="track-judge meta-parts" style="color:var(--text-muted);font-family:Carlito, Calibri, sans-serif;font-size:0.78rem;margin-bottom:8px;"><span>Director of Customer Experience, State of New York</span><span>Public voice at scale</span></div>
         <div class="track-desc">Governor Hochul appointed Abbey in March 2025, and she has led digital transformations for federal, state and local government in the US and UK for more than 15 years, including three years at 18F and three at AWS. A user researcher and content designer by background, she pushed teams on how a tool gets used: what would make officials want to work with you, how they would act on the information and how the design survives.</div>
         <div class="track-desc" style="margin-top:10px;"><strong>Asked teams to build:</strong> something that goes beyond text to include people's faces, voices and stories.</div>
       </div>
@@ -411,7 +411,7 @@
       </a>
     </div>
 
-    <div class="text-panel-x" style="margin-top:28px;background:#fff;border:1px solid #DDD8CC;border-left:3px solid #D4A853;border-radius:8px;padding:20px 24px;">
+    <div class="text-panel-x" style="margin-top:28px;background:#fff;border:1px solid #DDD8CC;border-radius:8px;padding:20px 24px;">
       <div style="font-family:Carlito, Calibri, sans-serif;font-size:0.72rem;font-weight:700;text-transform:uppercase;letter-spacing:0.1em;color:#8A5F1E;margin-bottom:12px;">Want one of these for your agency?</div>
       <div style="display:flex;gap:10px;flex-wrap:wrap;"><a href="/community/playbooks/#partner" class="sce-btn">See the partner materials →</a><a href="/community/playbooks/" class="sce-btn">Run it yourself: the Hackathon Playbook →</a></div>
     </div>

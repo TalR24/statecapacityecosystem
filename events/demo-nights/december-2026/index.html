@@ -100,7 +100,6 @@
     /* INFO PANEL */
     .text-panel {
       background:var(--surface); border:1px solid var(--border);
-      border-left:3px solid var(--orange);
       border-radius:8px; padding:20px 24px; margin-top:24px;
       display:flex; align-items:center; justify-content:space-between; gap:24px; flex-wrap:wrap;
     }
@@ -118,7 +117,7 @@
     /* KINDS OF EVENTS */
     .kinds-intro { font-size:0.9rem; color:var(--text-muted); line-height:1.7; max-width:780px; margin-bottom:16px; }
     .kinds { display:grid; grid-template-columns:repeat(auto-fill,minmax(280px,1fr)); gap:14px; }
-    .kind { background:var(--surface); border:1px solid var(--border); border-left:3px solid var(--blue); border-radius:8px; padding:16px 18px; }
+    .kind { background:var(--surface); border:1px solid var(--border); border-radius:8px; padding:16px 18px; }
     .kind h4 { font-family:Carlito, Calibri, sans-serif; font-size:0.88rem; font-weight:700; color:var(--text); letter-spacing:-0.01em; margin-bottom:6px; }
     .kind h4 a { color:inherit; text-decoration:underline; text-underline-offset:2px; }
     .kind p { font-size:0.84rem; color:var(--text-muted); line-height:1.6; }
@@ -191,7 +190,7 @@
 
 <div class="hero">
   <div class="hero-inner">
-    <div class="kicker">Demo Night · December 10, 2026</div>
+    <div class="kicker"><span class="meta-parts"><span>Demo Night</span><span>December 10, 2026</span></span></div>
     <h1>Three winning teams showed the tools they kept building.</h1>
     <p class="hero-lede">Teams of technologists and government practitioners built prototypes at our hackathons in June and September, and on Thursday, December 10, three winning teams that continued their work demoed what they had built.</p>
     <div class="hero-ctas">

@@ -20,7 +20,7 @@
        python3 seo/build_sitemap.py --site sce
    10. Run python3 data/site_health.py from the repo root before committing.
   Style note: SCE prose uses no em dashes (the sce-voice rules). Use periods, colons,
-  commas, parentheses, or the "·" middot separator instead.
+  commas or parentheses instead (no "·" separator: site-wide rule, Dec 26 2026).
   ===========================================================================
 -->
 <head>
@@ -106,7 +106,7 @@
 
     /* TRACKS */
     .track-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(300px,1fr)); gap:14px; }
-    .track-card { background:var(--surface); border:1px solid var(--border); border-left:3px solid var(--blue); border-radius:8px; padding:16px 18px; }
+    .track-card { background:var(--surface); border:1px solid var(--border); border-radius:8px; padding:16px 18px; }
     .track-name { font-family:Carlito, Calibri, sans-serif; font-size:0.9rem; font-weight:700; color:var(--text); margin-bottom:7px; letter-spacing:-0.01em; }
     .track-desc { font-size:0.85rem; color:var(--text-muted); line-height:1.6; margin-bottom:10px; }
     .track-judge { font-family:Carlito, Calibri, sans-serif; font-size:0.7rem; color:var(--text-faint); }
@@ -127,7 +127,7 @@
 
     /* WRITEUPS */
     .post-list { display:flex; flex-direction:column; gap:10px; }
-    .post-row { display:flex; align-items:center; justify-content:space-between; gap:16px; background:var(--surface); border:1px solid var(--border); border-left:3px solid var(--orange); border-radius:8px; padding:14px 18px; flex-wrap:wrap; }
+    .post-row { display:flex; align-items:center; justify-content:space-between; gap:16px; background:var(--surface); border:1px solid var(--border); border-radius:8px; padding:14px 18px; flex-wrap:wrap; }
     .post-info { flex:1; min-width:200px; }
     .post-title { font-size:0.92rem; font-weight:600; color:var(--text); margin-bottom:2px; }
     .post-sub { font-size:0.78rem; color:var(--text-muted); }
@@ -136,7 +136,7 @@
     .post-link.pending { color:var(--text-faint); border-color:var(--border); background:var(--bg); cursor:default; }
 
     /* CTA / archive panel */
-    .text-panel { background:var(--surface); border:1px solid var(--border); border-left:3px solid var(--orange); border-radius:8px; padding:18px 22px; display:flex; align-items:center; justify-content:space-between; gap:20px; flex-wrap:wrap; }
+    .text-panel { background:var(--surface); border:1px solid var(--border); border-radius:8px; padding:18px 22px; display:flex; align-items:center; justify-content:space-between; gap:20px; flex-wrap:wrap; }
     .text-panel p { font-size:0.9rem; color:var(--text-mid); line-height:1.65; margin:0; }
     .text-panel strong { color:var(--text); font-weight:600; }
     .arch-btn { display:inline-flex; align-items:center; gap:8px; font-family:Carlito, Calibri, sans-serif; font-size:0.8rem; font-weight:700; color:#fff; background:var(--orange); border:none; border-radius:8px; padding:10px 18px; text-decoration:none; box-shadow:0 3px 12px rgba(212,168,83,0.32); transition:transform 0.15s, box-shadow 0.15s; flex-shrink:0; white-space:nowrap; }
@@ -213,7 +213,7 @@
     <div class="hero-eyebrow">State Capacity Hackathon</div>
     <h1>A <span>Civic Tech</span> Build Night</h1>
     <p class="meta-line">Wednesday, June 24, 2026</p>
-    <p class="meta-line" style="color:var(--blue);font-weight:700;margin-top:6px;">80+ builders · 20 teams · 20 tools · built in under two hours</p>
+    <p class="meta-line meta-parts" style="color:var(--blue);font-weight:700;margin-top:6px;"><span>80+ builders</span><span>20 teams</span><span>20 tools</span><span>built in under two hours</span></p>
   </div>
 </div>
 
@@ -355,22 +355,22 @@
     -->
     <div class="section-label">Expert judges</div>
     <div class="track-grid">
-      <div class="track-card" style="border-left-color:var(--orange);">
+      <div class="track-card">
         <div class="track-name">Dan Steinberg</div>
         <div class="track-judge" style="color:var(--text-muted);font-family:Carlito, Calibri, sans-serif;font-size:0.78rem;margin-bottom:8px;">Executive Director, NYS Office of Performance Management and Innovation (OPMI)</div>
         <div class="track-desc">Dan has spent over a decade building data and performance infrastructure for government. He leads NYS OPMI, an office recently created by Governor Hochul to strengthen statewide performance management systems, and previously directed the NYC Mayor's Office of Operations, building real-time monitoring systems across city agencies.</div>
       </div>
-      <div class="track-card" style="border-left-color:var(--orange);">
+      <div class="track-card">
         <div class="track-name">Josh Seiden</div>
         <div class="track-judge" style="color:var(--text-muted);font-family:Carlito, Calibri, sans-serif;font-size:0.78rem;margin-bottom:8px;">Co-Founder, Civic Roundtable</div>
         <div class="track-desc">Josh co-founded Civic Roundtable and has spent the past several years onboarding agencies, running trainings and making sure the technology lands, so he knows what deploying technology inside government takes.</div>
       </div>
-      <div class="track-card" style="border-left-color:var(--orange);">
+      <div class="track-card">
         <div class="track-name">Stephanie Yim</div>
         <div class="track-judge" style="color:var(--text-muted);font-family:Carlito, Calibri, sans-serif;font-size:0.78rem;margin-bottom:8px;">Design Operations Director, Public Policy Lab</div>
         <div class="track-desc">Steph is a multi-disciplinary designer and strategist who works across government and civic tech. She partners with agencies to improve public service delivery to at-risk communities and co-founded Good Call, NYC's arrest support hotline.</div>
       </div>
-      <div class="track-card" style="border-left-color:var(--orange);">
+      <div class="track-card">
         <div class="track-name">Benjamin Kallos</div>
         <div class="track-judge" style="color:var(--text-muted);font-family:Carlito, Calibri, sans-serif;font-size:0.78rem;margin-bottom:8px;">Attorney; former NYC Council Member and U.S. Digital Service member</div>
         <div class="track-desc">Ben has spent his career using technology to make government more open, accountable, and easier to navigate. His experience spans city government, the White House, and legal practice supporting communities and small businesses.</div>
@@ -387,7 +387,7 @@
       </a>
     </div>
 
-    <div class="text-panel-x" style="margin-top:28px;background:#fff;border:1px solid #DDD8CC;border-left:3px solid #D4A853;border-radius:8px;padding:20px 24px;">
+    <div class="text-panel-x" style="margin-top:28px;background:#fff;border:1px solid #DDD8CC;border-radius:8px;padding:20px 24px;">
       <div style="font-family:Carlito, Calibri, sans-serif;font-size:0.72rem;font-weight:700;text-transform:uppercase;letter-spacing:0.1em;color:#8A5F1E;margin-bottom:12px;">Want one of these for your agency?</div>
       <div style="display:flex;gap:10px;flex-wrap:wrap;"><a href="/community/playbooks/#partner" class="sce-btn">See the partner materials →</a><a href="/community/playbooks/" class="sce-btn">Run it yourself: the Hackathon Playbook →</a></div>
     </div>

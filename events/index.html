@@ -101,7 +101,6 @@
     @media (max-width:640px) { .text-panel > div[style*="flex-shrink:0"] { flex-shrink:1 !important; } }
     .text-panel {
       background:var(--surface); border:1px solid var(--border);
-      border-left:3px solid var(--orange);
       border-radius:8px; padding:20px 24px; margin-top:24px;
       display:flex; align-items:center; justify-content:space-between; gap:24px; flex-wrap:wrap;
     }
@@ -119,7 +118,7 @@
     /* KINDS OF EVENTS */
     .kinds-intro { font-size:0.9rem; color:var(--text-muted); line-height:1.7; max-width:780px; margin-bottom:16px; }
     .kinds { display:grid; grid-template-columns:repeat(auto-fill,minmax(280px,1fr)); gap:14px; }
-    .kind { background:var(--surface); border:1px solid var(--border); border-left:3px solid var(--blue); border-radius:8px; padding:16px 18px; }
+    .kind { background:var(--surface); border:1px solid var(--border); border-radius:8px; padding:16px 18px; }
     .kind h4 { font-family:Carlito, Calibri, sans-serif; font-size:0.88rem; font-weight:700; color:var(--text); letter-spacing:-0.01em; margin-bottom:6px; }
     .kind p { font-size:0.84rem; color:var(--text-muted); line-height:1.6; }
     .kind .tag { display:inline-block; font-family:Carlito, Calibri, sans-serif; font-size:0.6rem; font-weight:700; text-transform:uppercase; letter-spacing:0.06em; color:var(--text-faint); border:1px solid var(--border); border-radius:10px; padding:2px 8px; margin-top:10px; }
@@ -198,8 +197,8 @@
   <div class="main-inner">
 
     <!-- Highlighted event strip. Chosen by hand; it does not need to be the latest event. -->
-    <div class="text-panel" style="margin-top:4px;margin-bottom:20px;border-left-color:#D4A853;display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;">
-      <p style="margin-bottom:0;font-family:Carlito, Calibri, sans-serif;font-size:0.85rem;"><strong>HIGHLIGHTED EVENT</strong> · State Capacity Hackathon: Public Engagement · Wednesday, September 30, 2026 · NYC</p>
+    <div class="text-panel" style="margin-top:4px;margin-bottom:20px;display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;">
+      <p class="meta-parts" style="margin-bottom:0;font-family:Carlito, Calibri, sans-serif;font-size:0.85rem;"><span><strong>HIGHLIGHTED EVENT</strong></span><span>State Capacity Hackathon: Public Engagement</span><span>Wednesday, September 30, 2026</span><span>NYC</span></p>
       <a href="/events/hackathons/public-engagement/" class="info-link" style="flex-shrink:0;white-space:nowrap;">See the recap →</a>
     </div>
 
@@ -211,12 +210,12 @@
         <div class="card-preview">
           <svg viewBox="0 0 340 170" xmlns="http://www.w3.org/2000/svg">
             <rect width="340" height="170" fill="#1A1918"/>
-            <text x="18" y="24" font-family="Carlito, Calibri, sans-serif" font-size="8.5" font-weight="700" letter-spacing="0.6" fill="#D4A853">HACKATHON · NYC · 80+ BUILDERS</text>
+            <text x="18" y="24" font-family="Carlito, Calibri, sans-serif" font-size="8.5" font-weight="700" letter-spacing="0.6" fill="#D4A853">HACKATHON, NYC, 80+ BUILDERS</text>
             <text x="18" y="48" font-family="Carlito, Calibri, sans-serif" font-size="15" font-weight="600" fill="#f1f5f9">A Civic Tech Build Night</text>
             <text x="18" y="66" font-family="Carlito, Calibri, sans-serif" font-size="8" fill="#B3AC9D">AI for inclusive rapid prototyping in government</text>
             <text x="18" y="80" font-family="Carlito, Calibri, sans-serif" font-size="8" fill="#D4A853">June 24, 2026</text>
             <line x1="18" y1="92" x2="322" y2="92" stroke="#1e293b" stroke-width="1"/>
-            <text x="18" y="108" font-family="Carlito, Calibri, sans-serif" font-size="7" font-weight="700" fill="#64748b">20 TEAMS · 20 TOOLS · HIGHLIGHTS</text>
+            <text x="18" y="108" font-family="Carlito, Calibri, sans-serif" font-size="7" font-weight="700" fill="#64748b">20 TEAMS, 20 TOOLS, HIGHLIGHTS</text>
             <rect x="18"  y="114" width="148" height="14" rx="3" fill="#2A2723"/>
             <text x="25" y="124" font-family="Carlito, Calibri, sans-serif" font-size="7" fill="#EDE7DA">311 teaching video game</text>
             <rect x="174" y="114" width="148" height="14" rx="3" fill="#2A2723"/>
@@ -234,7 +233,7 @@
           <div class="card-title">Hackathons</div>
           <div class="card-desc">We run large open build nights and targeted single-agency builds. The first, A Civic Tech Build Night, put 80+ builders in 20 teams and produced 20 working tools in under two hours.</div>
           <div class="card-meta">
-            <span class="card-stat">2 run so far · June and September 2026</span>
+            <span class="card-stat">2 run so far, June and September 2026</span>
             <span class="card-cta">See hackathons →</span>
           </div>
         </div>
@@ -244,7 +243,7 @@
         <div class="card-preview">
           <svg viewBox="0 0 340 170" xmlns="http://www.w3.org/2000/svg">
             <rect width="340" height="170" fill="#1A1918"/>
-            <text x="18" y="24" font-family="Carlito, Calibri, sans-serif" font-size="8.5" font-weight="700" letter-spacing="0.6" fill="#D4A853">RESOURCE · PRINTABLE</text>
+            <text x="18" y="24" font-family="Carlito, Calibri, sans-serif" font-size="8.5" font-weight="700" letter-spacing="0.6" fill="#D4A853">RESOURCE, PRINTABLE</text>
             <text x="18" y="48" font-family="Carlito, Calibri, sans-serif" font-size="15" font-weight="600" fill="#f1f5f9">Sponsors Checklist</text>
             <text x="18" y="66" font-family="Carlito, Calibri, sans-serif" font-size="8" fill="#B3AC9D">Who owns what when a hackathon comes together</text>
             <line x1="18" y1="80" x2="322" y2="80" stroke="#1e293b" stroke-width="1"/>
@@ -271,7 +270,7 @@
         <div class="card-preview">
           <svg viewBox="0 0 340 170" xmlns="http://www.w3.org/2000/svg">
             <rect width="340" height="170" fill="#1A1918"/>
-            <text x="18" y="24" font-family="Carlito, Calibri, sans-serif" font-size="8.5" font-weight="700" letter-spacing="0.6" fill="#D4A853">SHOWCASE · AFTER THE BUILD</text>
+            <text x="18" y="24" font-family="Carlito, Calibri, sans-serif" font-size="8.5" font-weight="700" letter-spacing="0.6" fill="#D4A853">SHOWCASE, AFTER THE BUILD</text>
             <text x="18" y="50" font-family="Carlito, Calibri, sans-serif" font-size="15" font-weight="600" fill="#f1f5f9">Demo Nights</text>
             <text x="18" y="68" font-family="Carlito, Calibri, sans-serif" font-size="8" fill="#B3AC9D">Builds meet the people who can adopt them</text>
             <line x1="18" y1="82" x2="322" y2="82" stroke="#3E3931" stroke-width="1"/>
@@ -297,7 +296,7 @@
         <div class="card-preview">
           <svg viewBox="0 0 340 170" xmlns="http://www.w3.org/2000/svg">
             <rect width="340" height="170" fill="#1A1918"/>
-            <text x="18" y="24" font-family="Carlito, Calibri, sans-serif" font-size="8.5" font-weight="700" letter-spacing="0.6" fill="#D4A853">DISCUSS · BETWEEN BUILDS</text>
+            <text x="18" y="24" font-family="Carlito, Calibri, sans-serif" font-size="8.5" font-weight="700" letter-spacing="0.6" fill="#D4A853">DISCUSS, BETWEEN BUILDS</text>
             <text x="18" y="50" font-family="Carlito, Calibri, sans-serif" font-size="15" font-weight="600" fill="#f1f5f9">Salons &amp; Meet-ups</text>
             <text x="18" y="68" font-family="Carlito, Calibri, sans-serif" font-size="8" fill="#B3AC9D">Speakers, office hours, and meet-ups</text>
             <line x1="18" y1="82" x2="322" y2="82" stroke="#3E3931" stroke-width="1"/>

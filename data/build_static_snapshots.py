@@ -93,14 +93,14 @@ def community_latest_writing():
 
 
 SOURCE_LABELS = {
-    "civic-tech-build-night": "A Civic Tech Build Night · June 2026",
+    "civic-tech-build-night": "A Civic Tech Build Night, June 2026",
     "sce-team": "SCE team",
-    "public-engagement": "State Capacity Hackathon: Public Engagement · Sept 2026",
+    "public-engagement": "State Capacity Hackathon: Public Engagement, Sept 2026",
 }
 
 
 # Keep SHOWN_LABELS and the card markup in step with the script in community/proof-points/index.html.
-SHOWN_LABELS = {"demo-night-2026-12": "Demo Night · Dec 2026"}
+SHOWN_LABELS = {"demo-night-2026-12": "Demo Night, Dec 2026"}
 
 
 def proof_points_grid():
