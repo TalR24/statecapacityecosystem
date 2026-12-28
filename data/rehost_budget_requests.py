@@ -65,6 +65,23 @@ def rewrite(text):
     return text
 
 
+def sub_head(text, rel):
+    """Every other page names its own address (canonical and og:url) and has a description, so
+    search engines index the rehosted copy under this site and the SEO check passes. The source
+    pages carry neither a canonical nor og:url, and two of them have no description."""
+    url = f"{SITE}{PREFIX}/{rel[:-len('index.html')]}"
+    add = ""
+    if 'rel="canonical"' not in text:
+        add += f'<link rel="canonical" href="{url}">\n'
+    if 'property="og:url"' not in text:
+        add += f'<meta property="og:url" content="{url}">\n'
+    if 'name="description"' not in text:
+        add += f'<meta name="description" content="{DESC}">\n'
+    if add and "<title>" not in text:
+        sys.exit(f"could not place the SEO head on {rel}: no <title>")
+    return text.replace("<title>", add + "<title>", 1)
+
+
 def main():
     src = pathlib.Path(sys.argv[1] if len(sys.argv) > 1 else ROOT.parent / "nyc-cb-budget-requests")
     pages = PAGES + sorted(p.relative_to(src).as_posix() for p in src.glob("fy20[0-9][0-9]/index.html"))
@@ -90,6 +107,8 @@ def main():
                           count=1, flags=re.S)
             if "sce-credit" not in text or 'rel="canonical"' not in text:
                 sys.exit("could not place the SEO head or credit on index.html")
+        else:
+            text = sub_head(text, rel)
         out.write_text(text, encoding="utf-8")
     # Any root path the rewrite missed would point at the SCE site root.
     left = []
@@ -101,6 +120,11 @@ def main():
             left.append(f"{p.relative_to(ROOT)}: {t[m.start():m.start()+40]!r}")
     if left:
         sys.exit("unrewritten root paths:\n" + "\n".join(left))
+    sitemap = (ROOT / "sitemap.xml").read_text(encoding="utf-8") if (ROOT / "sitemap.xml").exists() else ""
+    unlisted = [rel for rel in pages if rel.endswith("index.html")
+                and f"<loc>{SITE}{PREFIX}/{rel[:-len('index.html')]}</loc>" not in sitemap]
+    if unlisted:  # the sitemap is generated in the data site repo (seo/build_sitemap.py --site sce), so only say so
+        print(f"::warning::{len(unlisted)} rehosted page(s) are not in sitemap.xml: {', '.join(unlisted)}")
     print(f"rehosted {len(pages)} files to {DEST.relative_to(ROOT)}")
 
 
