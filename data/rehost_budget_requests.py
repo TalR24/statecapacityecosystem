@@ -65,10 +65,32 @@ def rewrite(text):
     return text
 
 
+# A page whose whole job is to send the visitor elsewhere: home/ (the map is now the home page)
+# and the newest fy20xx/ (it is the dashboard).
+REDIRECT = re.compile(r'location\.replace\("(' + re.escape(PREFIX) + r'/[^"]*)"\+')
+
+
+def redirect_target(text):
+    m = REDIRECT.search(text)
+    return m.group(1) if m and len(text) < 3000 else None
+
+
 def sub_head(text, rel):
     """Every other page names its own address (canonical and og:url) and has a description, so
     search engines index the rehosted copy under this site and the SEO check passes. The source
-    pages carry neither a canonical nor og:url, and two of them have no description."""
+    pages carry neither a canonical nor og:url, and two of them have no description.
+
+    The redirect pages are marked as stubs instead (noindex, canonical to the target, a meta
+    refresh for readers that run no JavaScript), which keeps them out of the sitemap and llms.txt.
+    Until Dec 29 2026 they were listed there as three pages with one description."""
+    if "<title>" not in text:
+        sys.exit(f"could not place the SEO head on {rel}: no <title>")
+    target = redirect_target(text)
+    if target:
+        add = (f'<meta name="robots" content="noindex">\n'
+               f'<link rel="canonical" href="{SITE}{target}">\n'
+               f'<meta http-equiv="refresh" content="0; url={target}">\n')
+        return text.replace("<title>", add + "<title>", 1)
     url = f"{SITE}{PREFIX}/{rel[:-len('index.html')]}"
     add = ""
     if 'rel="canonical"' not in text:
@@ -77,8 +99,6 @@ def sub_head(text, rel):
         add += f'<meta property="og:url" content="{url}">\n'
     if 'name="description"' not in text:
         add += f'<meta name="description" content="{DESC}">\n'
-    if add and "<title>" not in text:
-        sys.exit(f"could not place the SEO head on {rel}: no <title>")
     return text.replace("<title>", add + "<title>", 1)
 
 
@@ -122,6 +142,7 @@ def main():
         sys.exit("unrewritten root paths:\n" + "\n".join(left))
     sitemap = (ROOT / "sitemap.xml").read_text(encoding="utf-8") if (ROOT / "sitemap.xml").exists() else ""
     unlisted = [rel for rel in pages if rel.endswith("index.html")
+                and not redirect_target((DEST / rel).read_text(encoding="utf-8"))
                 and f"<loc>{SITE}{PREFIX}/{rel[:-len('index.html')]}</loc>" not in sitemap]
     if unlisted:  # the sitemap is generated in the data site repo (seo/build_sitemap.py --site sce), so only say so
         print(f"::warning::{len(unlisted)} rehosted page(s) are not in sitemap.xml: {', '.join(unlisted)}")
