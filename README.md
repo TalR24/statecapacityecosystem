@@ -80,7 +80,7 @@ Current dataset stats (refreshed by `data/update_stats.py`; do not reword these 
 - Funder coverage: 82/341 orgs
 - Max edge: 0.92, median: 0.73 (kept edges; the map opens at the 25th percentile)
 
-Other facts from `affinity.json`: 7 Problem Areas, 36 Problem Topics, 11 segments, 624 mutual edges, 4 closed and 1 paused organizations.
+Other facts from `affinity.json`: 7 Problem Areas, 36 Problem Topics, 11 segments, 625 mutual edges, 4 closed and 1 paused organizations.
 
 ### Search
 
